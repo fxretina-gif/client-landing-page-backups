@@ -26,7 +26,6 @@
         close.className = "preview-wp-close";
         close.type = "button";
         close.setAttribute("aria-label", "Close popup");
-        close.textContent = "×";
         close.addEventListener("click", () => dialog.close());
         if (template) {
             template.hidden = false;
