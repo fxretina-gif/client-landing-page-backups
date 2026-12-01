@@ -2,7 +2,7 @@
   "snapshot_date": "2026-12-01",
   "page_count": 134,
   "client_count": 37,
-  "asset_count": 1930,
+  "asset_count": 1999,
   "pages": [
     {
       "client": "age-minus",
@@ -240,11 +240,11 @@
       "brand": "Discover Andaman",
       "page": "andaman-monsoon-packages",
       "path": "clients/discover-andaman/andaman-monsoon-packages/",
-      "title": "Andaman Monsoon Packages 2026 – Best Andaman Packages",
+      "title": "Andaman Monsoon Packages 2026 | Discover Andaman Holidays Pvt Ltd",
       "original": "https://booking.discoverandaman.in/andaman-monsoon-packages/",
-      "source": "live",
+      "source": "saved copy",
       "state": "active",
-      "external_asset_count": 1
+      "external_asset_count": 0
     },
     {
       "client": "dr-anirudh",
@@ -1285,9 +1285,9 @@
       "brand": "Vedasmantra",
       "page": "kidney-stone",
       "path": "clients/vedasmantra/kidney-stone/",
-      "title": "Kidney Stone Consultation | Vedas Mantra – Vedas Mantra",
+      "title": "URSI Syrup – Kidney Stone Natural Treatment | Vedas Mantra",
       "original": "https://vedasmantra.com/kidney-stone/",
-      "source": "live",
+      "source": "saved copy",
       "state": "active",
       "external_asset_count": 0
     },
