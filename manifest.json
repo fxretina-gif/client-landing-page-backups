@@ -2,7 +2,7 @@
   "snapshot_date": "2026-12-01",
   "page_count": 204,
   "client_count": 39,
-  "asset_count": 3738,
+  "asset_count": 3755,
   "pages": [
     {
       "client": "age-minus",
@@ -1027,7 +1027,9 @@
         "popup_triggers": 33,
         "popup_templates": 3,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 2,
+        "youtube_players": 1
       }
     },
     {
@@ -1049,7 +1051,9 @@
         "popup_triggers": 1,
         "popup_templates": 1,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 1,
+        "youtube_players": 0
       }
     },
     {
@@ -1095,7 +1099,9 @@
         "popup_triggers": 29,
         "popup_templates": 3,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 3,
+        "youtube_players": 6
       }
     },
     {
@@ -1150,7 +1156,9 @@
         "popup_triggers": 27,
         "popup_templates": 2,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 3,
+        "youtube_players": 1
       }
     },
     {
@@ -1321,7 +1329,9 @@
         "unsupported_popup_ids": [
           "54"
         ],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 2,
+        "youtube_players": 0
       }
     },
     {
@@ -1672,7 +1682,9 @@
         "popup_triggers": 10,
         "popup_templates": 2,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 2,
+        "youtube_players": 0
       }
     },
     {
@@ -1691,12 +1703,14 @@
         "styles": 30,
         "revealed": 0,
         "counters": 8,
-        "popup_triggers": 16,
+        "popup_triggers": 32,
         "popup_templates": 1,
         "unsupported_popup_ids": [
           "1582"
         ],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 5,
+        "youtube_players": 0
       }
     },
     {
@@ -1718,7 +1732,9 @@
         "popup_triggers": 22,
         "popup_templates": 1,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 2,
+        "youtube_players": 5
       }
     },
     {
@@ -1740,7 +1756,9 @@
         "popup_triggers": 21,
         "popup_templates": 2,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 2,
+        "youtube_players": 1
       }
     },
     {
@@ -1770,10 +1788,12 @@
         "styles": 32,
         "revealed": 0,
         "counters": 8,
-        "popup_triggers": 25,
+        "popup_triggers": 32,
         "popup_templates": 2,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 3,
+        "youtube_players": 1
       }
     },
     {
@@ -1795,7 +1815,9 @@
         "popup_triggers": 5,
         "popup_templates": 2,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 0,
+        "youtube_players": 2
       }
     },
     {
@@ -2195,7 +2217,9 @@
         "popup_triggers": 15,
         "popup_templates": 1,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 2,
+        "youtube_players": 8
       }
     },
     {
@@ -2350,7 +2374,9 @@
         "popup_triggers": 4,
         "popup_templates": 1,
         "unsupported_popup_ids": [],
-        "unavailable_media": 0
+        "unavailable_media": 0,
+        "carousels": 1,
+        "youtube_players": 0
       }
     },
     {

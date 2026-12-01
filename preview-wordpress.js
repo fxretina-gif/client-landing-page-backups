@@ -90,7 +90,82 @@
         }
     }
 
+    function elementorCarouselOptions(settings) {
+        const slides = Number(settings.slides_to_show || settings.slides_per_view) || 3;
+        const step = Number(settings.slides_to_scroll) || 1;
+        const gap = Number(settings.image_spacing_custom?.size ?? settings.space_between?.size) || 0;
+        return {
+            slidesPerView: Number(settings.slides_to_show_mobile || settings.slides_per_view_mobile) || 1,
+            slidesPerGroup: Number(settings.slides_to_scroll_mobile) || 1,
+            spaceBetween: Number(settings.image_spacing_custom_mobile?.size || settings.space_between_mobile?.size || gap),
+            breakpoints: {
+                768: {
+                    slidesPerView: Number(settings.slides_to_show_tablet || settings.slides_per_view_tablet) || Math.min(slides, 2),
+                    slidesPerGroup: Number(settings.slides_to_scroll_tablet) || 1,
+                    spaceBetween: Number(settings.image_spacing_custom_tablet?.size || settings.space_between_tablet?.size || gap)
+                },
+                1025: { slidesPerView: slides, slidesPerGroup: step, spaceBetween: gap }
+            },
+            speed: settings.speed || 500,
+            effect: settings.effect === "fade" ? "fade" : "slide",
+            loop: settings.infinite === "yes" || settings.loop === "yes",
+            autoplay: settings.autoplay === "yes" && {
+                delay: settings.autoplay_speed || 5000,
+                pauseOnMouseEnter: settings.pause_on_hover === "yes",
+                disableOnInteraction: settings.pause_on_interaction === "yes"
+            }
+        };
+    }
+
+    function initializeCarousels() {
+        if (typeof window.Swiper !== "function") return;
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const selectors = ".bdt-static-carousel .swiper, .bdt-slider .swiper, .elementor-image-carousel-wrapper, .elementor-widget-testimonial-carousel .elementor-main-swiper";
+
+        for (const container of document.querySelectorAll(selectors)) {
+            const track = container.querySelector(":scope > .swiper-wrapper");
+            if (container.swiper || !track?.children.length) continue;
+            const bdt = container.closest(".bdt-static-carousel, .bdt-slider");
+            const widget = container.closest("[data-widget_type]");
+            const scope = bdt || widget;
+            const settings = JSON.parse(scope?.dataset.settings || "{}");
+            const options = bdt ? settings : elementorCarouselOptions(settings);
+            const prevEl = scope?.querySelector(".bdt-navigation-prev, .elementor-swiper-button-prev");
+            const nextEl = scope?.querySelector(".bdt-navigation-next, .elementor-swiper-button-next");
+            const pagination = scope?.querySelector(".swiper-pagination");
+
+            options.effect = options.effect === "carousel" ? "slide" : options.effect;
+            options.navigation = prevEl && nextEl ? { prevEl, nextEl } : false;
+            options.pagination = pagination ? { el: pagination, clickable: true } : false;
+            options.scrollbar = false;
+            options.watchSlidesProgress = true;
+            if (reducedMotion) {
+                options.autoplay = false;
+                options.speed = 0;
+            }
+            new window.Swiper(container, options);
+        }
+    }
+
+    function playVideo(link) {
+        const video = document.createElement("iframe");
+        video.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.previewYoutube + "?autoplay=1";
+        video.title = link.getAttribute("aria-label");
+        video.allow = "autoplay; encrypted-media; picture-in-picture";
+        video.allowFullscreen = true;
+        video.referrerPolicy = "strict-origin-when-cross-origin";
+        link.replaceWith(video);
+        video.focus();
+    }
+
     document.addEventListener("click", event => {
+        const video = event.target.closest("[data-preview-youtube]");
+        if (video && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+            event.preventDefault();
+            playVideo(video);
+            return;
+        }
+
         const trigger = event.target.closest("[data-preview-popup]");
         if (trigger) {
             event.preventDefault();
@@ -117,4 +192,6 @@
         event.preventDefault();
         tab.click();
     });
+
+    initializeCarousels();
 })();
