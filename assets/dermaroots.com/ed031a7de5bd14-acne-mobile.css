@@ -1,0 +1,103 @@
+/* Use the supplied, uncropped acne poster at the original mobile breakpoint. */
+@media (max-width: 576px) {
+    .acne-hero a,
+    .acne-hero picture {
+        display: block;
+        line-height: 0;
+    }
+
+    .acne-hero img.bannerimg1 {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+        object-fit: contain;
+    }
+
+    #booknow > .container {
+        padding: 0 3.7%;
+    }
+
+    #booknow .main-form-container {
+        padding: 7px 0 0;
+        align-items: stretch;
+    }
+
+    #booknow .flex-box {
+        width: 100%;
+    }
+
+    #booknow .form-box {
+        padding: 14px 6.8% 16px;
+        background: #fdfaf5;
+        border-radius: 16px;
+        box-shadow: none;
+    }
+
+    #booknow h5.heading {
+        width: 90%;
+        margin: 0 auto 17px;
+        padding-bottom: 7px;
+        font-size: clamp(21px, 5.55vw, 30px);
+        font-weight: 400;
+        line-height: 1.1;
+    }
+
+    #heroForm {
+        padding: 0;
+        margin: 0;
+        gap: 8px;
+    }
+
+    #heroForm .form-group {
+        flex: 0 0 100%;
+    }
+
+    #heroForm input:not([type="hidden"]),
+    #heroForm .form-select {
+        min-height: 36px;
+        height: 36px;
+        margin-bottom: 0;
+        padding: 0 12px;
+        border: 1.5px solid #a3635e;
+        border-radius: 5px;
+        background: rgba(167, 163, 159, 0.12);
+        color: #252525;
+        font-size: 16px;
+    }
+
+    #heroForm input::placeholder {
+        color: #555;
+        opacity: 1;
+    }
+
+    #heroForm .submitbtn {
+        min-height: 44px;
+        height: 44px;
+        margin-bottom: 0;
+        background: #f5bebe;
+        color: #352d2b;
+        border-radius: 5px;
+        font-size: clamp(18px, 4.6vw, 23px);
+        animation: none;
+    }
+
+    #heroForm .error:empty {
+        display: none;
+    }
+
+    #bookingModal .form-box h5.heading {
+        font-size: 24px;
+        line-height: 1.15;
+    }
+}
+
+.submitbtn:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.acne-hero-link:focus-visible,
+.formcontainer :is(input, select, button):focus-visible {
+    outline: 2px solid #65241e;
+    outline-offset: 3px;
+}

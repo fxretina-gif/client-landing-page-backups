@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#fff9f3"/><stop offset="1" stop-color="#f1d4c7"/></linearGradient>
+    <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#edc0ac"/><stop offset="1" stop-color="#f9e5d8"/></linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h720v500H0z"/>
+  <circle cx="638" cy="58" r="166" fill="#e6b9a4" opacity=".2"/>
+  <circle cx="80" cy="468" r="160" fill="#fff" opacity=".4"/>
+  <text x="360" y="103" text-anchor="middle" fill="#70291f" font-family="Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="2">QR678</text>
+  <text x="360" y="146" text-anchor="middle" fill="#704b42" font-family="Arial,sans-serif" font-size="23" letter-spacing="3">HAIR &amp; SCALP CARE</text>
+  <g transform="translate(160 182)">
+    <rect x="0" y="125" width="400" height="130" rx="24" fill="url(#skin)"/>
+    <path d="M0 139h400" stroke="#b77962" stroke-width="4"/>
+    <g fill="#f9e8dd" stroke="#b77962" stroke-width="4">
+      <path d="M76 139v38c0 35 48 35 48 0v-38"/>
+      <path d="M176 139v38c0 35 48 35 48 0v-38"/>
+      <path d="M276 139v38c0 35 48 35 48 0v-38"/>
+    </g>
+    <g fill="none" stroke="#70291f" stroke-width="8" stroke-linecap="round">
+      <path d="M100 180v-63C100 59 127 25 140 9c-45 28-50 75-40 171"/>
+      <path d="M200 180v-63C200 59 227 25 240 9c-45 28-50 75-40 171"/>
+      <path d="M300 180v-63C300 59 327 25 340 9c-45 28-50 75-40 171"/>
+    </g>
+    <g fill="#c68768"><circle cx="50" cy="194" r="5"/><circle cx="150" cy="224" r="5"/><circle cx="250" cy="218" r="5"/><circle cx="350" cy="194" r="5"/></g>
+  </g>
+</svg>

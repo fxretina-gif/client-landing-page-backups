@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta content="default-src 'self'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; worker-src 'self' blob:" http-equiv="Content-Security-Policy"/><meta content="noindex, nofollow" name="robots"/><script src="../../../preview-form-test.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Skin Age Check | Dermapurity Anti-Ageing</title>
+<meta content="Find your skin age with a quick photo-based skin scan and get your personalised Dermapurity anti-ageing treatment overview." name="description"/>
+<meta content="#fdf7f4" name="theme-color"/>
+
+<link id="fav" rel="icon"/>
+
+
+<link href="../../../assets/fonts.googleapis.com/e98bfb81476140-css2.css" rel="stylesheet"/>
+<style>
+:root{
+  --cream:#fdf7f4; --mist:#fbeef1; --pink:#f6a9b6; --rose:#e8879b; --rose-d:#c9667c;
+  --gold:#d8b56d; --gold-d:#b8933f; --ink:#2b2320; --ink-2:#6b5a52; --line:#eadcd4;
+  --ok:#5fae8b; --warn:#e3a44b; --bad:#d8616f; --under:#8fb3d9;
+  --display:"Quicksand", ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;overflow:hidden}
+button,input{font:inherit;color:inherit}
+.app{position:fixed;inset:0;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:14px 20px 8px;max-width:760px;width:100%;margin:0 auto;position:relative;z-index:3}
+.bar img{height:38px;width:auto}
+.back{border:0;background:none;display:flex;align-items:center;gap:6px;font-size:15px;color:var(--ink-2);cursor:pointer;padding:8px 6px;border-radius:8px;visibility:hidden}
+.back.show{visibility:visible}
+.back:focus-visible,.opt:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prog{height:3px;background:var(--line);max-width:720px;width:calc(100% - 40px);margin:0 auto;border-radius:3px;overflow:hidden;opacity:0;transition:opacity .3s}
+.prog.show{opacity:1}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--gold));transition:width .45s ease}
+.stage{flex:1;position:relative;overflow:hidden}
+.screen{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:28px 22px 60px;display:flex;justify-content:center;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s .45s}
+.screen.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.screen.up{transform:translateY(-24px)}
+.wrap{width:100%;max-width:620px;margin:auto 0}
+.qnum{font-size:14px;color:var(--gold-d);font-weight:600;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+h1,h2{font-family:var(--display);font-weight:700;letter-spacing:-.01em;line-height:1.18}
+h1{font-size:clamp(34px,7vw,52px)}
+h2{font-size:clamp(26px,5.4vw,38px);margin-bottom:10px}
+.sub{font-size:17px;line-height:1.55;color:var(--ink-2);margin-bottom:26px;max-width:52ch}
+.opts{display:grid;gap:10px;margin-bottom:18px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;font-size:17px;cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+.opt:hover{border-color:var(--pink)}
+.opt:active{transform:scale(.99)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:7px;border:1.5px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--ink-2);background:var(--cream)}
+.opt.sel{border-color:var(--rose);background:var(--mist)}
+.opt.sel .k{background:var(--rose);border-color:var(--rose);color:#fff}
+.opt .tick{margin-left:auto;opacity:0;color:var(--rose-d);font-weight:700}
+.opt.sel .tick{opacity:1}
+.field{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--line);padding:6px 2px;margin-bottom:10px;transition:border-color .2s}
+.field:focus-within{border-color:var(--rose)}
+.field input{border:0;background:transparent;font-family:var(--display);font-size:clamp(30px,7vw,44px);font-weight:600;width:100%;min-width:0;outline:none;padding:4px 0}
+.field input::placeholder{color:#cdbdb4}
+.field .unit{font-size:20px;color:var(--ink-2);font-weight:600;white-space:nowrap}
+.fields{display:flex;gap:16px}
+.fields .field{flex:1}
+.pre{font-family:var(--display);font-size:clamp(26px,6vw,38px);color:var(--ink-2);font-weight:600}
+.livebmi{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:6px 0 14px;min-height:62px}
+.livebmi b{font-family:var(--display);font-size:30px;min-width:64px}
+.livebmi .cat{margin-top:0}
+.lbl{font-size:14px;font-weight:600;color:var(--ink-2);margin:4px 0 -4px}
+.goalinfo{background:var(--mist);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.5;margin-bottom:14px}
+.err{min-height:22px;color:var(--bad);font-size:15px;margin-bottom:12px}
+.hint{font-size:14px;color:var(--ink-2);margin:-2px 0 16px;line-height:1.5}
+.toggle{display:inline-flex;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:3px;margin-bottom:18px}
+.toggle button{border:0;background:none;padding:7px 14px;border-radius:7px;font-size:14px;font-weight:600;cursor:pointer;color:var(--ink-2)}
+.toggle button.on{background:var(--ink);color:#fff}
+.btn{text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;background:var(--ink);color:#fff;font-weight:600;font-size:17px;padding:15px 26px;border-radius:12px;transition:transform .1s,opacity .2s,background .2s}
+.btn:hover{background:#43362f}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{opacity:.35;cursor:not-allowed}
+.btn.gold{background:var(--gold-d)}
+.btn.gold:hover{background:#a3802f}
+.btn.wa{background:#1aa979}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.block{width:100%}
+.enter{font-size:13px;color:var(--ink-2);margin-left:12px}
+.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.small{font-size:13px;color:var(--ink-2);line-height:1.5}
+
+/* intro */
+.intro .wrap{text-align:left}
+.lotus-mark{width:84px;height:84px;margin-bottom:22px}
+.intro h1{margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14px;color:var(--ink-2)}
+
+/* gauge */
+.gauge{position:relative;width:100%;max-width:420px;margin:6px auto 0}
+.gauge svg{width:100%;display:block}
+.gauge .needle{transform-origin:200px 200px;transition:transform 1.6s cubic-bezier(.2,1.1,.3,1)}
+.gauge-read{text-align:center;margin-top:-4px;position:relative}
+.gauge-read b{font-family:var(--display);font-size:52px;line-height:1;display:block}
+.cat{display:inline-block;margin-top:8px;padding:5px 12px;border-radius:999px;font-size:14px;font-weight:700;color:#fff}
+.teaser{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;gap:14px;align-items:center}
+.lock{flex:none;width:42px;height:42px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--rose-d)}
+.blurline{filter:blur(5px);user-select:none}
+
+/* photo */
+.upload{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:2px dashed var(--pink);background:#fff;border-radius:18px;padding:34px 18px;text-align:center;cursor:pointer;margin-bottom:16px}
+.upload b{font-size:18px}
+.guides{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.guides div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--ink-2)}
+.cropbox{position:relative;max-width:420px;margin-left:auto;margin-right:auto;border-radius:16px;overflow:hidden;background:#000;touch-action:none;user-select:none;margin-bottom:10px;max-height:62vh;display:flex;justify-content:center}
+.cropbox canvas{display:block;max-width:100%;max-height:62vh;height:auto}
+.cropbox .inner{position:relative;line-height:0}
+.mask{position:absolute;left:0;right:0;top:0;background:rgba(246,169,182,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:700;font-size:14px;line-height:1.2}
+.cut{position:absolute;left:0;right:0;height:0;border-top:3px solid var(--gold)}
+.cut span{position:absolute;left:50%;top:-17px;transform:translateX(-50%);background:var(--gold-d);color:#fff;font-size:12px;font-weight:700;padding:7px 12px;border-radius:999px;white-space:nowrap;line-height:1;cursor:ns-resize}
+.pstatus{font-size:14px;color:var(--ink-2);margin-bottom:14px;min-height:20px}
+.consent{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:16px;font-size:14px;line-height:1.5;cursor:pointer}
+.consent input{width:20px;height:20px;accent-color:var(--rose-d);flex:none;margin-top:2px}
+
+/* analysing */
+.analyse{text-align:center}
+.ring{width:120px;height:120px;margin:0 auto 26px;border-radius:50%;border:6px solid var(--mist);border-top-color:var(--rose);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.alist{list-style:none;display:inline-block;text-align:left;margin-top:16px}
+.alist li{padding:6px 0;color:var(--ink-2);opacity:.35;transition:opacity .3s}
+.alist li.done{opacity:1;color:var(--ink)}
+.alist li.done::before{content:"✓ ";color:var(--ok);font-weight:700}
+
+/* bmi card */
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 20px;box-shadow:0 18px 40px -26px rgba(43,35,32,.35)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.stat{background:var(--cream);border-radius:14px;padding:14px}
+.stat small{display:block;font-size:13px;color:var(--ink-2);margin-bottom:4px}
+.stat b{font-family:var(--display);font-size:26px}
+.stat em{font-style:normal;font-size:14px;color:var(--ink-2);font-weight:600}
+.est{margin-top:12px;background:linear-gradient(135deg,var(--mist),#fff6e6);border:1px solid #f1d9c9;border-radius:16px;padding:18px}
+.est b{font-family:var(--display);font-size:34px;color:var(--rose-d);display:block;line-height:1.1;margin:4px 0}
+.risk{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700;color:#fff}
+
+/* report */
+.report-img{width:100%;border-radius:14px;display:block;box-shadow:0 22px 50px -28px rgba(43,35,32,.45);background:#fff}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+
+/* thanks */
+.prog-card{background:var(--ink);color:#fff;border-radius:20px;padding:22px;margin:22px 0}
+.prog-card h3{font-family:var(--display);font-size:22px;margin-bottom:6px}
+.prog-card .price{font-family:var(--display);font-size:30px;color:var(--gold);margin:10px 0 2px}
+.prog-card p{color:#e9ddd6;font-size:15px;line-height:1.55}
+.prog-card ul{list-style:none;margin:14px 0 4px;display:grid;gap:6px}
+.prog-card li{font-size:15px;color:#f3e9e3}
+.prog-card li::before{content:"•";color:var(--pink);margin-right:8px}
+
+@media (max-width:520px){
+  .opts.two{grid-template-columns:1fr}
+  .enter{display:none}
+  .guides{grid-template-columns:1fr}
+  .btn{padding:15px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  .screen,.gauge .needle,.prog i{transition:none!important}
+  .ring{animation-duration:3s}
+}
+/* ---- skin funnel additions ---- */
+.age-field input{max-width:180px}
+.shot-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.shot{display:flex;flex-direction:column;align-items:center;gap:8px;border:2px dashed var(--pink);background:#fff;border-radius:16px;padding:22px 10px;cursor:pointer;text-align:center;font-weight:600}
+.shot-btns.one{grid-template-columns:1fr}
+.shot.alt{border-style:solid;border-color:var(--line)}
+.faceguide{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}
+.faceguide svg{flex:none}
+.facebox{position:relative;border-radius:18px;overflow:hidden;background:#1d1715;max-width:420px;margin:0 auto 12px;line-height:0}
+.facebox canvas{width:100%;height:auto;display:block}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0 12px}
+.checks li{font-size:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;color:var(--ink-2)}
+.checks li.ok{color:var(--ink)}
+.checks li.ok::before{content:"✓ ";color:var(--ok);font-weight:700}
+.checks li.no{color:var(--bad)}
+.checks li.no::before{content:"✕ ";font-weight:700}
+.scanwrap{position:relative;max-width:360px;margin:0 auto 18px;border-radius:20px;overflow:hidden;line-height:0;background:#1d1715}
+.scanwrap canvas{width:100%;height:auto;display:block}
+.scanline{position:absolute;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);box-shadow:0 0 18px 4px rgba(216,181,109,.55);animation:scan 2.2s ease-in-out infinite}
+@keyframes scan{0%{top:4%}50%{top:94%}100%{top:4%}}
+.agecard{display:flex;align-items:center;justify-content:center;gap:22px;margin:8px 0 6px}
+.agecard .big{text-align:center}
+.agecard .big b{font-family:var(--display);font-size:72px;line-height:1;display:block;color:var(--rose-d)}
+.agecard .big.me b{color:var(--ink);font-size:44px}
+.agecard .vs{color:var(--ink-2);font-weight:600}
+.agenote{text-align:center;font-size:15px;color:var(--ink-2);margin-bottom:18px;line-height:1.5}
+.bars{display:grid;gap:12px}
+.bar-row{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;font-size:15px}
+.bar-row .lv{font-size:13px;font-weight:700}
+.bar-row .track{grid-column:1/3;height:9px;border-radius:9px;background:var(--mist);overflow:hidden}
+.bar-row .track i{display:block;height:100%;width:0;border-radius:9px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.recs{display:grid;gap:10px;margin-top:6px}
+.rec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.rec b{font-family:var(--display);font-size:19px}
+.rec p{font-size:14px;color:var(--ink-2);line-height:1.5;margin-top:3px}
+.rec .why{color:var(--rose-d);font-weight:600}
+.guide{display:flex;gap:10px;align-items:flex-start;background:#fff6e6;border:1px solid #efd9ab;border-radius:12px;padding:11px 13px;font-size:14px;line-height:1.5;color:#5c4a2a;margin:12px 0}
+.guide svg{flex:none;margin-top:2px}
+.sect{font-family:var(--display);font-size:20px;font-weight:700;margin:22px 0 10px}
+@media (max-width:520px){ .checks{grid-template-columns:1fr} }
+@media (prefers-reduced-motion:reduce){ .scanline{animation:none;top:50%} .bar-row .track i{transition:none} }
+</style>
+<!-- Meta Pixel Code -->
+
+
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<div class="app">
+<div class="bar">
+<button aria-label="Go back" class="back" id="back">
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24" width="18"><path d="M15 18l-6-6 6-6"></path></svg>Back
+    </button>
+<img alt="Dermapurity" height="38" src="data:image/webp;base64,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" width="95"/>
+<span style="width:64px"></span>
+</div>
+<div class="prog" id="prog"><i></i></div>
+<main class="stage" id="stage"></main>
+</div>
+<template id="tpl-intro">
+<section class="screen intro" data-key="intro">
+<div class="wrap">
+<svg aria-hidden="true" class="lotus-mark" viewbox="0 0 84 84"><circle cx="42" cy="42" fill="#fbeef1" r="41"></circle><g fill="none" stroke="#e8879b" stroke-linecap="round" stroke-width="2.2"><ellipse cx="42" cy="40" rx="15" ry="19"></ellipse><path d="M34 36h3M47 36h3M38 49c2.5 2 5.5 2 8 0"></path><path d="M18 22h8M18 22v8M66 22h-8M66 22v8M18 62h8M18 62v-8M66 62h-8M66 62v-8"></path></g></svg>
+<p class="qnum">How old does your skin look?</p>
+<h1>Check which <span style="white-space:nowrap">anti-ageing</span> treatment suits you best</h1>
+<p class="sub">Answer 8 quick questions and take a selfie. Our skin scan checks lines, pigmentation, texture and under-eyes, then shows your skin age with general treatment guidelines.</p>
+<div class="chips"><span class="chip">Free skin report</span><span class="chip">No app needed</span><span class="chip">GK-1 &amp; Pitampura</span></div>
+<button class="btn gold" data-next="">Check my skin age</button>
+<p class="small" style="margin-top:18px">For adults 18+. Your photo is analysed on your phone and stored privately for your doctor.</p>
+<div class="guide"><svg fill="none" height="18" stroke="#b8933f" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span data-guide="">Your report gives general treatment guidelines based on your photo. Your final guidelines and treatment will be shared by the doctor.</span></div>
+</div>
+</section>
+</template>
+<template id="tpl-photo">
+<section class="screen" data-key="selfie">
+<div class="wrap">
+<p class="qnum" data-qnum=""></p>
+<h2>Take a selfie for your skin scan</h2>
+<p class="sub" style="margin-bottom:12px">Face the camera in daylight, without makeup or filters, hair away from your face.</p>
+<div class="guide"><svg fill="none" height="18" stroke="#b8933f" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span data-guide="">We use your photo to share general treatment guidelines. Your final guidelines and treatment will be shared by the doctor.</span></div>
+<div id="pick">
+<div class="faceguide">
+<svg aria-hidden="true" height="64" viewbox="0 0 56 64" width="56"><ellipse cx="28" cy="30" fill="none" rx="18" ry="23" stroke="#e8879b" stroke-dasharray="5 4" stroke-width="2.4"></ellipse><path d="M21 27h3M32 27h3M23 39c3 2.5 7 2.5 10 0" stroke="#2b2320" stroke-linecap="round" stroke-width="2"></path></svg>
+<p class="small">Hold the phone at eye level, about an arm's length away. Glasses off if possible.</p>
+</div>
+<div class="shot-btns one">
+<button class="shot" id="camBtn" type="button"><svg fill="none" height="30" stroke="#c9667c" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="30"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Take selfie</button>
+</div>
+<input accept="image/*" capture="user" hidden="" id="camInput" type="file"/>
+</div>
+<div hidden="" id="liveCamera">
+<div class="facebox" style="position:relative">
+<video autoplay="" id="camVideo" muted="" playsinline="" style="width:100%;border-radius:12px;transform:scaleX(-1)"></video>
+</div>
+<div class="shot-btns" style="margin-top:14px">
+<button class="shot" id="captureBtn" type="button"><svg fill="none" height="30" stroke="#c9667c" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="30"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" fill="#c9667c" r="3.5"></circle></svg>Capture</button>
+<button class="shot alt" id="cancelCam" type="button"><svg fill="none" height="30" stroke="#6b5a52" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="30"><path d="M18 6L6 18M6 6l12 12"></path></svg>Cancel</button>
+</div>
+</div>
+<div hidden="" id="review">
+<div class="facebox"><canvas id="faceCanvas"></canvas></div>
+<p class="pstatus" id="fstatus">Checking your photo…</p>
+<ul class="checks" id="checks"></ul>
+<button class="btn ghost" id="retake" style="margin-bottom:14px">Take another photo</button>
+</div>
+<label class="consent"><input id="consent" type="checkbox"/><span>I agree that Dermapurity may store this photo privately so the doctor can review my skin. It is never used in ads.</span></label>
+<div class="err" data-err=""></div>
+<button class="btn gold block" disabled="" id="scanGo">Scan my skin</button>
+</div>
+</section>
+</template>
+<template id="tpl-scan">
+<section class="screen analyse" data-key="scanning">
+<div class="wrap">
+<div class="scanwrap"><canvas id="scanCanvas"></canvas><div class="scanline"></div></div>
+<h2 style="font-size:26px">Scanning your skin</h2>
+<ul class="alist" id="alist">
+<li>Mapping 478 face points</li>
+<li>Checking lines on forehead and around eyes</li>
+<li>Measuring pigmentation and texture</li>
+<li>Matching treatments at your branch</li>
+</ul>
+<div class="guide"><svg fill="none" height="18" stroke="#b8933f" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span data-guide="">These are general treatment guidelines based on your photo. Your final guidelines and treatment will be shared by the doctor.</span></div>
+</div>
+</section>
+</template>
+<template id="tpl-result">
+<section class="screen" data-key="result">
+<div class="wrap">
+<div class="card">
+<p class="qnum" id="rHello"></p>
+<div class="agecard">
+<div class="big"><b id="rSkinAge">0</b><span class="small">Skin age</span></div>
+<span class="vs">vs</span>
+<div class="big me"><b id="rAge"></b><span class="small">Your age</span></div>
+</div>
+<p class="agenote" id="rNote"></p>
+<div class="bars" id="rBars"></div>
+<p class="sect">General treatment guidelines</p>
+<div class="guide"><svg fill="none" height="18" stroke="#b8933f" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span data-guide="">These are general treatment guidelines based on your photo. Your final guidelines and treatment will be shared by the doctor.</span></div>
+<div class="recs" id="rRecs"></div>
+<p class="small" id="rBasis" style="margin-top:14px"></p>
+</div>
+<button class="btn gold block" data-next="" style="margin-top:18px">Get my skin report</button>
+</div>
+</section>
+</template>
+<template id="tpl-thanks">
+<section class="screen" data-key="thanks">
+<div class="wrap">
+<h2 id="tyTitle">You're all set</h2>
+<p class="sub" id="tySub"></p>
+<div class="card" style="margin-bottom:18px">
+<p class="qnum" id="rHello"></p>
+<div class="agecard">
+<div class="big"><b id="rSkinAge">0</b><span class="small">Skin age</span></div>
+<span class="vs">vs</span>
+<div class="big me"><b id="rAge"></b><span class="small">Your age</span></div>
+</div>
+<p class="agenote" id="rNote"></p>
+<div class="bars" id="rBars"></div>
+<p class="sect">General treatment guidelines</p>
+<div class="recs" id="rRecs"></div>
+<p class="small" id="rBasis" style="margin-top:14px"></p>
+</div>
+<img alt="Your Dermapurity skin report" class="report-img" id="reportImg" style="margin-bottom:14px"/>
+<div class="actions" style="margin-bottom:18px">
+<button class="btn ghost" id="saveReport">Save report</button>
+<button class="btn ghost" id="shareReport">Share report</button>
+</div>
+<a class="btn block" href="https://wa.me/919717076048?text=Hi%2C%20I%20just%20completed%20my%20skin%20age%20scan%20on%20Dermapurity.%20I%27d%20like%20to%20book%20a%20consultation." id="whatsappBtn" rel="noopener" style="background:#25D366;margin-top:16px" target="_blank"><svg fill="#fff" height="20" viewbox="0 0 24 24" width="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg> WhatsApp Us</a>
+<div class="guide" style="margin-top:14px"><svg fill="none" height="18" stroke="#b8933f" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span data-guide="">These are general treatment guidelines based on your photo. Your final guidelines and treatment will be shared by the doctor.</span></div>
+<p class="small" style="margin-top:8px">Your skin report is not a medical diagnosis.</p>
+</div>
+</section>
+</template>
+<script>
+/* ======================= CONFIG — check before going live ======================= */
+const CONFIG = {
+  SHEET_WEBHOOK: "about:blank",
+  DRIVE_UPLOAD: "about:blank",
+  DRIVE_FOLDER: "1rl8RTvB8e9wlPVtEIv2MicAg3NX1tXn9",
+  GTM_ID: "__GTM_ID__",                     // e.g. GTM-ABC1234
+  WHATSAPP: "+919717076048"
+};
+/* Treatments offered (all listed on dermapuritys.com). Edit branches / wording with the clinic.
+   tags = which concerns it addresses (0–1 weight). minAge = youngest age it is suggested for. */
+const TREATMENTS = [
+  {name:'Botox', what:"Softens forehead lines, frown lines and crow's feet.", tags:{lines:1}, minAge:25, branches:['GK-1','Pitampura']},
+  {name:'HIFU Treatment', what:'Non-surgical ultrasound lift for sagging skin and jawline.', tags:{sagging:1, lines:.35}, minAge:30, branches:['GK-1','Pitampura']},
+  {name:'Dermal Fillers', what:'Restores lost volume in cheeks, under-eyes and smile lines.', tags:{volume:1, undereye:.45}, minAge:28, branches:['GK-1','Pitampura']},
+  {name:'Morpheus Treatment', what:'Radiofrequency microneedling for wrinkles, pores and firmness.', tags:{texture:.7, lines:.5, sagging:.5}, minAge:27, branches:['GK-1','Pitampura']},
+  {name:'Skin Tightening Treatment', what:'Firms loose skin on the face and neck.', tags:{sagging:.9, lines:.3}, minAge:30, branches:['GK-1','Pitampura']},
+  {name:'Mesobotox Treatment', what:'Instant uplift with smaller-looking pores and smoother skin.', tags:{texture:.6, lines:.4, dullness:.3}, minAge:22, branches:['GK-1','Pitampura']},
+  {name:'Hydration Injections', what:'Deep hydration for dull, tired-looking skin.', tags:{dullness:1, lines:.25}, minAge:20, branches:['GK-1','Pitampura']},
+  {name:'PDRN Skin Boosters', what:'Improves skin quality, glow and early fine lines.', tags:{dullness:.6, texture:.5, lines:.3}, minAge:22, branches:['GK-1','Pitampura']},
+  {name:'Opus Plasma Treatment', what:'Collagen booster for rough texture and fine lines.', tags:{texture:.8, lines:.4}, minAge:25, branches:['GK-1','Pitampura']},
+  {name:'4D ClearLift', what:'Laser lift and glow with no downtime.', tags:{sagging:.5, dullness:.5, lines:.3}, minAge:28, branches:['GK-1','Pitampura']},
+  {name:'Pigmentation Treatment', what:'Targets dark spots and uneven pigmentation.', tags:{pigmentation:1}, minAge:18, branches:['GK-1','Pitampura']},
+  {name:'Chemical Peel', what:'Brightens tone and smooths texture.', tags:{pigmentation:.5, dullness:.5, texture:.4}, minAge:18, branches:['GK-1','Pitampura']},
+  {name:'HydraFacial', what:'Deep cleanse and glow for congested pores.', tags:{texture:.5, dullness:.6}, minAge:18, branches:['GK-1','Pitampura']},
+  {name:'Puffy Eye Treatment', what:'Treats puffiness and tired-looking under-eyes.', tags:{undereye:1}, minAge:20, branches:['GK-1','Pitampura']},
+  {name:'Jawline Definition', what:'Sharper, more defined jaw and chin profile.', tags:{sagging:.45, volume:.45}, minAge:25, branches:['GK-1','Pitampura']},
+  {name:'Double Chin Removal', what:'Reduces fullness under the chin.', tags:{doublechin:1}, minAge:20, branches:['GK-1','Pitampura']}
+];
+/* ============================================================================== */
+
+/* some sandboxes (e.g. in-app previews) strip console methods; libraries still call them */
+(function(){ try{ const c=window.console=window.console||{}; const base=typeof c.log==='function'?c.log.bind(c):function(){}; ['log','info','warn','error','debug'].forEach(m=>{ if(typeof c[m]!=='function') c[m]=base; }); }catch(e){} })();
+const log = (...a) => { try { const c = window.console; if (c && typeof c.log === 'function') c.log(...a); } catch(e) {} };
+const LOGO_SRC = document.querySelector('.bar img').src;
+document.getElementById('fav').href = LOGO_SRC;
+const isSet = v => v && !/^__.*__$/.test(v);
+let SID = 'S00'; // will be replaced with sequential ID from server
+const S = {};
+// fetch sequential session ID from Apps Script
+if (isSet(CONFIG.DRIVE_UPLOAD)) {
+  fetch(CONFIG.DRIVE_UPLOAD+'?folder='+encodeURIComponent(CONFIG.DRIVE_FOLDER)).then(r=>r.json()).then(j=>{ if(j.session_id) SID=j.session_id; log('session ID:', SID); }).catch(()=>{});
+}
+window.dataLayer = window.dataLayer || [];
+const dl = (event, extra={}) => dataLayer.push({event, funnel:'dp_skin', ...extra}); // never push face or skin data
+
+if (isSet(CONFIG.GTM_ID)) {
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='about:blank'+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',CONFIG.GTM_ID);
+}
+
+/* ---------- Attribution ---------- */
+const qs = new URLSearchParams(location.search);
+const ATTR = {};
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'].forEach(k=>{ if(qs.get(k)) ATTR[k]=qs.get(k); });
+ATTR.referrer = document.referrer || ''; ATTR.page_url = location.href; ATTR.user_agent = navigator.userAgent;
+fetch('https://api.ipify.org?format=json').then(r=>r.json()).then(j=>{ATTR.ip=j.ip}).catch(()=>{});
+
+/* ---------- Webhook (Albato → Google Sheet) ---------- */
+const FIELD_MAP = {
+  gender:'Gender', age:'Age', concerns:'What bothers you most about your skin?',
+  lifestyle:'Which of these apply to you?', tried_before:'What have you tried before?',
+  name:'Name', phone:'WhatsApp Number', area:'City/Area', branch:'branch',
+  photo_consent:'photo_consent', scan_status:'scan_status', skin_age:'skin_age', report_id:'report_id',
+  score_lines:'score_lines', score_sagging:'score_sagging', score_pigmentation:'score_pigmentation',
+  score_texture:'score_texture', score_dullness:'score_dullness', score_undereye:'score_undereye',
+  top_concerns:'top_concerns', recommended_treatments:'recommended_treatments',
+  photo_url:'Photo Link', report_url:'Report Link', report_viewed:'report_viewed',
+  utm_source:'utm_source', utm_medium:'utm_medium', utm_campaign:'utm_campaign', utm_content:'utm_content',
+  utm_term:'utm_term', fbclid:'fbclid', gclid:'gclid', referrer:'referrer', page_url:'URL', user_agent:'user_agent', ip:'ip',
+  created_at:'created_at'
+};
+const ALL_FIELDS = ['URL','Gender','Age','What bothers you most about your skin?','Which of these apply to you?',
+  'What have you tried before?','Name','WhatsApp Number','City/Area','branch',
+  'photo_consent','scan_status','skin_age','report_id',
+  'score_lines','score_sagging','score_pigmentation','score_texture','score_dullness','score_undereye',
+  'top_concerns','recommended_treatments','Photo Link','Report Link','report_viewed',
+  'utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid',
+  'referrer','user_agent','ip','created_at'];
+const _acc = {};
+/* accumulate data without sending */
+function acc(data={}) {
+  Object.entries(data).forEach(([k,v])=>{
+    if (v===undefined || v===null || k==='photo_base64') return;
+    const mapped = FIELD_MAP[k] || k;
+    _acc[mapped] = Array.isArray(v) ? v.join(', ') : String(v);
+  });
+}
+/* accumulate + send webhook (only at checkpoints: phone & report) */
+function send(step, idx, data={}) {
+  acc(data);
+  const payload = {session_id:SID, step, step_index:String(idx), timestamp:new Date().toISOString()};
+  ALL_FIELDS.forEach(k=>{ payload[k] = _acc[k]||''; });
+  if (!isSet(CONFIG.SHEET_WEBHOOK)) { log('[demo mode] sheet', step, payload); return Promise.resolve(); }
+  return fetch(CONFIG.SHEET_WEBHOOK, {method:'POST', headers:{'Content-Type':'application/json'}, keepalive:true, body:JSON.stringify(payload)}).catch(e=>log('sheet send failed', e));
+}
+
+/* ---------- Google Drive upload (photo / report) ---------- */
+function uploadToDrive(b64, type) {
+  if (!isSet(CONFIG.DRIVE_UPLOAD)) { log('[demo mode] drive upload', type); return Promise.resolve(null); }
+  const fd = new FormData();
+  fd.append('session_id', SID);
+  fd.append('type', type);
+  fd.append('folder', CONFIG.DRIVE_FOLDER);
+  fd.append('data', b64);
+  return fetch(CONFIG.DRIVE_UPLOAD, {method:'POST', body:fd})
+    .then(r=>r.json()).then(j=>{ log('drive upload', type, j.url); return j.url||null; }).catch(e=>{ log('drive upload failed', e); return null; });
+}
+
+/* ---------- Steps ---------- */
+const AREAS = [
+  ['South Delhi','GK-1'],['Central / East Delhi','GK-1'],['North Delhi','Pitampura'],['West Delhi / Rohini','Pitampura'],
+  ['Gurgaon','GK-1'],['Noida / Ghaziabad','GK-1'],['Faridabad','GK-1'],['Other city','GK-1']
+];
+const CONCERNS = [
+  ['Fine lines & wrinkles','lines'],['Sagging or loose skin','sagging'],['Dark spots & pigmentation','pigmentation'],
+  ['Open pores & rough texture','texture'],['Dull, tired skin','dullness'],['Dark circles or puffy eyes','undereye'],
+  ['Hollow cheeks or thin lips','volume'],['Double chin','doublechin']
+];
+const LIFESTYLE = ['Long hours in the sun','Less than 6 hours of sleep','I rarely use sunscreen','I smoke','High stress or long screen time','I drink little water','None of these'];
+const TRIED = ['Facials','Chemical peels','Laser treatments','Botox or fillers','HIFU or skin tightening','Nothing yet'];
+const STEPS = [
+  {key:'intro', tpl:'tpl-intro'},
+  {key:'gender', type:'choice', q:'First, are you…', sub:'Skin ages differently for women and men.', opts:['Female','Male'], two:true},
+  {key:'age', type:'number', q:'How old are you?', unit:'years', min:18, max:80, ph:'32', hint:'We compare this with how old your skin looks.'},
+  {key:'concerns', type:'multi', q:'What bothers you most about your skin?', sub:'Pick all that apply.', opts:CONCERNS.map(c=>c[0])},
+  {key:'lifestyle', type:'multi', q:'Which of these apply to you?', sub:'These speed up skin ageing.', opts:LIFESTYLE},
+  {key:'tried_before', type:'multi', q:'What have you tried before?', sub:'Pick all that apply.', opts:TRIED},
+  {key:'name', type:'text', q:'Who is this skin report for?', sub:'Your name will appear on your report.', ph:'Your full name'},
+  {key:'phone', type:'phone', q:'Your WhatsApp number, {name}', sub:'We send your report here. Our team may call to explain it.'},
+  {key:'area', type:'choice', q:'Which city or area do you live in?', sub:'We will connect you with your nearest Dermapurity branch.', opts:AREAS.map(a=>a[0]), two:true},
+  {key:'selfie', tpl:'tpl-photo'},
+  {key:'scanning', tpl:'tpl-scan', progress:false},
+  {key:'result', tpl:'tpl-result', progress:false},
+  {key:'thanks', tpl:'tpl-thanks', progress:false}
+];
+const QKEYS = STEPS.filter(s=>s.type || s.key==='selfie').map(s=>s.key);
+
+/* ---------- Rendering ---------- */
+const stage = document.getElementById('stage');
+const esc = s => String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function el(html){ const t=document.createElement('template'); t.innerHTML=html.trim(); return t.content.firstElementChild; }
+function buildScreen(step){
+  if (step.tpl) return document.getElementById(step.tpl).content.firstElementChild.cloneNode(true);
+  const L='ABCDEFGHIJ'; let body='';
+  if (step.type==='choice'||step.type==='multi') {
+    body = `<div class="opts ${step.two?'two':''}">`+step.opts.map((o,i)=>`<button class="opt" data-val="${esc(o)}"><span class="k">${L[i]}</span>${esc(o)}<span class="tick">✓</span></button>`).join('')+`</div><div class="err" data-err></div>`
+      + (step.type==='multi'?`<div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>`:'');
+  } else if (step.type==='number') {
+    body = `<label class="field age-field"><input type="number" inputmode="numeric" placeholder="${step.ph}" aria-label="${esc(step.q)}"><span class="unit">${step.unit}</span></label><p class="hint">${step.hint||''}</p><div class="err" data-err></div><div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>`;
+  } else if (step.type==='text') {
+    body = `<label class="field"><input type="text" autocomplete="name" placeholder="${step.ph}" maxlength="60" aria-label="Your name"></label><div class="err" data-err></div><div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>`;
+  } else if (step.type==='phone') {
+    body = `<label class="field"><span class="pre">+91</span><input type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="98100 12345" maxlength="10" aria-label="WhatsApp number"></label><div class="err" data-err></div><div class="row"><button class="btn gold" data-ok>Continue</button><span class="enter">press Enter ↵</span></div><p class="small" style="margin-top:16px">By continuing you agree to be contacted by Dermapurity about your report.</p>`;
+  }
+  return el(`<section class="screen" data-key="${step.key}"><div class="wrap"><p class="qnum" data-qnum></p><h2 data-q>${esc(step.q)}</h2>${step.sub?`<p class="sub">${esc(step.sub)}</p>`:'<div style="height:14px"></div>'}${body}</div></section>`);
+}
+const screens = STEPS.map(step=>{ const s=buildScreen(step); stage.appendChild(s); wire(step,s); return s; });
+let cur=-1; const hist=[];
+const setErr=(scr,m)=>{ const e=scr.querySelector('[data-err]'); if(e) e.textContent=m||''; };
+
+function go(i, back=false){
+  if (i===cur) return;
+  const prev=screens[cur];
+  if (prev){ prev.classList.remove('on'); prev.classList.toggle('up', !back); }
+  if (!back && cur>=0) hist.push(cur);
+  cur=i; const step=STEPS[i], scr=screens[i];
+  scr.classList.remove('up');
+  if (step.onEnter) step.onEnter(scr);
+  const qi=QKEYS.indexOf(step.key), qn=scr.querySelector('[data-qnum]');
+  if (qn && qi>=0) qn.textContent=`Question ${qi+1} of ${QKEYS.length}`;
+  const qEl=scr.querySelector('[data-q]');
+  if (qEl && step.q && step.q.includes('{name}')) qEl.textContent=step.q.replace('{name}', (S.name||'').split(' ')[0]||'you');
+  requestAnimationFrame(()=>{ scr.classList.add('on'); scr.scrollTop=0; });
+  if(step.key==='thanks') window.history.pushState(null,'','/thankyou');
+  const prog=document.getElementById('prog');
+  prog.classList.toggle('show', step.progress!==false && step.key!=='intro');
+  if (qi>=0) prog.firstElementChild.style.width=(qi/QKEYS.length)*100+'%';
+  document.getElementById('back').classList.toggle('show', hist.length>0 && !['intro','scanning','result','report','thanks'].includes(step.key));
+  setTimeout(()=>{ const inp=scr.querySelector('input[type=number],input[type=text],input[type=tel]'); if(inp && matchMedia('(pointer:fine)').matches) inp.focus(); },380);
+  // send ATTR on first data step only (gender)
+  if (i===1) { Object.entries({...ATTR, created_at:new Date().toISOString()}).forEach(([k,v])=>{ const m=FIELD_MAP[k]||k; _acc[m]=String(v); }); }
+  dl('dp_step',{step:step.key, step_index:i});
+}
+const next=()=>go(cur+1);
+document.getElementById('back').addEventListener('click',()=>{ if(hist.length) go(hist.pop(), true); });
+
+function wire(step, scr){
+  scr.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{
+    if (step.key==='intro') dl('dp_funnel_start');
+    next();
+  }));
+  if (step.type==='choice') scr.querySelectorAll('.opt').forEach(o=>o.addEventListener('click',()=>{
+    scr.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel')); o.classList.add('sel');
+    const v=o.dataset.val; S[step.key]=v; const data={[step.key]:v};
+    if (step.key==='area'){ S.branch=AREAS.find(a=>a[0]===v)[1]; data.branch=S.branch; send(step.key, STEPS.indexOf(step), data); setTimeout(next,260); return; }
+    acc(data); setTimeout(next,260);
+  }));
+  if (step.type==='multi') {
+    const none = step.opts.find(o=>/^(None of these|Nothing yet)$/.test(o));
+    scr.querySelectorAll('.opt').forEach(o=>o.addEventListener('click',()=>{
+      o.classList.toggle('sel');
+      if (none){ if (o.dataset.val===none && o.classList.contains('sel')) scr.querySelectorAll('.opt').forEach(x=>{ if(x!==o) x.classList.remove('sel'); }); else if (o.dataset.val!==none) scr.querySelectorAll(`.opt[data-val="${none}"]`).forEach(x=>x.classList.remove('sel')); }
+      setErr(scr,'');
+    }));
+    step.submit=()=>{ const vals=[...scr.querySelectorAll('.opt.sel')].map(x=>x.dataset.val); if(!vals.length) return setErr(scr,'Pick at least one option to continue.'); S[step.key]=vals; acc({[step.key]:vals}); next(); };
+  }
+  if (step.type==='number') {
+    const inp=scr.querySelector('input');
+    step.submit=()=>{ const v=parseInt(inp.value,10); if(isNaN(v)||v<step.min||v>step.max) return setErr(scr, v<18 ? 'Sorry, the skin check is only for adults aged 18 and above.' : `Enter your age between ${step.min} and ${step.max}.`); setErr(scr,''); S.age=v; acc({age:v}); next(); };
+  }
+  if (step.type==='text') {
+    const inp=scr.querySelector('input');
+    step.submit=()=>{ const v=inp.value.trim().replace(/\s+/g,' '); if(v.length<2||!/[a-zA-Zऀ-ॿ]/.test(v)) return setErr(scr,'Please enter your name.'); setErr(scr,''); S.name=v.split(' ').map(w=>w[0].toUpperCase()+w.slice(1)).join(' '); acc({name:S.name}); next(); };
+  }
+  if (step.type==='phone') {
+    const inp=scr.querySelector('input'); inp.addEventListener('input',()=>{ inp.value=inp.value.replace(/\D/g,'').slice(0,10); });
+    step.submit=()=>{ const v=inp.value; if(!/^[6-9]\d{9}$/.test(v)) return setErr(scr,'Enter a valid 10-digit mobile number.'); setErr(scr,''); S.phone=v; acc({phone:v, ...ATTR}); dl('generate_lead',{lead_stage:'contact'}); next(); };
+  }
+  scr.querySelectorAll('[data-ok]').forEach(b=>b.addEventListener('click',()=>step.submit&&step.submit()));
+  if (step.key==='selfie') wireSelfie(step, scr);
+  if (step.key==='scanning') step.onEnter=runScan;
+  if (step.key==='result') step.onEnter=renderResult;
+  if (step.key==='thanks') { wireReport(step, scr); step.onEnter=renderThanks; }
+}
+document.addEventListener('keydown', e=>{
+  const step=STEPS[cur], scr=screens[cur]; if(!step) return;
+  if (e.key==='Enter'){ if(step.submit){ e.preventDefault(); step.submit(); } else if(step.tpl && scr.querySelector('[data-next]') && document.activeElement.tagName!=='BUTTON'){ e.preventDefault(); scr.querySelector('[data-next]').click(); } return; }
+  if ((step.type==='choice'||step.type==='multi') && /^[a-j]$/i.test(e.key) && !e.metaKey && !e.ctrlKey){ const o=scr.querySelectorAll('.opt')['abcdefghij'.indexOf(e.key.toLowerCase())]; if(o) o.click(); }
+});
+
+/* =====================================================================
+   FACE SCAN — runs fully in the browser (MediaPipe Face Landmarker, free,
+   no API key). Photo never needs a server to be analysed.
+   ===================================================================== */
+const MP='https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14';
+const FACE_MODEL='https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task';
+let landmarkerP=null;
+function loadLandmarker(){
+  if(!landmarkerP) landmarkerP=(async()=>{
+    const vision=await import(MP+'/vision_bundle.mjs');
+    const files=await vision.FilesetResolver.forVisionTasks(MP+'/wasm');
+    return vision.FaceLandmarker.createFromOptions(files,{baseOptions:{modelAssetPath:FACE_MODEL, delegate:'CPU'}, runningMode:'IMAGE', numFaces:2});
+  })();
+  return landmarkerP;
+}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function boxBlur(src,w,h,r){ // separable box blur on Float32Array
+  const tmp=new Float32Array(w*h), out=new Float32Array(w*h), d=2*r+1;
+  for(let y=0;y<h;y++){ let s=0; const row=y*w;
+    for(let x=-r;x<=r;x++) s+=src[row+clamp(x,0,w-1)];
+    for(let x=0;x<w;x++){ tmp[row+x]=s/d; s+=src[row+clamp(x+r+1,0,w-1)]-src[row+clamp(x-r,0,w-1)]; } }
+  for(let x=0;x<w;x++){ let s=0;
+    for(let y=-r;y<=r;y++) s+=tmp[clamp(y,0,h-1)*w+x];
+    for(let y=0;y<h;y++){ out[y*w+x]=s/d; s+=tmp[clamp(y+r+1,0,h-1)*w+x]-tmp[clamp(y-r,0,h-1)*w+x]; } }
+  return out;
+}
+/* Quality checks + landmarks on the full photo */
+async function detectFace(canvas){
+  const lmk=await Promise.race([loadLandmarker(), new Promise((_,rej)=>setTimeout(()=>rej(new Error('timeout')),15000))]);
+  const res=lmk.detect(canvas); const faces=(res&&res.faceLandmarks)||[];
+  const W=canvas.width, H=canvas.height;
+  if(!faces.length) return {found:false};
+  // pick largest face
+  const f=faces.map(p=>({p, w:Math.abs(p[454].x-p[234].x)})).sort((a,b)=>b.w-a.w)[0].p;
+  const P=i=>({x:f[i].x*W, y:f[i].y*H});
+  const faceW=Math.hypot(P(454).x-P(234).x, P(454).y-P(234).y);
+  const yawR=(P(1).x-P(234).x)/(P(454).x-P(234).x);
+  const roll=Math.abs(Math.atan2(P(263).y-P(33).y, P(263).x-P(33).x))*180/Math.PI;
+  // lighting from cheeks
+  const g=canvas.getContext('2d',{willReadFrequently:true});
+  const patch=(c)=>{ const r=Math.max(4,Math.round(faceW*0.06)); const d=g.getImageData(Math.round(c.x-r),Math.round(c.y-r),2*r,2*r).data; let s=0,n=0; for(let i=0;i<d.length;i+=4){ s+=0.299*d[i]+0.587*d[i+1]+0.114*d[i+2]; n++; } return s/n; };
+  const lc=patch(P(205)), rc=patch(P(425));
+  const checks={
+    single: faces.length===1,
+    close: faceW/W>=0.2 && faceW>=150,
+    straight: yawR>0.36 && yawR<0.64 && roll<12,
+    light: Math.min(lc,rc)>65 && Math.max(lc,rc)<225 && Math.abs(lc-rc)<50
+  };
+  return {found:true, lm:f, checks, faceW, W, H};
+}
+/* Region measurements on a normalised face crop */
+function analyseSkin(canvas, lm){
+  const W=canvas.width, H=canvas.height, P=i=>({x:lm[i].x*W, y:lm[i].y*H});
+  const xs=lm.map(p=>p.x*W), ys=lm.map(p=>p.y*H);
+  const bx0=Math.min(...xs), bx1=Math.max(...xs), by0=Math.min(...ys), by1=Math.max(...ys);
+  const TW=400, scale=TW/(bx1-bx0), TH=Math.round((by1-by0)*scale);
+  const c=document.createElement('canvas'); c.width=TW; c.height=TH;
+  const g=c.getContext('2d',{willReadFrequently:true});
+  g.drawImage(canvas, bx0, by0, bx1-bx0, by1-by0, 0, 0, TW, TH);
+  const d=g.getImageData(0,0,TW,TH).data, N=TW*TH;
+  const L=new Float32Array(N), RG=new Float32Array(N);
+  for(let i=0,j=0;j<N;i+=4,j++){ L[j]=0.299*d[i]+0.587*d[i+1]+0.114*d[i+2]; RG[j]=(d[i]-d[i+1])/(d[i]+d[i+1]+1); }
+  const Lb2=boxBlur(L,TW,TH,2), Lb14=boxBlur(L,TW,TH,14);
+  const T=i=>({x:(P(i).x-bx0)*scale, y:(P(i).y-by0)*scale});
+  const eyeW=Math.hypot(T(133).x-T(33).x, T(133).y-T(33).y);
+  const oxL=T(234).x, oxR=T(454).x;
+  const rect=(x0,y0,x1,y1)=>({x0:Math.round(clamp(Math.min(x0,x1),oxL+4,oxR-4)), x1:Math.round(clamp(Math.max(x0,x1),oxL+4,oxR-4)), y0:Math.round(clamp(Math.min(y0,y1),0,TH-1)), y1:Math.round(clamp(Math.max(y0,y1),0,TH-1))});
+  const browY=Math.min(T(105).y,T(334).y);
+  const R={
+    forehead: rect(T(105).x, T(10).y+(browY-T(10).y)*0.25, T(334).x, browY-eyeW*0.25),
+    crowL: rect(T(33).x-eyeW*0.65, T(33).y-eyeW*0.3, T(33).x-eyeW*0.1, T(33).y+eyeW*0.4),
+    crowR: rect(T(263).x+eyeW*0.1, T(263).y-eyeW*0.3, T(263).x+eyeW*0.65, T(263).y+eyeW*0.4),
+    underL: rect(T(33).x+eyeW*0.1, T(145).y+eyeW*0.12, T(133).x, T(145).y+eyeW*0.55),
+    underR: rect(T(362).x, T(374).y+eyeW*0.12, T(263).x-eyeW*0.1, T(374).y+eyeW*0.55),
+    cheekL: rect(T(205).x-eyeW*0.5, T(205).y-eyeW*0.65, T(205).x+eyeW*0.2, T(205).y+eyeW*0.1),
+    cheekR: rect(T(425).x-eyeW*0.2, T(425).y-eyeW*0.65, T(425).x+eyeW*0.5, T(425).y+eyeW*0.1),
+    smileL: rect(T(216).x-eyeW*0.3, T(216).y-eyeW*0.35, T(216).x+eyeW*0.2, T(216).y+eyeW*0.35),
+    smileR: rect(T(436).x-eyeW*0.2, T(436).y-eyeW*0.35, T(436).x+eyeW*0.3, T(436).y+eyeW*0.35)
+  };
+  const stats=(r)=>{ let n=0,sL=0,sHF=0,sSpot=0,sRG=0,sLo=0,sLo2=0;
+    for(let y=r.y0;y<=r.y1;y++) for(let x=r.x0;x<=r.x1;x++){ const k=y*TW+x; n++; sL+=L[k]; sHF+=Math.abs(L[k]-Lb2[k]); sRG+=RG[k]; sLo+=Lb14[k]; sLo2+=Lb14[k]*Lb14[k]; }
+    const mL=sL/Math.max(n,1), norm=128/Math.max(mL,30);
+    for(let y=r.y0;y<=r.y1;y++) for(let x=r.x0;x<=r.x1;x++){ const k=y*TW+x; if(Lb2[k] < Lb14[k]-10/norm) sSpot++; }
+    const mLo=sLo/Math.max(n,1);
+    return {n, mL, hf:(sHF/Math.max(n,1))*norm, spot:sSpot/Math.max(n,1), rg:sRG/Math.max(n,1), uneven:Math.sqrt(Math.max(0,sLo2/Math.max(n,1)-mLo*mLo))/Math.max(mLo,30)};
+  };
+  const st={}; Object.keys(R).forEach(k=>st[k]=stats(R[k]));
+  const avg=(a,b,f)=>(st[a][f]+st[b][f])/2;
+  const raw={
+    forehead_lines: st.forehead.hf,
+    crow_lines: avg('crowL','crowR','hf'),
+    smile_lines: avg('smileL','smileR','hf'),
+    texture: avg('cheekL','cheekR','hf'),
+    spots: (st.cheekL.spot+st.cheekR.spot+st.forehead.spot)/3,
+    uneven: (st.cheekL.uneven+st.cheekR.uneven+st.forehead.uneven)/3,
+    undereye_dark: 1 - avg('underL','underR','mL')/Math.max(avg('cheekL','cheekR','mL'),1),
+    brightness: avg('cheekL','cheekR','mL'),
+    redness: avg('cheekL','cheekR','rg')
+  };
+  // map raw measures to 0–100 (calibrated ranges; tune with real clinic photos)
+  const sc=(v,lo,hi)=>Math.round(clamp((v-lo)/(hi-lo)*100,0,100));
+  const lines=Math.round(0.4*sc(raw.forehead_lines,1.0,4.0)+0.4*sc(raw.crow_lines,2.5,9.0)+0.2*sc(raw.smile_lines,2.0,7.0));
+  const photo={
+    lines,
+    pigmentation: Math.round(0.6*sc(raw.spots,0.0,0.08)+0.4*sc(raw.uneven,0.03,0.14)),
+    texture: sc(raw.texture,1.2,4.5),
+    dullness: Math.round(0.6*sc(170-raw.brightness,0,90)+0.4*sc(raw.uneven,0.03,0.14)),
+    undereye: sc(raw.undereye_dark,0.12,0.36)
+  };
+  return {raw, photo, regions:R, crop:c};
+}
+
+/* ---------- Scoring: photo + age + answers ---------- */
+const LABELS={lines:'Fine lines & wrinkles', sagging:'Sagging & firmness', pigmentation:'Pigmentation & spots', texture:'Pores & texture', dullness:'Dullness & tone', undereye:'Under-eyes'};
+function expected(age){
+  const a=age-20;
+  return {lines:clamp(12+a*1.6,8,85), sagging:clamp((age-25)*2,4,85), pigmentation:clamp(18+a*1.0,12,72), texture:clamp(30+a*0.5,25,60), dullness:clamp(28+a*0.6,25,65), undereye:clamp(32+a*0.5,28,62), volume:clamp((age-28)*1.8,0,80)};
+}
+function computeResult(){
+  const age=S.age, e=expected(age), photo=S.scan&&S.scan.photo;
+  const sel=new Set((S.concerns||[]).map(c=>CONCERNS.find(x=>x[0]===c)[1]));
+  const life=new Set(S.lifestyle||[]);
+  const f={};
+  ['lines','pigmentation','texture','dullness','undereye'].forEach(k=>{ f[k]= photo ? 0.6*photo[k]+0.4*e[k] : e[k]; });
+  f.sagging = e.sagging + (photo ? (photo.lines-e.lines)*0.25 : 0);
+  f.volume = e.volume;
+  f.doublechin = 0;
+  Object.keys(f).forEach(k=>{ if(sel.has(k)) f[k]+= (k==='doublechin'?70:15); });
+  if (life.has('Long hours in the sun')) { f.pigmentation+=8; f.lines+=4; }
+  if (life.has('Less than 6 hours of sleep')) { f.undereye+=10; f.dullness+=6; }
+  if (life.has('I rarely use sunscreen')) { f.pigmentation+=8; f.lines+=3; }
+  if (life.has('I smoke')) { f.lines+=6; f.dullness+=6; }
+  if (life.has('High stress or long screen time')) { f.undereye+=5; f.dullness+=4; }
+  if (life.has('I drink little water')) { f.dullness+=6; }
+  Object.keys(f).forEach(k=>f[k]=Math.round(clamp(f[k],0,100)));
+  const w={lines:.13, sagging:.07, pigmentation:.05, texture:.03, dullness:.03, undereye:.03};
+  let delta=0; Object.keys(w).forEach(k=>delta+=(f[k]-e[k])*w[k]);
+  const skinAge=Math.round(clamp(age+delta, Math.max(18,age-4), age+10));
+  const level=v=> v>=60?{t:'High',c:'#d8616f'}: v>=35?{t:'Moderate',c:'#e3a44b'}:{t:'Low',c:'#5fae8b'};
+  // treatments
+  const tried=new Set(S.tried_before||[]);
+  const pool=TREATMENTS.filter(t=>age>=t.minAge && (!S.branch || t.branches.includes(S.branch))).map(t=>{
+    let s=0, top=null, topV=-1;
+    Object.entries(t.tags).forEach(([k,wt])=>{ const v=(f[k]||0)*wt; s+=v; if(v>topV){topV=v; top=k;} });
+    if (tried.has('Botox or fillers') && /Botox|Fillers/.test(t.name)) s+=8;
+    if (tried.has('HIFU or skin tightening') && /HIFU|Tightening/.test(t.name)) s+=6;
+    return {...t, score:s, top};
+  }).sort((a,b)=>b.score-a.score);
+  const picks=[], usedTop={};
+  for (const t of pool){ const penalty=(usedTop[t.top]||0)*0.6; if (picks.length<3 && t.score*(1-penalty)>=pool[0].score*0.45){ picks.push(t); usedTop[t.top]=(usedTop[t.top]||0)+1; } }
+  pool.forEach(t=>{ if(picks.length<3 && !picks.includes(t)) picks.push(t); });
+  const PHRASE={lines:'fine lines and wrinkles', sagging:'loss of firmness', pigmentation:'pigmentation', texture:'pore and texture concerns', dullness:'dullness', undereye:'under-eye darkness'};
+  const whyOf=t=>{ const k=t.top;
+    if(k==='doublechin') return 'You mentioned a double chin.';
+    if(k==='volume') return sel.has('volume')?'You mentioned hollow cheeks or thin lips.':'Facial volume naturally reduces with age.';
+    const lv=level(f[k]).t, ph=PHRASE[k]||k;
+    if(sel.has(k) && lv==='Low') return `You mentioned ${ph}.`;
+    if(lv==='Low') return `Preventive care for ${ph} at your age.`;
+    if(photo && ['lines','pigmentation','texture','dullness','undereye'].includes(k)) return sel.has(k) && photo[k]<35 ? `You mentioned ${ph}.` : sel.has(k) ? `You mentioned ${ph}, and your scan picked it up too.` : `Your scan showed ${lv.toLowerCase()} ${ph}.`;
+    return sel.has(k) ? `You mentioned ${ph}.` : `${lv} ${ph} is common at your age.`; };
+  const recs=picks.map(t=>({name:t.name, what:t.what, why:whyOf(t)}));
+  const bars=Object.keys(LABELS).map(k=>({key:k, label:LABELS[k], value:f[k], level:level(f[k])}));
+  const topConcerns=bars.slice().sort((a,b)=>b.value-a.value).slice(0,3).map(b=>b.label);
+  return {age, skinAge, bars, recs, topConcerns, photoBased:!!photo};
+}
+
+/* ---------- Selfie step ---------- */
+function wireSelfie(step, scr){
+  const cam=scr.querySelector('#camInput'), pick=scr.querySelector('#pick'), review=scr.querySelector('#review');
+  const liveCamera=scr.querySelector('#liveCamera'), video=scr.querySelector('#camVideo');
+  const cv=scr.querySelector('#faceCanvas'), status=scr.querySelector('#fstatus'), checks=scr.querySelector('#checks');
+  const consent=scr.querySelector('#consent'), goBtn=scr.querySelector('#scanGo');
+  let attempts=0, ready=false, token=0, camStream=null;
+
+  function stopStream(){ if(camStream){ camStream.getTracks().forEach(t=>t.stop()); camStream=null; } video.srcObject=null; }
+  function showPick(){ stopStream(); liveCamera.hidden=true; pick.hidden=false; review.hidden=true; }
+
+  async function openCamera(){
+    try{
+      camStream = await navigator.mediaDevices.getUserMedia({video:{facingMode:'user', width:{ideal:1280}, height:{ideal:960}}});
+      video.srcObject = camStream;
+      pick.hidden=true; review.hidden=true; liveCamera.hidden=false;
+    }catch(e){
+      log('camera access denied', e);
+      showPick();
+      setErr(scr,'Camera access is blocked. Allow the camera for this site (camera icon in the address bar), then click "Take selfie" again.');
+    }
+  }
+
+  function captureFrame(){
+    const w=video.videoWidth, h=video.videoHeight; if(!w) return;
+    const tmpCv=document.createElement('canvas'); tmpCv.width=w; tmpCv.height=h;
+    const ctx=tmpCv.getContext('2d'); ctx.translate(w,0); ctx.scale(-1,1); ctx.drawImage(video,0,0,w,h);
+    stopStream(); liveCamera.hidden=true;
+    const blob=tmpCv.toDataURL('image/jpeg',0.92);
+    const img=new Image(); img.onload=()=>{ processImage(img); }; img.src=blob;
+  }
+
+  const upd=()=>{ goBtn.disabled=!(ready && consent.checked); };
+  consent.addEventListener('change',()=>{ upd(); setErr(scr,''); });
+  // Camera only. Phones: open the phone's front camera on the first tap (works in Instagram/Facebook browsers, no permission prompt).
+  // Desktop: live webcam view.
+  const isPhone=matchMedia('(pointer:coarse)').matches;
+  const startCamera=()=>{ setErr(scr,''); cam.value=''; if(!isPhone && navigator.mediaDevices && navigator.mediaDevices.getUserMedia) openCamera(); else cam.click(); };
+  scr.querySelector('#camBtn').addEventListener('click',startCamera);
+  scr.querySelector('#captureBtn').addEventListener('click',()=>{ captureFrame(); });
+  scr.querySelector('#cancelCam').addEventListener('click',()=>{ showPick(); });
+  scr.querySelector('#retake').addEventListener('click',startCamera);
+  async function processImage(img){
+    const k=Math.min(1,1280/Math.max(img.width,img.height));
+    cv.width=Math.round(img.width*k); cv.height=Math.round(img.height*k);
+    cv.getContext('2d',{willReadFrequently:true}).drawImage(img,0,0,cv.width,cv.height);
+    pick.hidden=true; liveCamera.hidden=true; review.hidden=false; ready=false; upd(); setErr(scr,''); attempts++;
+    S.photoCanvas=cv; S.face=null; S.scanStatus=null;
+    status.textContent='Checking your photo…'; checks.innerHTML='';
+    const my=++token;
+    try{
+      const r=await detectFace(cv); if(my!==token) return;
+      if(!r.found){ status.textContent='We could not find a face. Take a clear, front-facing selfie in good light.'; return; }
+      const items=[['single','One face only'],['close','Face close enough'],['straight','Looking straight'],['light','Even lighting']];
+      checks.innerHTML=items.map(([k,l])=>`<li class="${r.checks[k]?'ok':'no'}">${l}</li>`).join('');
+      const allOk=Object.values(r.checks).every(Boolean);
+      S.face=r; S.scanStatus=allOk?'good':'low_quality';
+      if(allOk){ status.textContent='Great photo. Ready to scan.'; ready=true; }
+      else if(attempts>=2){ status.textContent='Photo is usable, but results are more accurate with a straight, well-lit selfie.'; ready=true; }
+      else status.textContent='Please retake: fix the items marked ✕ for an accurate scan.';
+    }catch(e){
+      log('face scan unavailable', e); if(my!==token) return;
+      S.scanStatus='answers_only'; status.textContent='Photo saved. The live scan could not load on this device, so your report will use your answers and age.'; ready=true;
+    }
+    upd();
+  }
+  const onFile=inp=>{
+    const file=inp.files&&inp.files[0]; if(!file) return;
+    if(!file.type.startsWith('image/')) return setErr(scr,'Please choose an image file.');
+    const url=URL.createObjectURL(file), img=new Image();
+    img.onload=()=>{ URL.revokeObjectURL(url); processImage(img); };
+    img.onerror=()=>setErr(scr,'This photo could not be opened. Try a JPG or PNG.');
+    img.src=url;
+  };
+  cam.addEventListener('change',()=>onFile(cam));
+  goBtn.addEventListener('click',()=>{
+    if(!ready) return setErr(scr,'Take a clear selfie to continue.');
+    if(!consent.checked) return setErr(scr,'Please tick the consent box to continue.');
+    // upload photo to Drive, send link in webhook
+    const out=document.createElement('canvas'); const k=Math.min(1,900/Math.max(cv.width,cv.height));
+    out.width=Math.round(cv.width*k); out.height=Math.round(cv.height*k); out.getContext('2d').drawImage(cv,0,0,out.width,out.height);
+    const b64=out.toDataURL('image/jpeg',0.8).split(',')[1];
+    uploadToDrive(b64, 'photo').then(url=>{ if(url) _acc['Photo Link']=url; });
+    acc({photo_consent:'yes', scan_status:S.scanStatus});
+    dl('dp_selfie_added');
+    next();
+  });
+}
+
+/* ---------- Scanning animation + analysis ---------- */
+function runScan(scr){
+  const items=[...scr.querySelectorAll('#alist li')]; items.forEach(i=>i.classList.remove('done'));
+  const sc=scr.querySelector('#scanCanvas'), src=S.photoCanvas;
+  // draw a centred face crop
+  let crop={x:0,y:0,w:src.width,h:src.height};
+  if(S.face){ const lm=S.face.lm, xs=lm.map(p=>p.x*src.width), ys=lm.map(p=>p.y*src.height); const x0=Math.min(...xs), x1=Math.max(...xs), y0=Math.min(...ys), y1=Math.max(...ys); const pad=(x1-x0)*0.25; crop={x:Math.max(0,x0-pad), y:Math.max(0,y0-pad*1.2), w:Math.min(src.width,x1+pad)-Math.max(0,x0-pad), h:Math.min(src.height,y1+pad)-Math.max(0,y0-pad*1.2)}; }
+  sc.width=600; sc.height=Math.round(600*crop.h/crop.w);
+  const g=sc.getContext('2d'); g.drawImage(src,crop.x,crop.y,crop.w,crop.h,0,0,sc.width,sc.height);
+  const base=g.getImageData(0,0,sc.width,sc.height);
+  S.scan=null;
+  if(S.face && S.scanStatus!=='answers_only'){ try{ S.scan=analyseSkin(src,S.face.lm); window.__skinDebug=S.scan.raw; }catch(e){ log('analyse failed',e); S.scanStatus='answers_only'; } }
+  if(S.face){
+    const lm=S.face.lm, pts=lm.map(p=>({x:(p.x*src.width-crop.x)*sc.width/crop.w, y:(p.y*src.height-crop.y)*sc.height/crop.h}));
+    const t0=performance.now();
+    (function frame(t){ const p=Math.min(1,(t-t0)/2600); g.putImageData(base,0,0);
+      g.fillStyle='rgba(255,214,222,.95)'; g.shadowColor='rgba(232,135,155,.9)'; g.shadowBlur=6; const n=Math.floor(pts.length*p);
+      for(let i=0;i<n;i+=2){ g.beginPath(); g.arc(pts[i].x,pts[i].y,2.6,0,6.283); g.fill(); } g.shadowBlur=0;
+      if(p<1 && STEPS[cur].key==='scanning') requestAnimationFrame(frame);
+    })(t0);
+  }
+  items.forEach((li,i)=>setTimeout(()=>li.classList.add('done'),700*(i+1)));
+  S.result=computeResult();
+  S.report_id='DS-'+Date.now().toString(36).slice(-5).toUpperCase()+Math.random().toString(36).slice(2,4).toUpperCase();
+  const r=S.result, ph=S.scan?S.scan.photo:{};
+  acc({
+    scan_status:S.scanStatus, skin_age:r.skinAge, report_id:S.report_id,
+    score_lines:r.bars[0].value, score_sagging:r.bars[1].value, score_pigmentation:r.bars[2].value, score_texture:r.bars[3].value, score_dullness:r.bars[4].value, score_undereye:r.bars[5].value,
+    top_concerns:r.topConcerns.join(', '), recommended_treatments:r.recs.map(x=>x.name).join(', ')
+  });
+  Promise.all([new Promise(res=>setTimeout(res,3300)), document.fonts?document.fonts.ready:null]).then(()=>{ if(STEPS[cur].key==='scanning') go(STEPS.findIndex(s=>s.key==='thanks')); });
+}
+
+/* ---------- Guideline notice (same wording everywhere) ---------- */
+const GUIDE_PHOTO = "These are general treatment guidelines based on your photo. Your final guidelines and treatment will be shared by the doctor.";
+const GUIDE_ANSWERS = "These are general treatment guidelines based on your answers. Your final guidelines and treatment will be shared by the doctor.";
+function applyGuide(){
+  const photo = S.result ? S.result.photoBased : true;
+  ['scanning','result','report','thanks'].forEach(k=>{ const sc=screens[STEPS.findIndex(s=>s.key===k)]; sc && sc.querySelectorAll('[data-guide]').forEach(g=>g.textContent = photo ? GUIDE_PHOTO : GUIDE_ANSWERS); });
+}
+/* ---------- Result screen ---------- */
+function renderResult(scr){
+  const r=S.result;
+  scr.querySelector('#rHello').textContent=`${S.name}'s skin scan`;
+  scr.querySelector('#rAge').textContent=r.age;
+  const num=scr.querySelector('#rSkinAge'), t0=performance.now();
+  (function tick(t){ const p=Math.min(1,(t-t0)/1300); num.textContent=Math.round(r.age*0.6+(r.skinAge-r.age*0.6)*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(tick); })(t0);
+  const d=r.skinAge-r.age;
+  scr.querySelector('#rNote').textContent = d>=3 ? `Your skin looks about ${d} years older than you are. The right treatments can help turn that around.` : d>0 ? `Your skin looks slightly older than your age. Now is a good time to start preventive care.` : `Your skin is ageing well. Preventive care now keeps it that way.`;
+  scr.querySelector('#rBars').innerHTML=r.bars.map(b=>`<div class="bar-row"><span>${b.label}</span><span class="lv" style="color:${b.level.c}">${b.level.t}</span><div class="track"><i style="background:${b.level.c}" data-w="${Math.max(6,b.value)}"></i></div></div>`).join('');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>scr.querySelectorAll('.track i').forEach(i=>i.style.width=i.dataset.w+'%')));
+  scr.querySelector('#rRecs').innerHTML=r.recs.map(x=>`<div class="rec"><b>${esc(x.name)}</b><p>${esc(x.what)} <span class="why">${esc(x.why)}</span></p></div>`).join('');
+  scr.querySelector('#rBasis').textContent = r.photoBased ? 'Based on your photo scan, age and answers. This is not a medical diagnosis.' : 'Based on your age and answers, because the photo scan could not run on this device. This is not a medical diagnosis.';
+  applyGuide();
+}
+
+/* ---------- Report image ---------- */
+function wrap(ctx,text,x,y,maxW,lh){ const ws=text.split(' '); let line=''; for(const w of ws){ const t=line?line+' '+w:w; if(ctx.measureText(t).width>maxW && line){ ctx.fillText(line,x,y); y+=lh; line=w; } else line=t; } if(line) ctx.fillText(line,x,y); return y+lh; }
+function rrect(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
+function loadImg(src){ return new Promise(res=>{ const i=new Image(); i.onload=()=>res(i); i.onerror=()=>res(null); i.src=src; }); }
+async function drawReport(){
+  const r=S.result, W=1080; const c=document.createElement('canvas'); c.width=W; c.height=2000; const x=c.getContext('2d');
+  const D='"Quicksand","Segoe UI",sans-serif', B='system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif';
+  const logo=await loadImg(LOGO_SRC); if(logo){ const lw=250, lh=lw*logo.height/logo.width; x.drawImage(logo,(W-lw)/2,86,lw,lh); }
+  x.textAlign='center'; x.fillStyle='#2b2320'; x.font=`700 62px ${D}`; x.fillText('Skin Age Report',W/2,272);
+  x.fillStyle='#6b5a52'; x.font=`500 30px ${B}`; x.fillText(`Prepared for ${S.name}`,W/2,326);
+  x.font=`500 22px ${B}`; x.fillStyle='#9a877d'; x.fillText(`${new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})}   |   Report ID ${S.report_id}`,W/2,364);
+  x.font=`700 20px ${B}`; x.fillStyle='#b8933f'; x.fillText('GENERAL TREATMENT GUIDELINES  |  FINAL PLAN BY YOUR DOCTOR',W/2,392);
+  // age block
+  let y=420; rrect(x,96,y,W-192,230,26); x.fillStyle='#fff'; x.fill(); x.strokeStyle='#eadcd4'; x.lineWidth=2; x.stroke();
+  x.textAlign='center';
+  x.fillStyle='#6b5a52'; x.font=`600 24px ${B}`; x.fillText('Skin age',W*0.33,y+56); x.fillText('Your age',W*0.67,y+56);
+  x.fillStyle='#c9667c'; x.font=`700 110px ${D}`; x.fillText(String(r.skinAge),W*0.33,y+170);
+  x.fillStyle='#2b2320'; x.font=`700 80px ${D}`; x.fillText(String(r.age),W*0.67,y+160);
+  x.fillStyle='#9a877d'; x.font=`600 30px ${B}`; x.fillText('vs',W/2,y+140);
+  const d=r.skinAge-r.age; x.font=`600 22px ${B}`; x.fillStyle='#6b5a52';
+  x.fillText(d>0?`Your skin looks ${d} year${d>1?'s':''} older than your age`:'Your skin is ageing well for your age', W/2, y+212);
+  // bars
+  y+=290; x.textAlign='left'; x.fillStyle='#2b2320'; x.font=`700 34px ${D}`; x.fillText(r.photoBased?'Skin scan results':'Skin assessment',120,y); y+=46;
+  r.bars.forEach(b=>{
+    x.fillStyle='#2b2320'; x.font=`500 26px ${B}`; x.fillText(b.label,120,y);
+    x.textAlign='right'; x.fillStyle=b.level.c; x.font=`700 24px ${B}`; x.fillText(b.level.t,W-120,y); x.textAlign='left';
+    rrect(x,120,y+14,W-240,14,7); x.fillStyle='#fbeef1'; x.fill();
+    rrect(x,120,y+14,Math.max(20,(W-240)*b.value/100),14,7); x.fillStyle=b.level.c; x.fill();
+    y+=74;
+  });
+  // recommendations
+  y+=16; x.fillStyle='#2b2320'; x.font=`700 34px ${D}`; x.fillText('General treatment guidelines',120,y); y+=22;
+  x.font=`600 22px ${B}`; const gTxt = r.photoBased ? 'Based on your photo. Your final guidelines and treatment will be shared by the doctor.' : 'Based on your answers. Your final guidelines and treatment will be shared by the doctor.';
+  rrect(x,96,y,W-192,92,16); x.fillStyle='#fff6e6'; x.fill(); x.strokeStyle='#efd9ab'; x.lineWidth=2; x.stroke();
+  x.fillStyle='#5c4a2a'; wrap(x,gTxt,124,y+38,W-260,32); y+=116;
+  r.recs.forEach((t,i)=>{
+    x.font=`500 23px ${B}`; const lines=Math.ceil(x.measureText(`${t.what} ${t.why}`).width/(W-330))+0; const h=78+lines*32;
+    rrect(x,96,y,W-192,h,20); const eg=x.createLinearGradient(96,y,W-96,y+h); eg.addColorStop(0,'#fbeef1'); eg.addColorStop(1,'#fff4e2'); x.fillStyle=eg; x.fill();
+    x.beginPath(); x.arc(150,y+46,22,0,6.283); x.fillStyle='#2b2320'; x.fill(); x.fillStyle='#fff'; x.font=`700 22px ${B}`; x.textAlign='center'; x.fillText(String(i+1),150,y+54); x.textAlign='left';
+    x.fillStyle='#2b2320'; x.font=`700 30px ${D}`; x.fillText(t.name,194,y+56);
+    x.fillStyle='#6b5a52'; x.font=`500 23px ${B}`; const yy=wrap(x,`${t.what} ${t.why}`,194,y+92,W-330,32);
+    y=Math.max(y+h, yy-10)+14;
+  });
+  // seal
+  const sx=W-165, sy=150; x.beginPath(); x.arc(sx,sy,66,0,6.283); x.fillStyle='#fff'; x.fill(); x.lineWidth=4; x.strokeStyle='#d8b56d'; x.stroke();
+  x.beginPath(); x.arc(sx,sy,56,0,6.283); x.lineWidth=1.5; x.stroke();
+  x.textAlign='center'; x.fillStyle='#b8933f'; x.font=`700 13px ${D}`; x.fillText('DERMAPURITY',sx,sy-10); x.font=`600 15px ${B}`; x.fillText(r.photoBased?'Photo Skin':'Skin',sx,sy+12); x.fillText('Scan',sx,sy+32);
+  // final canvas with background + disclaimer
+  const H=Math.max(1440,Math.round(y+200)); const f=document.createElement('canvas'); f.width=W; f.height=H; const z=f.getContext('2d');
+  z.fillStyle='#fdf7f4'; z.fillRect(0,0,W,H);
+  const gr=z.createRadialGradient(W*0.85,120,20,W*0.85,120,560); gr.addColorStop(0,'rgba(246,169,182,.35)'); gr.addColorStop(1,'rgba(246,169,182,0)'); z.fillStyle=gr; z.fillRect(0,0,W,H);
+  z.drawImage(c,0,0);
+  z.strokeStyle='#d8b56d'; z.lineWidth=6; z.strokeRect(34,34,W-68,H-68); z.lineWidth=1.5; z.strokeRect(52,52,W-104,H-104);
+  z.strokeStyle='#eadcd4'; z.lineWidth=2; z.beginPath(); z.moveTo(120,H-170); z.lineTo(W-120,H-170); z.stroke();
+  z.textAlign='center'; z.fillStyle='#9a877d'; z.font=`400 20px ${B}`;
+  z.fillText(r.photoBased?'General treatment guidelines based on your photo. Not a medical diagnosis.':'General treatment guidelines based on your answers. Not a medical diagnosis.',W/2,H-128);
+  z.fillText('Your final guidelines and treatment will be shared by the doctor.',W/2,H-100);
+  z.fillText('Dermapurity, GK-1 & Pitampura, Delhi',W/2,H-72);
+  return f;
+}
+function wireReport(step, scr){
+  let blob=null;
+  const fname=()=>`Dermapurity-Skin-Report-${(S.name||'').replace(/\W+/g,'-')}.jpg`;
+  scr.querySelector('#saveReport').addEventListener('click',()=>{ const a=document.createElement('a'); a.href=scr.querySelector('#reportImg').src; a.download=fname(); document.body.appendChild(a); a.click(); a.remove(); dl('dp_report_saved'); });
+  scr.querySelector('#shareReport').addEventListener('click',async()=>{
+    dl('dp_report_shared');
+    try{ if(blob && navigator.canShare){ const file=new File([blob],fname(),{type:'image/jpeg'}); if(navigator.canShare({files:[file]})){ await navigator.share({files:[file],title:'My Dermapurity skin report'}); return; } } }catch(e){ if(e&&e.name==='AbortError') return; }
+  });
+  step._blob=()=>blob; step._setBlob=b=>{blob=b;};
+}
+async function renderThanks(scr){
+  const step=STEPS.find(s=>s.key==='thanks');
+  applyGuide();
+  const r=S.result;
+  scr.querySelector('#tyTitle').textContent=`You're all set, ${S.name.split(' ')[0]}`;
+  scr.querySelector('#tySub').textContent=`Your skin report is ready. Save it and WhatsApp us to book your consultation.`;
+  scr.querySelector('#whatsappBtn').addEventListener('click',()=>dl('dp_whatsapp_click',{branch:S.branch||'GK-1'}));
+  // render result data
+  scr.querySelector('#rHello').textContent=`${S.name}'s skin scan`;
+  scr.querySelector('#rAge').textContent=r.age;
+  const num=scr.querySelector('#rSkinAge'), t0=performance.now();
+  (function tick(t){ const p=Math.min(1,(t-t0)/1300); num.textContent=Math.round(r.age*0.6+(r.skinAge-r.age*0.6)*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(tick); })(t0);
+  const d=r.skinAge-r.age;
+  scr.querySelector('#rNote').textContent = d>=3 ? `Your skin looks about ${d} years older than you are. The right treatments can help turn that around.` : d>0 ? `Your skin looks slightly older than your age. Now is a good time to start preventive care.` : `Your skin is ageing well. Preventive care now keeps it that way.`;
+  scr.querySelector('#rBars').innerHTML=r.bars.map(b=>`<div class="bar-row"><span>${b.label}</span><span class="lv" style="color:${b.level.c}">${b.level.t}</span><div class="track"><i style="background:${b.level.c}" data-w="${Math.max(6,b.value)}"></i></div></div>`).join('');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>scr.querySelectorAll('.track i').forEach(i=>i.style.width=i.dataset.w+'%')));
+  scr.querySelector('#rRecs').innerHTML=r.recs.map(x=>`<div class="rec"><b>${esc(x.name)}</b><p>${esc(x.what)} <span class="why">${esc(x.why)}</span></p></div>`).join('');
+  scr.querySelector('#rBasis').textContent = r.photoBased ? 'Based on your photo scan, age and answers. This is not a medical diagnosis.' : 'Based on your age and answers. This is not a medical diagnosis.';
+  // generate report
+  const c=await drawReport(); const jpgData=c.toDataURL('image/jpeg',0.9);
+  scr.querySelector('#reportImg').src=jpgData; c.toBlob(b=>{if(step._setBlob) step._setBlob(b);},'image/jpeg',0.92);
+  const uploadData=c.toDataURL('image/jpeg',0.6);
+  const rb64=uploadData.split(',')[1];
+  uploadToDrive(rb64, 'report').then(url=>{
+    acc({report_viewed:'yes'});
+    if(url) _acc['Report Link'] = url;
+    send('thanks', STEPS.indexOf(step), {});
+  });
+  dl('dp_funnel_complete');
+}
+go(0);
+</script>
+
+</body>
+</html>

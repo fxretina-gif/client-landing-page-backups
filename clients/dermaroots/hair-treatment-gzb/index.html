@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta content="default-src 'self'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; worker-src 'self' blob:" http-equiv="Content-Security-Policy"/><meta content="noindex, nofollow" name="robots"/><script src="../../../preview-form-test.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dermaroots Clinic: Hair Treatment</title>
+<link href="../../../assets/cdnjs.cloudflare.com/a95150318c619a-owl.carousel.min.css" rel="stylesheet"/>
+<link href="../../../assets/cdnjs.cloudflare.com/eac5805290fbb7-owl.theme.default.css" rel="stylesheet"/>
+<link href="../../../assets/dermaroots.com/ccf3b6eacdd1fa-style.css" rel="stylesheet"/>
+<link href="../../../assets/dermaroots.com/45723dbe4bad80-media.css" rel="stylesheet"/>
+<link href="../../../assets/dermaroots.com/73ff7f58e4aaea-fav-icon.png" rel="fav icon"/>
+<link href="../../../assets/cdnjs.cloudflare.com/2455ef7e1ca345-all.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="../../../assets/cdnjs.cloudflare.com/a4a7f000041e6f-all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
+<style>
+        /* Hide scroll button on all devices */
+        .scroll { display: none !important; }
+
+        /* GLOBAL FIXES */
+        .gallery-img img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            object-position: center;
+        }
+        .gallerySlider .gallery-img {
+            display: block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+        }
+        .gallerySlider .owl-item {
+            display: block !important;
+            visibility: visible !important;
+        }
+        .owl-carousel {
+            visibility: visible !important;
+            opacity: 1 !important;
+        }
+
+        /* Left align heading on desktop */
+        @media (min-width: 769px) {
+            h5.heading.services-heading {
+                text-align: left !important;
+            }
+            h5.heading.services-heading::before,
+            h5.heading.services-heading::after {
+                left: 0 !important;
+            }
+            .service-card { text-align: left !important; }
+            .card-text-content { text-align: left !important; }
+            .card-text-content h3,
+            .card-text-content p,
+            .card-text-content ul,
+            .card-text-content .btn { text-align: left !important; }
+            
+            /* Hero content left aligned on desktop */
+            .herocontent { text-align: left !important; }
+            .herocontent h5.heading,
+            .herocontent h4,
+            .herocontent .paragraph { text-align: left !important; }
+            .herocontent .heading::before,
+            .herocontent .heading::after { left: 0 !important; margin: 0 !important; }
+            .heronumberflex { justify-content: flex-start !important; }
+        }
+
+        /* =============================================
+           POPUP MODAL - Matches Hero Form Styling
+           ============================================= */
+        #bookingModal {
+            display: none;
+            position: fixed;
+            z-index: 999999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.75);
+            backdrop-filter: blur(3px);
+        }
+        #bookingModal .modal-content {
+            background-color: var(--second-color, #fdfaf5);
+            margin: 4% auto;
+            padding: 0;
+            border-radius: 15px;
+            width: 92%;
+            max-width: 480px;
+            position: relative;
+            box-shadow: var(--shadow, 0 8px 30px rgba(13, 12, 11, 0.12));
+            overflow: hidden;
+            animation: modalSlideIn 0.3s ease;
+        }
+        @keyframes modalSlideIn {
+            from { opacity: 0; transform: translateY(-30px) scale(0.97); }
+            to   { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        #bookingModal .modal-form-body {
+            padding: 24px;
+        }
+        #bookingModal .form-box {
+            padding: 20px;
+            background: var(--second-color, #fdfaf5);
+            border-radius: 15px;
+        }
+        #bookingModal .form-box h5.heading {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        #bookingModal .modal-form-body .formcontainer {
+            padding: 0;
+        }
+        #bookingModal .close-btn {
+            position: absolute;
+            right: 16px;
+            top: 16px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            color: #333;
+            line-height: 1;
+            z-index: 10;
+            transition: opacity 0.2s;
+        }
+        #bookingModal .close-btn:hover { opacity: 1; }
+        #bookingModal .modal-form-body { padding: 24px 24px 20px; }
+        #bookingModal .modal-form-body .formcontainer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0;
+        }
+        #bookingModal .form-group { 
+            margin-bottom: 14px; 
+            flex-basis: 100%;
+        }
+        #bookingModal .form-group input,
+        #bookingModal .form-group select {
+            width: 100%;
+            padding: 11px 14px;
+            border: 1.5px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 14px;
+            background: #fafafa;
+            color: #333;
+            outline: none;
+            box-sizing: border-box;
+            transition: border-color 0.2s;
+        }
+        #bookingModal .form-group input:focus,
+        #bookingModal .form-group select:focus {
+            border-color: #f19c9a;
+            background: #fff;
+        }
+        #bookingModal .submitbtn {
+            width: 100%;
+            padding: 13px 16px;
+            background: #f19c9a;
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 15px;
+            display: inline-block;
+            transition: background 0.2s, transform 0.1s;
+            letter-spacing: 0.3px;
+        }
+        #bookingModal .submitbtn:hover {
+            background: #e8807e;
+            transform: translateY(-1px);
+        }
+        #bookingModal .submitbtn:active { transform: translateY(0); }
+        #bookingModal .modal-note {
+            text-align: center;
+            width: 100%;
+            display: block;
+            margin-top: 12px;
+            font-size: 12.5px;
+            color: #666;
+        }
+
+        /* Hero submit button */
+        .hero-form .form-box .submitbtn {
+            width: 100%;
+            padding: 12px 16px;
+            background: #f19c9a;
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 14px;
+            display: inline-block;
+        }
+
+        .card-text-content ul { padding-left: 0; margin: 10px 0; }
+        .card-text-content ul li {
+            color: #333 !important;
+            font-weight: 500;
+            margin-bottom: 5px;
+            list-style-position: inside;
+        }
+        
+        /* ===== LAYOUT ===== */
+        .about-doctor-flex {
+            display: flex;
+            gap: 30px;
+            align-items: stretch; /* KEY: both sides same height */
+        }
+        
+        /* ===== IMAGE SIDE ===== */
+        .inner-doctor {
+            flex: 1;
+            display: flex;       /* allows child to stretch */
+        }
+        
+        .inner-doctor img {
+            width: 100%;
+            height: 424px;        /* fills parent height */
+            object-fit: cover;   /* crops nicely */
+            border-radius: 8px;
+            border: 1px solid #f19c9a;
+            display: block;
+        }
+        
+        /* ===== CONTENT SIDE ===== */
+        .dr-card-c {
+            flex: 1.2;
+        }
+        
+        /* ===== MOBILE ===== */
+        @media (max-width: 768px) {
+            .about-doctor-flex {
+                flex-direction: column;
+            }
+        
+            .inner-doctor img {
+                height: 300px;    /* natural height on mobile */
+            }
+        }
+
+        /* MOBILE STICKY FOOTER */
+        .footer-mobile {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: #fff;
+            padding: 15px 0;
+            box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            z-index: 9999;
+        }
+        .footer-mobile a {
+            color: #000;
+            font-weight: 700;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 50%;
+            font-size: 15px;
+            text-transform: uppercase;
+        }
+        
+        .footer-mobile a i { font-size: 20px; }
+        .footer-mobile a:first-child { border-right: 2px solid #e0e0e0; }
+        @media (min-width: 769px) {
+            .footer-mobile { display: none !important; }
+        }
+
+        .hero-banner-mobile,
+        .hero-mobile-only {
+            display: none;
+        }
+        
+        /* Show banner on mobile only */
+        @media (max-width: 768px) {
+            .hero-mobile-only {
+                display: block;
+                margin: 0 !important;
+                padding: 0 !important;
+                border: 0;
+            }
+            .hero-mobile-only img {
+                width: 100%;
+                height: auto;
+                display: block;
+                margin: 0 !important;
+                padding: 0 !important;
+                border: 0;
+            }
+            .hero-mobile-only a {
+                display: block;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+            .hero-banner-mobile {
+                display: none;
+            }
+            /* Hide desktop hero content on mobile, keep form */
+            .herocontent,
+            .bannericon {
+                display: none !important;
+            }
+            /* Zero spacing on top of form */
+            .hero-form {
+                margin-top: 0 !important;
+                padding-top: 0 !important;
+            }
+            .hero-inner:last-child {
+                margin-top: 0 !important;
+                padding-top: 0 !important;
+            }
+            /* Image and form touch each other */
+            .herosection {
+                padding-top: 0 !important;
+                padding-bottom: 0 !important;
+            }
+            .flex-hero {
+                margin-top: 0 !important;
+                padding-top: 0 !important;
+                gap: 0 !important;
+            }
+            .hero-inner {
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+            /* Border radius 0 on top, padding at base of hero section */
+            .hero-form .form-box {
+                border-radius: 0 0 15px 15px !important;
+                padding: 20px !important;
+            }
+            .herosection {
+                padding-bottom: 20px !important;
+            }
+        }
+        
+        /* Hide on desktop */
+        @media (min-width: 769px) {
+            .hero-mobile-only {
+                display: none !important;
+            }
+            .hero-banner-mobile {
+                display: none !important;
+            }
+        }
+            h1, h2, h3:not(.accordion__question h3), h4, h5, h6,
+            p:not(.accordion__answer p), span:not(.faqclick),
+            .paragraph:not(.accordion__answer), .herocontent,
+            .address-text, .cta-section, .card-text-content {
+                text-align: center !important;
+            }
+            .heading { text-align: center !important; position: relative; }
+            .heading::after, .heading::before {
+                margin: 0 auto !important;
+                left: 0 !important;
+                right: 0 !important;
+            }
+            .card-text-content ul {
+                display: inline-block !important;
+                text-align: left !important;
+                margin: 10px auto;
+            }
+            .heronumberflex { justify-content: center !important; }
+            .cta-container { text-align: center !important; }
+            .accordion__question h3, .accordion__answer p, .accordion__answer {
+                text-align: left !important;
+            }
+            .contacttextbox {
+                overflow: visible !important;
+                max-height: none !important;
+                height: auto !important;
+            }
+            .mobile-address-block {
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
+                text-align: center !important;
+                gap: 10px !important;
+                background-color: #f7cbcc !important;
+                padding: 20px !important;
+                border-radius: 8px !important;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1) !important;
+                margin-bottom: 20px !important;
+            }
+            .mobile-address-block i {
+                background-color: #fff !important;
+                color: #000 !important;
+                width: 45px; height: 45px;
+                border-radius: 50%;
+                display: flex !important;
+                align-items: center; justify-content: center;
+                font-size: 20px !important;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+                margin-bottom: 5px;
+            }
+            .mobile-address-block p { margin: 0 !important; color: #222 !important; }
+            .mobile-address-block strong {
+                font-size: 16px !important;
+                font-weight: 800 !important;
+                color: #000 !important;
+            }
+            #bookingModal .modal-content {
+                width: 96%;
+                border-radius: 14px;
+                margin: 10% auto;
+            }
+        }
+
+        /* DESKTOP STYLES */
+        @media (min-width: 769px) {
+            .mobile-address-block {
+                display: flex !important;
+                flex-direction: row !important;
+                align-items: flex-start !important;
+                gap: 15px !important;
+                margin-bottom: 25px !important;
+            }
+            .mobile-address-block i {
+                font-size: 1.5rem !important;
+                color: #000 !important;
+                flex-shrink: 0 !important;
+                margin-top: 3px !important;
+            }
+            .mobile-address-block .address-text { text-align: left !important; }
+            .mobile-address-block p { margin: 0 !important; line-height: 1.5 !important; }
+            .serviceConatiner {
+                display: flex !important;
+                flex-wrap: wrap !important;
+                justify-content: center !important;
+                gap: 20px !important;
+            }
+            .service-card {
+                flex: 0 0 calc(33.333% - 20px) !important;
+                max-width: 360px !important;
+                margin: 0 !important;
+            }
+        }
+    </style>
+<!-- ============================================
+     GOOGLE TAG MANAGER (GTM) - Container Script
+     Container ID: GTM-N2DFVNR6
+     Note: gtag.js (AW-17771331220) is already in each page
+     ============================================ -->
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'about:blank'+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N3CDKG3M');</script>
+<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) -->
+
+
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="about:blank"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wir0oxecez");
+    </script>
+<style id="mobile-gfc-visibility">.mobile-gfc,.m-only,.m-input-icon{display:none!important}</style>
+<link href="../../../assets/dermaroots.com/8c701b38237e6f-mobile-fontawesome.min.css" media="(max-width:768px)" rel="stylesheet"/>
+<link href="../../../assets/dermaroots.com/6e41347c921988-mobile-gfc.css" media="(max-width:768px)" rel="stylesheet"/>
+<link as="image" href="../../../assets/dermaroots.com/4360c5b4e3a130-gfc-hero-v2.webp" media="(max-width:768px)" rel="preload"/>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+<div class="bannerimg fullwidth hero-mobile-only" style="position:relative;margin:0;padding:0;">
+<section aria-labelledby="mobile-gfc-title" class="mobile-gfc" id="mobile-gfc">
+<div class="m-visual">
+<header class="m-header">
+<a aria-label="Dermaroots Clinic" class="m-logo" href="#mobile-gfc">
+<img alt="Dermaroots Clinic logo" decoding="async" fetchpriority="high" height="52" src="../../../assets/dermaroots.com/82364e37eb11d0-logo.webp" width="52"/>
+<div class="m-logo-text">Derma Roots<span>SKIN &amp; AESTHETIC CLINIC</span></div>
+</a>
+<span class="m-city"><i aria-hidden="true" class="fa-solid fa-location-dot"></i><span>Indirapuram, Ghaziabad</span></span>
+</header>
+<div class="m-editorial">
+<div class="m-technology"><i aria-hidden="true" class="fa-solid fa-flask-vial"></i><span>Advanced <strong>GFC Technology</strong></span></div>
+<h1 id="mobile-gfc-title"><span>GFC</span> Hair<br/>Treatment</h1>
+<p class="m-description">Advanced, Non-Surgical<br/>Solution for Hair Fall &amp;<br/>Thinning Hair</p>
+<ul class="m-benefits">
+<li><span class="m-benefit-icon"><i aria-hidden="true" class="fa-solid fa-seedling"></i></span><span>Stimulates Natural<br/>Hair Growth</span></li>
+<li><span class="m-benefit-icon"><i aria-hidden="true" class="fa-solid fa-shield-halved"></i></span><span>Reduces Hair Fall</span></li>
+<li><span class="m-benefit-icon"><i aria-hidden="true" class="fa-solid fa-spa"></i></span><span>Improves Hair Thickness</span></li>
+<li><span class="m-benefit-icon"><i aria-hidden="true" class="fa-solid fa-leaf"></i></span><span>Safe &amp; Minimally Invasive</span></li>
+</ul>
+<span class="m-location"><i aria-hidden="true" class="fa-solid fa-location-dot"></i><span>Indirapuram, Ghaziabad</span></span>
+</div>
+<div class="m-proof">
+<div><span class="m-proof-icon"><i aria-hidden="true" class="fa-solid fa-user-doctor"></i></span><span>Expert<br/>Dermatologists</span></div>
+<div><span class="m-proof-icon"><i aria-hidden="true" class="fa-solid fa-syringe"></i></span><span>Advanced<br/>GFC Treatment</span></div>
+<div><span class="m-proof-icon"><i aria-hidden="true" class="fa-solid fa-shield-heart"></i></span><span>Doctor-led<br/>Care</span></div>
+<div><span class="m-proof-icon"><i aria-hidden="true" class="fa-solid fa-users"></i></span><span><strong>15,000+</strong><br/>Satisfied Clients</span></div>
+</div>
+</div>
+</section>
+</div>
+<div class="bannerimg fullwidth legacy-hair-hero" style="position: relative;">
+<div style="position: absolute; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.4); z-index:0;"></div>
+<div class="container" style="position: relative; z-index:1;">
+<div class="herosection">
+<div class="bannericon" style="color: #fff; text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">
+<i aria-hidden="true" class="fa fa-gift"></i> Upto 20% OFF on Hair Care Packages
+                </div>
+<div class="flex-hero">
+<div class="hero-inner">
+<div class="herocontent" style="color: #fff;">
+<h5 class="heading" style="color:#fff;">Still <span style="color:#ffcc00;">Losing Hair?</span> Ready to Stop This Shedding?</h5>
+<h4 style="color:#fff;">Get Full Hair Fall Solution at Dermaroots Clinic</h4>
+<div class="paragraph">
+<p style="color:#f8f8f8;">Prevent permanent hair loss by using FDA-approved clinical treatments that target the underlying causes of hair loss to promote natural follicle thickening and visible regrowth.</p>
+</div>
+<div class="heronumberflex">
+<div class="numberbox" style="box-shadow: none;">
+<i aria-hidden="true" class="fa fa-medkit" style="color:#333;"></i>
+<div style="color:#333;">
+<h5 style="color:#333;">08+ Years</h5>
+<span style="color:#333;">Clinical Experience</span>
+</div>
+</div>
+<div class="numberbox" style="box-shadow: none;">
+<i aria-hidden="true" class="fa fa-smile" style="color:#333;"></i>
+<div style="color:#333;">
+<h5 style="color:#333;">15,000+</h5>
+<span style="color:#333;">Satisfied Clients</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="hero-inner">
+<div class="hero-form">
+<div class="form-box">
+<div class="m-form-heading m-only">
+<h2>Book a <span>Free GFC Consultation</span></h2>
+<p>Get expert advice from our Dermatologists and<br/>know if GFC is right for you.</p>
+<span class="m-heading-rule"></span>
+</div>
+<h5 class="heading">Don't Wait for More Hair to Fall. Secure Your Slot.</h5>
+<form action="#" class="formcontainer" id="heroForm">
+<div class="form-group">
+<i aria-hidden="true" class="fa-regular fa-user m-input-icon m-only"></i><label class="m-only m-sr" for="hero_name">Full Name</label><input class="contactname" id="hero_name" name="name" placeholder="Full Name" type="text"/>
+</div>
+<div class="form-group">
+<i aria-hidden="true" class="fa-solid fa-phone m-input-icon m-only"></i><label class="m-only m-sr" for="hero_phone">10 digit phone number</label><input class="phone" id="hero_phone" maxlength="10" name="phone" pattern="[1-9]{1}[0-9]{9}" placeholder="Enter 10 Digit Phone Number" type="tel"/>
+</div>
+<div class="form-group">
+<i aria-hidden="true" class="fa-solid fa-list-ul m-input-icon m-only"></i><label class="m-only m-sr" for="hero_service">Your hair concern</label><select aria-label="Select concern" class="form-select" id="hero_service" name="service">
+<option selected="" value="">What Are Your Concerns</option>
+<option value="Hair Thinning">Hair Thinning</option>
+<option value="Bald patches">Bald patches</option>
+<option value="Excessive Hair Fall">Excessive Hair Fall</option>
+<option value="Dandruff &amp; scalp issues">Dandruff &amp; scalp issues</option>
+<option value="Other">Other</option>
+</select>
+</div>
+<div class="form-group form-btn">
+<button class="submitbtn" type="submit">Book Your Free Consultation <i aria-hidden="true" class="fa-solid fa-arrow-right m-submit-arrow m-only"></i></button><p class="m-privacy m-only"><i aria-hidden="true" class="fa-solid fa-lock"></i> 100% Safe &amp; Confidential</p><p aria-live="polite" class="m-form-status m-only" role="status"></p>
+<span style="text-align:center; width:100%; display:block; margin-top:10px; font-size:13px;">
+<em><strong>Free scalp analysis using Dermatoscope during Consultation</strong></em>
+</span>
+</div>
+</form>
+<div class="m-offer m-only">
+<span><i aria-hidden="true" class="fa-solid fa-magnifying-glass-plus"></i></span>
+<p><strong>Free</strong> scalp analysis using Dermatoscope<br/>during Consultation</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fullwidth">
+<div class="container">
+<h5 class="heading">Real Patient Real Results</h5>
+<div class="gallery-position">
+<div class="gallerySlider owl-carousel owl-theme">
+<div class="gallery-img">
+<img alt="Before After 1" src="../../../assets/dermaroots.com/41782389e3a6f0-before-after1.webp"/>
+<div class="info-data"><span>28 Yrs old</span><span>Hair Fall</span></div>
+</div>
+<div class="gallery-img">
+<img alt="Before After 2" src="../../../assets/dermaroots.com/c4f8858f727264-before-after2.webp"/>
+<div class="info-data"><span>32 Yrs old</span><span>Hair Fall</span></div>
+</div>
+<div class="gallery-img">
+<img alt="Before After 3" src="../../../assets/dermaroots.com/83b22b0649e44e-before-after3.webp"/>
+<div class="info-data"><span>35 Yrs old</span><span>Hair Fall</span></div>
+</div>
+<div class="gallery-img">
+<img alt="Before After 4" src="../../../assets/dermaroots.com/512e3d150c0c1d-before-after4.webp"/>
+<div class="info-data"><span>34 Yrs old</span><span>Hair Fall</span></div>
+</div>
+<div class="gallery-img">
+<img alt="Before After 5" src="../../../assets/dermaroots.com/802aa8afa21578-before-after5.webp"/>
+<div class="info-data"><span>34 Yrs old</span><span>Hair Fall</span></div>
+</div>
+<div class="gallery-img">
+<img alt="Before After 6" src="../../../assets/dermaroots.com/2189964c9d80ec-before-after6.webp"/>
+<div class="info-data"><span>35 Yrs old</span><span>Hair Fall</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fullwidth">
+<div class="container">
+<div class="treatment-content">
+<h5 class="heading">Free Scalp Analysis using Dermatoscope</h5>
+<div class="paragraph">
+<p>This advanced diagnostic device magnifies your scalp and hair follicles, helping us accurately assess hair density, miniaturization, dandruff severity, oil balance, and early signs of thinning. It allows us to design a truly personalized treatment plan based on real scalp data.</p>
+</div>
+<div class="flexbox">
+<div class="flexinner">
+<div class="paragraph">
+<ol>
+<li>High-magnification scalp imaging</li>
+<li>Early thinning detection</li>
+<li>Follicle health assessment</li>
+<li>Accurate hair density count</li>
+<li>Oil and dandruff analysis</li>
+<li>Personalized treatment planning</li>
+</ol>
+</div>
+<div class="cta-container" style="text-align:center; margin-top:20px;">
+<button class="btn" onclick="openPopup()" type="button">Book FREE Scalp Analysis</button>
+</div>
+</div>
+<div class="flexinner">
+<div class="imgSlider owl-carousel owl-theme">
+<div class="gallery-img"><img alt="Scalp img 1" src="../../../assets/dermaroots.com/08e67c00051e6c-img1.webp"/></div>
+<div class="gallery-img"><img alt="Scalp img 2" src="../../../assets/dermaroots.com/1c790a6a60bd6b-img2.webp"/></div>
+<div class="gallery-img"><img alt="Scalp img 3" src="../../../assets/dermaroots.com/a011c520edc4de-img3.webp"/></div>
+<div class="gallery-img"><img alt="Scalp img 4" src="../../../assets/dermaroots.com/2375cca79f4661-img4.webp"/></div>
+<div class="gallery-img"><img alt="Scalp img 5" src="../../../assets/dermaroots.com/cf65b60542eac4-img5.webp"/></div>
+<div class="gallery-img"><img alt="Scalp img 7" src="../../../assets/dermaroots.com/dbc8581de70bc3-img7.webp"/></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fullwidth">
+<div class="container">
+<h5 class="heading services-heading">Hair Treatments We Offer</h5>
+<div class="serviceConatiner">
+<div class="service-card">
+<div class="service-img"><img alt="GFC Treatment" src="../../../assets/dermaroots.com/f81debc9245254-gfc-treamnet.jpg"/></div>
+<div class="card-text-content">
+<h3>GFC Therapy for Hair Fall</h3>
+<ul><li>Early thinning</li><li>Weak roots</li><li>Density loss</li></ul>
+<p>Ideal for early to moderate hair thinning, GFC improves hair quality, density, and scalp health with minimal downtime.</p>
+<button class="btn" onclick="openPopup()" type="button">Book This Treatment</button>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img"><img alt="Exosome Treatment" src="../../../assets/dermaroots.com/6df45e7c520df5-exosome-treatment.webp"/></div>
+<div class="card-text-content">
+<h3>Exosome Hair Therapy</h3>
+<ul><li>Advanced thinning</li><li>Poor response to earlier treatments</li><li>Faster visible regrowth</li></ul>
+<p>It repairs follicle function at a cellular level. Restart growth cycles, improve density, and support good scalp health results.</p>
+<button class="btn" onclick="openPopup()" type="button">Book This Treatment</button>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img"><img alt="Anti-Dandruff Treatment" src="../../../assets/dermaroots.com/02b515459f9121-anti-dandruff-treatment.webp"/></div>
+<div class="card-text-content">
+<h3>Anti-Dandruff Treatment</h3>
+<ul><li>Flaky scalp</li><li>Itching</li><li>Buildup</li></ul>
+<p>Controls dandruff, reduces itching, balances scalp oils, and restores a healthy environment for hair growth.</p>
+<button class="btn" onclick="openPopup()" type="button">Book This Treatment</button>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img"><img alt="Mesotherapy Treatment" src="../../../assets/dermaroots.com/eee6a3a350a083-mesotherapy-treatment.webp"/></div>
+<div class="card-text-content">
+<h3>Mesotherapy for Hair Loss</h3>
+<ul><li>Diffuse thinning</li><li>Nutrient deficiency</li><li>Weak hair shafts</li></ul>
+<p>Delivers vitamins and growth boosters directly into roots to reduce hair fall and improve thickness, strength, and density.</p>
+<button class="btn" onclick="openPopup()" type="button">Book This Treatment</button>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img"><img alt="DRS 1512 Therapy" src="../../../assets/dermaroots.com/92753480e30f9c-drs1512.jpg"/></div>
+<div class="card-text-content">
+<h3>DRS 1512 Therapy</h3>
+<ul><li>Early hair fall</li><li>Poor scalp circulation</li><li>Slowed regrowth</li></ul>
+<p>Medical microneedling that improves circulation, enhances absorption, activates dormant follicles, and supports natural hair regrowth.</p>
+<button class="btn" onclick="openPopup()" type="button">Book This Treatment</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fullwidth">
+<div class="container">
+<div class="cta-section" style="background-color:#fcf8f5; border-radius:12px; padding:40px; border:1px solid #e0e0e0; box-shadow:0 4px 15px rgba(0,0,0,0.05);">
+<h5 class="heading">Not sure which hair treatment is right for you? Get a doctor-led scalp assessment.</h5>
+<div class="paragraph" style="text-align:center;">
+<p>Our hair experts are here to help you make the right decision for your body.</p>
+</div>
+<div class="cta-flex" style="justify-content:center; gap:20px;">
+<div class="cta-container">
+<a href="tel:+919718009271"><button class="btn" style="background-color:#ff5722; color:#fff;">Call Us +91 9718009271</button></a>
+</div>
+<div class="cta-container">
+<button class="btn" onclick="openPopup()" style="background:none; color:black; border:2px solid #ff5722;" type="button">Consult Hair Specialist</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fullwidth">
+<div class="container">
+<h5 class="heading">About Our Doctor</h5>
+<div class="about-doctor-flex">
+<div class="inner-doctor">
+<img alt="Dr. Divya Agrawal" src="../../../assets/dermaroots.com/983e7d72b9744b-MissDoctor.jpg"/>
+<div class="dr-card-c">
+<h5 class="heading" style="margin-bottom:1rem;">Dr. Divya Agrawal</h5>
+<div class="paragraph">
+<p><strong>Chief Dermatologist at Dermaroots Clinic</strong></p>
+<p><strong>8+ Years Of Experience</strong></p>
+<p>Dr. Divya Agrawal, M.B.B.S., M.D. (Dermatology), is a hair and scalp treatment specialist with 8+ years of clinical experience in managing hair fall, thinning, and pattern hair loss.</p>
+<p>Trained at Jawaharlal Nehru Medical College &amp; Hospital, AMU Aligarh, she follows an evidence-based approach to hair restoration.</p>
+<p>From GFC to advanced regenerative therapies, her treatments are personalized to address root causes. Ensuring safer procedures, visible regrowth, and long-term hair density preservation.</p>
+<div class="cta-container" style="text-align:left;">
+<button class="btn" onclick="openPopup()" type="button">Book Appointment Now</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fullwidth">
+<div class="container">
+<h5 class="heading">FAQ's</h5>
+<div class="faq-container">
+<div class="innerfaq-container active2">
+<div class="accordion__question">
+<h3>1. What causes hair loss or hair thinning? <span><i class="fas fa-plus faqclick"></i></span></h3>
+</div>
+<div class="accordion__answer">
+<p>Hair loss is usually caused by a combination of factors such as genetics, hormonal imbalance, stress, nutritional deficiencies, illness, scalp conditions, or lifestyle habits. In many cases, more than one cause is involved, often in Indians. Identifying the root cause through a medical scalp assessment is essential before choosing the right hair loss treatment.</p>
+</div>
+</div>
+<div class="innerfaq-container">
+<div class="accordion__question">
+<h3>2. Which hair loss treatment is right for me? <span><i class="fas fa-plus faqclick"></i></span></h3>
+</div>
+<div class="accordion__answer">
+<p>Every scalp is different. The right treatment depends on your hair loss cause, stage, scalp health, and medical history. That's why we begin with a doctor-led scalp assessment before recommending GFC or Exosomes—so your plan is personalized, not guesswork.</p>
+</div>
+</div>
+<div class="innerfaq-container">
+<div class="accordion__question">
+<h3>3. Are there any side effects? <span><i class="fas fa-plus faqclick"></i></span></h3>
+</div>
+<div class="accordion__answer">
+<p>Most patients notice reduced hair fall within 4–6 weeks. Visible regrowth and improved density usually appear between 3–6 months, depending on the treatment chosen and your hair cycle. Early treatment always delivers better results.</p>
+</div>
+</div>
+<div class="innerfaq-container">
+<div class="accordion__question">
+<h3>4. Are these treatments safe and FDA-approved? <span><i class="fas fa-plus faqclick"></i></span></h3>
+</div>
+<div class="accordion__answer">
+<p>Yes. GFC uses your own biological material, making it highly safe when performed by specialists. Exosome therapy uses medically regulated formulations. All treatments are delivered under strict clinical protocols.</p>
+</div>
+</div>
+<div class="innerfaq-container">
+<div class="accordion__question">
+<h3>5. Is the procedure painful or risky? <span><i class="fas fa-plus faqclick"></i></span></h3>
+</div>
+<div class="accordion__answer">
+<p>Discomfort is minimal and well tolerated. Sessions are quick, non-surgical, and require little to no downtime. Serious side effects are rare when treatments are performed by trained medical professionals.</p>
+</div>
+</div>
+<div class="innerfaq-container">
+<div class="accordion__question">
+<h3>6. How many sessions will I need? <span><i class="fas fa-plus faqclick"></i></span></h3>
+</div>
+<div class="accordion__answer">
+<p>Sessions vary by treatment and severity. GFC usually requires multiple sessions spaced over months, while Exosomes may need fewer sessions. Your doctor will outline a clear plan during consultation.</p>
+</div>
+</div>
+<div class="innerfaq-container">
+<div class="accordion__question">
+<h3>7. Can these treatments prevent future hair loss? <span><i class="fas fa-plus faqclick"></i></span></h3>
+</div>
+<div class="accordion__answer">
+<p>Yes, when started early. These hair therapies strengthen follicles, slow progression, and help preserve existing hair. Maintenance plans may be advised to sustain long-term results.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fullwidth">
+<div class="container">
+<h5 class="heading">Google Reviews — Hear What Our Satisfied Patients Have to Say</h5>
+<div class="reviewmaincontainer">
+<div class="reviewslider owl-carousel owl-theme">
+<div class="review-container">
+<div class="review-content">
+<h6>Ritika Mehra</h6>
+<p>"I was facing severe hair fall and thinning for almost a year. After starting GFC Therapy, I noticed a visible reduction in hair fall within just a few sessions. My hair feels stronger and healthier now. The clinic staff was very supportive and explained everything clearly."<br/>Highly recommended for hair restoration!"</p>
+</div>
+</div>
+<div class="review-container">
+<div class="review-content">
+<h6>Neha Kapoor</h6>
+<p>"Exosome Hair Therapy was suggested to me for advanced hair regrowth, and I'm genuinely impressed with the results. My hair texture has improved and looks much thicker than before. The doctor guided me throughout the process."</p>
+</div>
+</div>
+<div class="review-container sec">
+<div class="review-content">
+<h6>Rahul Batra</h6>
+<p>"Exosome Therapy gave my hair a new life! My thinning areas have improved, and I feel much more confident now. The treatment was painless and handled very professionally."<br/>Truly advanced hair solution!"</p>
+</div>
+</div>
+<div class="review-container">
+<div class="review-content">
+<h6>Simran Kaur</h6>
+<p>"GFC Therapy worked wonders for my hair thinning problem. I can see better volume and shine after a few sessions. The doctor explained the science behind the treatment, which made me trust the process completely."</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- clinic gallery -->
+<div class="fullwidth">
+<div class="container">
+<h5 class="heading">Clinic Gallery</h5>
+<div class="gallery-grid">
+<div class="gallery-item big-img">
+<img alt="clinic" src="../../../assets/dermaroots.com/051be58cb64b39-clinicimg5.webp"/>
+</div>
+<div class="gallery-item"><img alt="clinic" src="../../../assets/dermaroots.com/5143382c5661dc-clinicimg1.webp"/></div>
+<div class="gallery-item"><img alt="clinic" src="../../../assets/dermaroots.com/288d0de06c21df-clinicimg2.webp"/></div>
+<div class="gallery-item"><img alt="clinic" src="../../../assets/dermaroots.com/c4e559aa951512-clinicimg3.webp"/></div>
+<div class="gallery-item"><img alt="clinic" src="../../../assets/dermaroots.com/5b92760cf19e4f-clinicimg4.webp"/></div>
+</div>
+</div>
+</div>
+<div class="fullwidth">
+<div class="container">
+<h5 class="heading">Contact with Us</h5>
+<div class="footerflex">
+<div class="contact-box">
+<div class="map-box">
+
+</div>
+</div>
+<div class="contact-box contacttextbox">
+<div class="map-text-box">
+<h5 class="heading location-btn" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14006.390743397125!2d77.35592889422645!3d28.64181749826507!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfbdf9486b4e1%3A0x4a133724a8c0af5c!2sDermaroots%20Skin%20%26%20Aesthetiq%20Clinic%20-%20Best%20Skin%20%26%20Hair%20Clinic%20in%20Indirapuram!5e0!3m2!1sen!2sin!4v1764933758463!5m2!1sen!2sin" style="margin-bottom:1rem;">Ghaziabad</h5>
+<div class="address-block mobile-address-block">
+<i class="fa fa-location-arrow"></i>
+<div class="address-text">
+<div class="paragraph">
+<p><strong>Dermaroots</strong><br/>Plot No 769 First Floor, Niti Khand 1, Indirapuram Ghaziabad (U.P)</p>
+</div>
+</div>
+</div>
+<div class="address-block mobile-address-block">
+<i class="fa fa-mobile-phone"></i>
+<div class="address-text">
+<div class="paragraph">
+<p><strong>Contact Number</strong><br/>+91 9718009271</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fullwidth" style="padding-bottom: 80px;">
+<div class="container">
+<div class="cta-section">
+<h5 class="heading">Still Have Questions?</h5>
+<div class="paragraph">
+<p>Our hair experts are here to help you make the right decision for your body.</p>
+</div>
+<div class="cta-flex">
+<div class="cta-container">
+<a href="tel:+919718009271"><button class="btn">Call Us +91 9718009271</button></a>
+</div>
+<div class="cta-container">
+<button class="btn" onclick="openPopup()" style="background:none; color:black; border:1px solid;" type="button">Make an Appointment</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="whatsapp-widget">
+<div class="whatsapp-widget-inner" id="opendiv">
+<div class="aboutbrand">
+<div class="brand-img"><img alt="logo" src="about:blank"/></div>
+<div class="brandname">
+<h3>Derma Roots Clinic</h3>
+<p>Typically replies within a day</p>
+</div>
+</div>
+<div class="buttonlink">
+<a href="tel:+919718009271"><i aria-hidden="true" class="fas fa-mobile"></i>Call Now</a>
+<a href="https://api.whatsapp.com/send?phone=+919718009271&amp;text=Hi, I want to know more about Hair Treatment."><i aria-hidden="true" class="fab fa-whatsapp"></i>WhatsApp</a>
+</div>
+<div class="close" id="whatsappclosebtn">
+<i aria-hidden="true" class="fa fa-times"></i>
+</div>
+</div>
+<div class="whatsappbutton">
+<button id="whatsappbtn"><i aria-hidden="true" class="fab fa-whatsapp"></i>WhatsApp</button>
+</div>
+</div>
+<div class="footer-mobile">
+<a href="tel:+919718009271"><i aria-hidden="true" class="fa-solid fa-phone"></i>CALL NOW</a>
+<a href="https://api.whatsapp.com/send?phone=+919718009271&amp;text=Hi, I want to know more about Hair Treatment."><i aria-hidden="true" class="fab fa-whatsapp" style="color:#14e605;"></i>WHATSAPP</a>
+</div>
+<!-- =============================================
+         BOOKING POPUP MODAL
+         ============================================= -->
+<div id="bookingModal">
+<div class="modal-content">
+<span class="close-btn" onclick="closePopup()">×</span>
+<div class="modal-form-body">
+<div class="form-box">
+<h5 class="heading">Don't Wait for More Hair to Fall. Secure Your Slot.</h5>
+<form action="#" class="formcontainer hero-form" id="popupForm">
+<div class="form-group">
+<input class="contactname" id="modal_name" name="name" placeholder="Full Name" type="text"/>
+<span class="nameerror error"></span>
+</div>
+<div class="form-group">
+<input class="phone" id="modal_phone" maxlength="10" name="phone" pattern="[1-9]{1}[0-9]{9}" placeholder="Enter 10 Digit Phone Number" type="tel"/>
+<span class="phoneerror error"></span>
+</div>
+<div class="form-group">
+<select class="form-select service" id="modal_service" name="service">
+<option selected="" value="">What Are Your Concerns</option>
+<option value="Hair Thinning">Hair Thinning</option>
+<option value="Bald patches">Bald patches</option>
+<option value="Excessive Hair Fall">Excessive Hair Fall</option>
+<option value="Dandruff &amp; scalp issues">Dandruff &amp; scalp issues</option>
+<option value="Other">Other</option>
+</select>
+<span class="serviceerrror error"></span>
+</div>
+<input id="utm_source_modal" name="utm_source" type="hidden"/>
+<input id="gclid_modal" name="gclid" type="hidden"/>
+<input id="fbclid_modal" name="fbclid" type="hidden"/>
+<div class="form-group form-btn">
+<button class="submitbtn" name="submitbtn" type="submit">Book Your Free Consultation</button>
+<span class="submiterror error"></span>
+<span style="text-align:center; width:100%; display:block; margin-top:10px; font-size:13px;">
+<em><strong>Free scalp analysis using Dermatoscope during Consultation</strong></em>
+</span>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- Load jQuery first -->
+<script crossorigin="anonymous" src="../../../assets/code.jquery.com/8c616cf0125970-jquery-3.7.1.min.js"></script>
+<!-- Popup script — defined BEFORE app.js so it's always available -->
+<script>
+        // Open modal — optionally pre-fills fields from hero form
+        function openPopupFromHero() {
+            var name    = document.getElementById('hero_name')    ? document.getElementById('hero_name').value    : '';
+            var phone   = document.getElementById('hero_phone')   ? document.getElementById('hero_phone').value   : '';
+            var service = document.getElementById('hero_service') ? document.getElementById('hero_service').value : '';
+            if (name)    document.getElementById('modal_name').value    = name;
+            if (phone)   document.getElementById('modal_phone').value   = phone;
+            if (service) document.getElementById('modal_service').value = service;
+            openPopup();
+        }
+
+        function openPopup() {
+            document.getElementById('bookingModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePopup() {
+            document.getElementById('bookingModal').style.display = 'none';
+            document.body.style.overflow = '';
+        }
+
+        // Close on backdrop click
+        document.getElementById('bookingModal').addEventListener('click', function(e) {
+            if (e.target === this) closePopup();
+        });
+
+        // Close on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closePopup();
+        });
+
+        // Webhook submission for all forms
+        const WEBHOOK_URL = 'about:blank';
+        const TELECRM_URL = 'https://next.telecrm.in/autoupdate/v2/enterprise/6905b42136b209f1fdb00987/lead';
+        const TELECRM_TOKEN = 'a2d3256e-28b9-4dd1-ac50-ec41669af0ae1789197296142:46bd3ab9-ae6e-4c0d-8d35-5b6581e5c448';
+
+        function submitToWebhook(formId) {
+            const form = document.getElementById(formId);
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData.entries());
+            
+            // Get UTM params from URL
+            const urlParams = new URLSearchParams(window.location.search);
+            data.utm_source = urlParams.get('utm_source') || '';
+            data.gclid = urlParams.get('gclid') || '';
+            data.fbclid = urlParams.get('fbclid') || '';
+            data.page_url = window.location.href;
+
+            // TeleCRM lead push (runs alongside Albato; keepalive survives the redirect)
+            try {
+                fetch(TELECRM_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': 'Bearer ' + TELECRM_TOKEN
+                    },
+                    body: JSON.stringify({
+                        fields: {
+                            identifier_1: 'LP-' + (data.phone ? '91' + String(data.phone).replace(/\D/g, '').slice(-10) : String(Date.now())),
+                            assignee: 'websitefxretina91@gmail.com',
+                            name: data.name || '',
+                            phone: data.phone ? '91' + String(data.phone).replace(/\D/g, '').slice(-10) : '',
+                            service: data.service || '',
+                            'utm-source': data.utm_source || '',
+                            gclid: data.gclid || '',
+                            fbclid: data.fbclid || '',
+                            'page-url': data.page_url || ''
+                        }
+                    }),
+                    keepalive: true
+                });
+            } catch (e) {}
+
+            fetch(WEBHOOK_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            }).then(function(response) {
+                window.location.href = 'thank-you-page.php';
+            }).catch(function(error) {
+                window.location.href = 'thank-you-page.php';
+            });
+        }
+
+        // Handle popup form submission
+        document.getElementById('popupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            submitToWebhook('popupForm');
+            closePopup();
+        });
+
+        // Handle hero form submission
+        document.getElementById('heroForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            submitToWebhook('heroForm');
+        });
+    </script>
+<script src="../../../assets/cdnjs.cloudflare.com/e308624889a059-owl.carousel.min.js"></script>
+<script async="" src="../../../assets/www.instagram.com/8967f259deb65b-embed.js"></script>
+<script src="../../../assets/dermaroots.com/84b159f568989f-mobile-gfc.js"></script>
+<script>
+    document.write('<script src="'+(matchMedia('(max-width:768px)').matches?'script/app-mobile.js?v=mobile2':'script/app.js')+'"><\/script>');
+    </script>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'sg2plzcpnl493891'},{'dcenter':'sg2'},{'cp_id':'9874418'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src="../../../assets/img1.wsimg.com/fc867c2d6af463-tccl.min.js"></script></html>
+<!--about:blank -->

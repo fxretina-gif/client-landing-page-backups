@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta content="default-src 'self'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; worker-src 'self' blob:" http-equiv="Content-Security-Policy"/><meta content="noindex, nofollow" name="robots"/><script src="../../../preview-form-test.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Body Score Check | Dermapurity Weight Management</title>
+<meta content="Check your BMI and body score in 60 seconds and get your personalised Dermapurity body transformation report." name="description"/>
+<meta content="#fdf7f4" name="theme-color"/>
+
+<link id="fav" rel="icon"/>
+
+
+<link href="../../../assets/fonts.googleapis.com/e98bfb81476140-css2.css" rel="stylesheet"/>
+<!-- GTM (loads only when CONFIG.GTM_ID is set). Meta Pixel should be added inside GTM. -->
+<style>
+:root{
+  --cream:#fdf7f4; --mist:#fbeef1; --pink:#f6a9b6; --rose:#e8879b; --rose-d:#c9667c;
+  --gold:#d8b56d; --gold-d:#b8933f; --ink:#2b2320; --ink-2:#6b5a52; --line:#eadcd4;
+  --ok:#5fae8b; --warn:#e3a44b; --bad:#d8616f; --under:#8fb3d9;
+  --display:"Quicksand", ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;overflow:hidden}
+button,input{font:inherit;color:inherit}
+.app{position:fixed;inset:0;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:14px 20px 8px;max-width:760px;width:100%;margin:0 auto;position:relative;z-index:3}
+.bar img{height:38px;width:auto}
+.back{border:0;background:none;display:flex;align-items:center;gap:6px;font-size:15px;color:var(--ink-2);cursor:pointer;padding:8px 6px;border-radius:8px;visibility:hidden}
+.back.show{visibility:visible}
+.back:focus-visible,.opt:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prog{height:3px;background:var(--line);max-width:720px;width:calc(100% - 40px);margin:0 auto;border-radius:3px;overflow:hidden;opacity:0;transition:opacity .3s}
+.prog.show{opacity:1}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--gold));transition:width .45s ease}
+.stage{flex:1;position:relative;overflow:hidden}
+.screen{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:28px 22px 60px;display:flex;justify-content:center;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s .45s}
+.screen.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.screen.up{transform:translateY(-24px)}
+.wrap{width:100%;max-width:620px;margin:auto 0}
+.qnum{font-size:14px;color:var(--gold-d);font-weight:600;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+h1,h2{font-family:var(--display);font-weight:700;letter-spacing:-.01em;line-height:1.18}
+h1{font-size:clamp(34px,7vw,52px)}
+h2{font-size:clamp(26px,5.4vw,38px);margin-bottom:10px}
+.sub{font-size:17px;line-height:1.55;color:var(--ink-2);margin-bottom:26px;max-width:52ch}
+.opts{display:grid;gap:10px;margin-bottom:18px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;font-size:17px;cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+.opt:hover{border-color:var(--pink)}
+.opt:active{transform:scale(.99)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:7px;border:1.5px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--ink-2);background:var(--cream)}
+.opt.sel{border-color:var(--rose);background:var(--mist)}
+.opt.sel .k{background:var(--rose);border-color:var(--rose);color:#fff}
+.opt .tick{margin-left:auto;opacity:0;color:var(--rose-d);font-weight:700}
+.opt.sel .tick{opacity:1}
+.field{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--line);padding:6px 2px;margin-bottom:10px;transition:border-color .2s}
+.field:focus-within{border-color:var(--rose)}
+.field input{border:0;background:transparent;font-family:var(--display);font-size:clamp(30px,7vw,44px);font-weight:600;width:100%;min-width:0;outline:none;padding:4px 0}
+.field input::placeholder{color:#cdbdb4}
+.field .unit{font-size:20px;color:var(--ink-2);font-weight:600;white-space:nowrap}
+.fields{display:flex;gap:16px}
+.fields .field{flex:1}
+.pre{font-family:var(--display);font-size:clamp(26px,6vw,38px);color:var(--ink-2);font-weight:600}
+.livebmi{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:6px 0 14px;min-height:62px}
+.livebmi b{font-family:var(--display);font-size:30px;min-width:64px}
+.livebmi .cat{margin-top:0}
+.lbl{font-size:14px;font-weight:600;color:var(--ink-2);margin:4px 0 -4px}
+.goalinfo{background:var(--mist);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.5;margin-bottom:14px}
+.err{min-height:22px;color:var(--bad);font-size:15px;margin-bottom:12px}
+.hint{font-size:14px;color:var(--ink-2);margin:-2px 0 16px;line-height:1.5}
+.toggle{display:inline-flex;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:3px;margin-bottom:18px}
+.toggle button{border:0;background:none;padding:7px 14px;border-radius:7px;font-size:14px;font-weight:600;cursor:pointer;color:var(--ink-2)}
+.toggle button.on{background:var(--ink);color:#fff}
+.btn{text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;background:var(--ink);color:#fff;font-weight:600;font-size:17px;padding:15px 26px;border-radius:12px;transition:transform .1s,opacity .2s,background .2s}
+.btn:hover{background:#43362f}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{opacity:.35;cursor:not-allowed}
+.btn.gold{background:var(--gold-d)}
+.btn.gold:hover{background:#a3802f}
+.btn.wa{background:#1aa979}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.block{width:100%}
+.enter{font-size:13px;color:var(--ink-2);margin-left:12px}
+.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.small{font-size:13px;color:var(--ink-2);line-height:1.5}
+
+/* intro */
+.intro .wrap{text-align:left}
+.lotus-mark{width:84px;height:84px;margin-bottom:22px}
+.intro h1{margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14px;color:var(--ink-2)}
+
+/* gauge */
+.gauge{position:relative;width:100%;max-width:420px;margin:6px auto 0}
+.gauge svg{width:100%;display:block}
+.gauge .needle{transform-origin:200px 200px;transition:transform 1.6s cubic-bezier(.2,1.1,.3,1)}
+.gauge-read{text-align:center;margin-top:-4px;position:relative}
+.gauge-read b{font-family:var(--display);font-size:52px;line-height:1;display:block}
+.cat{display:inline-block;margin-top:8px;padding:5px 12px;border-radius:999px;font-size:14px;font-weight:700;color:#fff}
+.teaser{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;gap:14px;align-items:center}
+.lock{flex:none;width:42px;height:42px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--rose-d)}
+.blurline{filter:blur(5px);user-select:none}
+
+/* photo */
+.shot-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.shot{display:flex;flex-direction:column;align-items:center;gap:8px;border:2px dashed var(--pink);background:#fff;border-radius:16px;padding:22px 10px;cursor:pointer;text-align:center;font-weight:600}
+.shot.alt{border-style:solid;border-color:var(--line)}
+.shot-btns.one{grid-template-columns:1fr}
+.camhint{text-align:center;margin:0 auto;max-width:420px}
+.pstatus.bad{color:var(--bad);font-weight:600}
+.faceguide{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}
+.faceguide svg{flex:none}
+.facebox{position:relative;border-radius:18px;overflow:hidden;background:#1d1715;max-width:420px;margin:0 auto 12px;line-height:0}
+.facebox canvas{width:100%;height:auto;display:block}
+.upload{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:2px dashed var(--pink);background:#fff;border-radius:18px;padding:34px 18px;text-align:center;cursor:pointer;margin-bottom:16px}
+.upload b{font-size:18px}
+.guides{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.guides div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--ink-2)}
+.cropbox{position:relative;max-width:420px;margin-left:auto;margin-right:auto;border-radius:16px;overflow:hidden;background:#000;touch-action:none;user-select:none;margin-bottom:10px;max-height:62vh;display:flex;justify-content:center}
+.cropbox canvas{display:block;max-width:100%;max-height:62vh;height:auto}
+.cropbox .inner{position:relative;line-height:0}
+.mask{position:absolute;left:0;right:0;top:0;background:rgba(246,169,182,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:700;font-size:14px;line-height:1.2}
+.cut{position:absolute;left:0;right:0;height:0;border-top:3px solid var(--gold)}
+.cut span{position:absolute;left:50%;top:-17px;transform:translateX(-50%);background:var(--gold-d);color:#fff;font-size:12px;font-weight:700;padding:7px 12px;border-radius:999px;white-space:nowrap;line-height:1;cursor:ns-resize}
+.pstatus{font-size:14px;color:var(--ink-2);margin-bottom:14px;min-height:20px}
+.consent{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:16px;font-size:14px;line-height:1.5;cursor:pointer}
+.consent input{width:20px;height:20px;accent-color:var(--rose-d);flex:none;margin-top:2px}
+
+/* analysing */
+.analyse{text-align:center}
+.ring{width:120px;height:120px;margin:0 auto 26px;border-radius:50%;border:6px solid var(--mist);border-top-color:var(--rose);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.alist{list-style:none;display:inline-block;text-align:left;margin-top:16px}
+.alist li{padding:6px 0;color:var(--ink-2);opacity:.35;transition:opacity .3s}
+.alist li.done{opacity:1;color:var(--ink)}
+.alist li.done::before{content:"✓ ";color:var(--ok);font-weight:700}
+
+/* bmi card */
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 20px;box-shadow:0 18px 40px -26px rgba(43,35,32,.35)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.stat{background:var(--cream);border-radius:14px;padding:14px}
+.stat small{display:block;font-size:13px;color:var(--ink-2);margin-bottom:4px}
+.stat b{font-family:var(--display);font-size:26px}
+.stat em{font-style:normal;font-size:14px;color:var(--ink-2);font-weight:600}
+.est{margin-top:12px;background:linear-gradient(135deg,var(--mist),#fff6e6);border:1px solid #f1d9c9;border-radius:16px;padding:18px}
+.est b{font-family:var(--display);font-size:34px;color:var(--rose-d);display:block;line-height:1.1;margin:4px 0}
+.risk{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700;color:#fff}
+
+/* report */
+.report-img{width:100%;border-radius:14px;display:block;box-shadow:0 22px 50px -28px rgba(43,35,32,.45);background:#fff}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+
+/* thanks */
+.prog-card{background:var(--ink);color:#fff;border-radius:20px;padding:22px;margin:22px 0}
+.prog-card h3{font-family:var(--display);font-size:22px;margin-bottom:6px}
+.prog-card .price{font-family:var(--display);font-size:30px;color:var(--gold);margin:10px 0 2px}
+.prog-card p{color:#e9ddd6;font-size:15px;line-height:1.55}
+.prog-card ul{list-style:none;margin:14px 0 4px;display:grid;gap:6px}
+.prog-card li{font-size:15px;color:#f3e9e3}
+.prog-card li::before{content:"•";color:var(--pink);margin-right:8px}
+
+@media (max-width:520px){
+  .opts.two{grid-template-columns:1fr}
+  .enter{display:none}
+  .guides{grid-template-columns:1fr}
+  .btn{padding:15px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  .screen,.gauge .needle,.prog i{transition:none!important}
+  .ring{animation-duration:3s}
+}
+</style>
+<!-- Meta Pixel Code -->
+
+
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<div class="app">
+<div class="bar">
+<button aria-label="Go back" class="back" id="back">
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24" width="18"><path d="M15 18l-6-6 6-6"></path></svg>Back
+    </button>
+<img alt="Dermapurity" height="38" src="data:image/webp;base64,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" width="95"/>
+<span style="width:64px"></span>
+</div>
+<div class="prog" id="prog"><i></i></div>
+<main class="stage" id="stage"></main>
+</div>
+<template id="tpl-intro">
+<section class="screen intro" data-key="intro">
+<div class="wrap">
+<h1>Calculate Your Weight Management Programme Cost</h1>
+<p class="sub">Answer a few quick questions and get your personal body report: your BMI, a healthy weight for your height, and how much you could lose in 3 months. 9 questions, about 60 seconds.</p>
+<div class="chips"><span class="chip">Free body report</span><span class="chip">Doctor-led programme</span><span class="chip">GK-1 &amp; Pitampura</span></div>
+<button class="btn gold" data-next="">Calculate my cost</button>
+<p class="small" style="margin-top:18px">For adults 18+. Your answers stay private with Dermapurity.</p>
+</div>
+</section>
+</template>
+<template id="tpl-photo">
+<section class="screen" data-key="photo">
+<div class="wrap">
+<p class="qnum" data-qnum=""></p>
+<h2>Add a body photo for your doctor</h2>
+<p class="sub" style="margin-bottom:18px">This helps the doctor plan which areas to treat before your consultation. Your face is removed before the photo leaves your phone.</p>
+<div id="photoPick">
+<div class="faceguide">
+<svg aria-hidden="true" height="64" viewbox="0 0 56 64" width="56"><rect fill="none" height="60" rx="4" stroke="#e8879b" stroke-dasharray="5 4" stroke-width="2.4" width="32" x="12" y="2"></rect><line stroke="#2b2320" stroke-linecap="round" stroke-width="2" x1="20" x2="36" y1="18" y2="18"></line><line stroke="#2b2320" stroke-linecap="round" stroke-width="2" x1="28" x2="28" y1="12" y2="52"></line><line stroke="#2b2320" stroke-linecap="round" stroke-width="1.5" x1="22" x2="34" y1="32" y2="32"></line></svg>
+<p class="small">Stand straight, front facing, at least head to hips visible (full body is best). Fitted clothes, bright light facing you. Face is cut off automatically.</p>
+</div>
+<div class="shot-btns one">
+<button class="shot" id="camBtn" type="button"><svg fill="none" height="30" stroke="#c9667c" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="30"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Take photo</button>
+</div>
+<input accept="image/*" capture="environment" hidden="" id="photoInput" type="file"/>
+</div>
+<div hidden="" id="liveCamera">
+<div class="facebox" style="position:relative">
+<video autoplay="" id="camVideo" muted="" playsinline="" style="width:100%;border-radius:12px"></video>
+</div>
+<p class="small camhint">Step back until your body from head to at least your hips is in the frame. Face a window or light, not away from it.</p>
+<div class="shot-btns" style="margin-top:14px">
+<button class="shot" id="captureBtn" type="button"><svg fill="none" height="30" stroke="#c9667c" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="30"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" fill="#c9667c" r="3.5"></circle></svg>Capture</button>
+<button class="shot alt" id="cancelCam" type="button"><svg fill="none" height="30" stroke="#6b5a52" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="30"><path d="M18 6L6 18M6 6l12 12"></path></svg>Cancel</button>
+</div>
+</div>
+<div hidden="" id="photoEdit">
+<div class="cropbox" id="cropbox"><div class="inner" id="cropInner"><canvas id="photoCanvas"></canvas><div class="mask" id="mask">Face hidden</div><div class="cut" id="cut"><span>Drag below chin</span></div></div></div>
+<p class="pstatus" id="pstatus">Finding your face…</p>
+<button class="btn ghost" id="retake" style="margin-bottom:16px">Retake photo</button>
+</div>
+<label class="consent"><input id="consent" type="checkbox"/><span>I agree that Dermapurity's doctors may view this photo (without my face) for my weight assessment. It is stored privately and never used in ads.</span></label>
+<div class="err" data-err=""></div>
+<button class="btn gold block" disabled="" id="photoGo">Upload and see my report</button>
+</div>
+</section>
+</template>
+<template id="tpl-analyse">
+<section class="screen analyse" data-key="analysing">
+<div class="wrap">
+<div aria-hidden="true" class="ring"></div>
+<h2>Preparing your body report</h2>
+<ul class="alist" id="alist">
+<li>Calculating BMI and goal BMI</li>
+<li>Finding your healthy weight range</li>
+<li>Matching your focus areas</li>
+<li>Saving your photo securely</li>
+</ul>
+</div>
+</section>
+</template>
+<template id="tpl-bmicard">
+<section class="screen" data-key="bmi_card">
+<div class="wrap">
+<div class="card">
+<p class="qnum" id="cardHello">Your body score</p>
+<div class="gauge" id="cardGauge"></div>
+<div class="stats">
+<div class="stat"><small>Current weight</small><b id="cWeight"></b> <em>kg</em></div>
+<div class="stat"><small>Goal weight</small><b id="cGoal"></b> <em>kg</em></div>
+<div class="stat"><small>Goal BMI</small><b id="cGoalBmi"></b></div>
+<div class="stat"><small>To lose</small><b id="cLose"></b> <em>kg</em><div class="small" id="cHealthy" style="margin-top:4px"></div></div>
+</div>
+<div class="est">
+<span class="small" id="cEstLabel">Estimated with Dermapurity's programme</span>
+<b id="cEst"></b>
+<span class="small" id="cEstNote"></span>
+</div>
+</div>
+<button class="btn gold block" data-next="" style="margin-top:18px">View my body transformation report</button>
+</div>
+</section>
+</template>
+<template id="tpl-thanks">
+<section class="screen" data-key="thanks">
+<div class="wrap">
+<h2 id="tyTitle">You're all set</h2>
+<p class="sub" id="tySub"></p>
+<div class="card" style="margin-bottom:18px">
+<p class="qnum" id="cardHello">Your body score</p>
+<div class="gauge" id="cardGauge"></div>
+<div class="stats">
+<div class="stat"><small>Current weight</small><b id="cWeight"></b> <em>kg</em></div>
+<div class="stat"><small>Goal weight</small><b id="cGoal"></b> <em>kg</em></div>
+<div class="stat"><small>Goal BMI</small><b id="cGoalBmi"></b></div>
+<div class="stat"><small>To lose</small><b id="cLose"></b> <em>kg</em><div class="small" id="cHealthy" style="margin-top:4px"></div></div>
+</div>
+<div class="est">
+<span class="small" id="cEstLabel">Estimated with Dermapurity's programme</span>
+<b id="cEst"></b>
+<span class="small" id="cEstNote"></span>
+</div>
+</div>
+<img alt="Your Dermapurity body transformation report" class="report-img" id="reportImg" style="margin-bottom:14px"/>
+<div class="actions" style="margin-bottom:18px">
+<button class="btn ghost" id="saveReport">Save report</button>
+<button class="btn ghost" id="shareReport">Share report</button>
+</div>
+<div class="prog-card">
+<h3>3-Month Medical Weight Management Programme</h3>
+<p>Doctor-led plan built around your body report.</p>
+<ul>
+<li>Doctor consultation and body analysis</li>
+<li>Body-contouring machine sessions</li>
+<li>Personalised diet plan with follow-ups</li>
+<li>Medical support where the doctor advises</li>
+</ul>
+<div id="priceWrap"><div class="price" id="priceText"></div><p class="small" style="color:#cdbdb4">Final plan and pricing are decided after your doctor consultation.</p></div>
+</div>
+<a class="btn block" href="https://wa.me/919717076048?text=Hi%2C%20I%20just%20completed%20my%20BMI%20scan%20on%20Dermapurity.%20I%27d%20like%20to%20book%20a%20consultation." id="whatsappBtn" rel="noopener" style="background:#25D366;margin-top:16px" target="_blank"><svg fill="#fff" height="20" viewbox="0 0 24 24" width="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg> WhatsApp Us</a>
+<p class="small" style="margin-top:22px">Results vary from person to person. This report is a preliminary assessment based on your answers and is not a medical diagnosis.</p>
+</div>
+</section>
+</template>
+<script>
+/* ======================= CONFIG — fill before going live ======================= */
+const CONFIG = {
+  SHEET_WEBHOOK: "about:blank",
+  DRIVE_UPLOAD: "about:blank",
+  DRIVE_FOLDER: "1ls1jPjTxxjDX7koTTdXCgsE0lkimZm1j",
+  GTM_ID: "__GTM_ID__",                      // e.g. GTM-ABC1234
+  WHATSAPP: "+919717076048",
+  PRICE_TEXT: "Starting from ₹80,000",       // shown only on the final screen, never on the report
+  SHOW_PRICE: true
+};
+/* ============================================================================== */
+
+const log = (...a) => { try { const c = window.console; if (c && typeof c.log === 'function') c.log(...a); } catch(e) {} };
+const LOGO_SRC = document.querySelector('.bar img').src;
+document.getElementById('fav').href = LOGO_SRC;
+const isSet = v => v && !/^__.*__$/.test(v);
+let SID = 'B00'; // will be replaced with sequential ID from server
+const S = { multi:{} };
+// fetch sequential session ID from Apps Script
+if (isSet(CONFIG.DRIVE_UPLOAD)) {
+  fetch(CONFIG.DRIVE_UPLOAD+'?folder='+encodeURIComponent(CONFIG.DRIVE_FOLDER)).then(r=>r.json()).then(j=>{ if(j.session_id) SID=j.session_id; log('session ID:', SID); }).catch(()=>{});
+}
+window.dataLayer = window.dataLayer || [];
+const dl = (event, extra={}) => dataLayer.push({event, funnel:'dp_bmi', ...extra}); // never push health values
+
+/* ---------- GTM ---------- */
+if (isSet(CONFIG.GTM_ID)) {
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='about:blank'+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',CONFIG.GTM_ID);
+}
+
+/* ---------- Attribution ---------- */
+const qs = new URLSearchParams(location.search);
+const ATTR = {};
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'].forEach(k=>{ if(qs.get(k)) ATTR[k]=qs.get(k); });
+ATTR.referrer = document.referrer || '';
+ATTR.page_url = location.href;
+ATTR.user_agent = navigator.userAgent;
+fetch('https://api.ipify.org?format=json').then(r=>r.json()).then(j=>{ATTR.ip=j.ip}).catch(()=>{});
+
+/* ---------- Webhook (Albato → Google Sheet) ---------- */
+const FIELD_MAP = {
+  gender:'Gender', age_band:'Age', height_cm:'_h', weight_kg:'_w', goal_weight_kg:'What weight would you like to reach?',
+  problem_areas:'Which areas bother you the most?', name:'Name', phone:'WhatsApp Number',
+  city:'City/Area', locality:'City/Area', branch:'branch',
+  bmi:'bmi', bmi_category:'bmi_category', photo_consent:'photo_consent', photo_url:'Photo Link',
+  report_id:'report_id', est_loss_min:'est_loss_min', est_loss_max:'est_loss_max',
+  programme_fit:'programme_fit', focus_areas:'focus_areas', report_url:'Report Link', report_viewed:'report_viewed',
+  utm_source:'utm_source', utm_medium:'utm_medium', utm_campaign:'utm_campaign', utm_content:'utm_content',
+  utm_term:'utm_term', fbclid:'fbclid', gclid:'gclid', referrer:'referrer', page_url:'URL', user_agent:'user_agent', ip:'ip'
+};
+const ALL_FIELDS = ['URL','Gender','Age','height and current weight','What weight would you like to reach?',
+  'Which areas bother you the most?','Name','WhatsApp Number','City/Area','branch',
+  'bmi','bmi_category','photo_consent','Photo Link','report_id','est_loss_min','est_loss_max',
+  'programme_fit','focus_areas','Report Link','report_viewed',
+  'utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid',
+  'referrer','user_agent','ip'];
+const _acc = {};
+/* accumulate data without sending */
+function acc(data={}) {
+  Object.entries(data).forEach(([k,v])=>{
+    if (v===undefined || v===null || typeof v==='object') return;
+    const mapped = FIELD_MAP[k] || k;
+    _acc[mapped] = Array.isArray(v) ? v.join(', ') : String(v);
+  });
+  if (_acc._h || _acc._w) { _acc['height and current weight'] = (_acc._h||'')+'cm / '+(_acc._w||'')+'kg'; }
+}
+/* accumulate + send webhook (only call at checkpoints: phone & report) */
+function save(step, idx, data={}) {
+  acc(data);
+  const payload = {session_id:SID, step, step_index:String(idx), timestamp:new Date().toISOString()};
+  ALL_FIELDS.forEach(k=>{ payload[k] = _acc[k]||''; });
+  if (!isSet(CONFIG.SHEET_WEBHOOK)) { log('[demo mode] sheet', step, payload); return Promise.resolve(); }
+  return fetch(CONFIG.SHEET_WEBHOOK, {method:'POST', headers:{'Content-Type':'application/json'}, keepalive:true, body:JSON.stringify(payload)}).catch(e=>log('sheet send failed', e));
+}
+
+/* ---------- Google Drive upload (photo / report) ---------- */
+function uploadToDrive(b64, type) {
+  if (!isSet(CONFIG.DRIVE_UPLOAD)) { log('[demo mode] drive upload', type); return Promise.resolve(null); }
+  const fd = new FormData();
+  fd.append('session_id', SID);
+  fd.append('type', type);
+  fd.append('folder', CONFIG.DRIVE_FOLDER);
+  fd.append('data', b64);
+  return fetch(CONFIG.DRIVE_UPLOAD, {method:'POST', body:fd})
+    .then(r=>r.json()).then(j=>{ log('drive upload', type, j.url); return j.url||null; }).catch(e=>{ log('drive upload failed', e); return null; });
+}
+
+async function uploadPhoto(blob) {
+  return new Promise(resolve=>{
+    const reader = new FileReader();
+    reader.onload = ()=>{
+      const b64 = reader.result.split(',')[1];
+      uploadToDrive(b64, 'photo').then(url=>{
+        if(url) _acc['Photo Link']=url;
+        resolve({ok:!!url, path:url||'upload_failed'});
+      });
+    };
+    reader.readAsDataURL(blob);
+  });
+}
+
+/* ---------- Health maths (WHO Asian BMI cut-offs) ---------- */
+const round1 = n => Math.round(n*10)/10;
+const bmiOf = (kg, cm) => kg / Math.pow(cm/100, 2);
+function bmiCat(b){
+  if (b < 18.5) return {label:'Underweight', color:'var(--under)', hex:'#8fb3d9'};
+  if (b < 23)   return {label:'Healthy', color:'var(--ok)', hex:'#5fae8b'};
+  if (b < 27.5) return {label:'Overweight', color:'var(--warn)', hex:'#e3a44b'};
+  return {label:'Obese', color:'var(--bad)', hex:'#d8616f'};
+}
+function healthyRange(cm){ const m=Math.pow(cm/100,2); return [Math.ceil(18.5*m), Math.floor(22.9*m)]; }
+function lossRange(b){
+  if (b < 23) return null;
+  if (b < 25) return [4,7];
+  if (b < 27.5) return [6,10];
+  if (b < 32.5) return [8,12];
+  return [10,15];
+}
+function buildResult(){
+  const bmi = S.bmi, goalBmi = round1(bmiOf(S.goal_weight_kg, S.height_cm));
+  const toLose = round1(S.weight_kg - S.goal_weight_kg);
+  const rng = lossRange(bmi);
+  const healthy = healthyRange(S.height_cm);
+  let headline, note, fit, estMin=null, estMax=null;
+  if (!rng) {
+    headline = 'Inch loss & body contouring';
+    note = 'Your BMI is already in the healthy range, so the focus is shaping and firming rather than kg on the scale.';
+    fit = 'Body contouring focus';
+  } else if (toLose <= rng[0]) {
+    estMin = estMax = toLose;
+    headline = `Your ${toLose} kg goal in 3 months`;
+    note = `People in your BMI range typically lose ${rng[0]}–${rng[1]} kg in 3 months, so your ${toLose} kg goal is well within reach.`;
+    fit = 'Good fit for the 3-month programme';
+  } else if (toLose > 15) {
+    [estMin, estMax] = rng;
+    headline = `Up to ${rng[0]}–${rng[1]} kg in 3 months`;
+    note = `That is phase 1 of your ${toLose} kg goal. The doctor may extend your plan to reach the rest safely.`;
+    fit = 'Phase 1 of a longer plan';
+  } else {
+    [estMin, estMax] = rng;
+    headline = `Up to ${rng[0]}–${rng[1]} kg in 3 months`;
+    note = `People in your BMI range typically lose this much with the programme, covering most or all of your ${toLose} kg goal.`;
+    fit = 'Good fit for the 3-month programme';
+  }
+  const pa = S.problem_areas || [], areas = [];
+  const zones = pa.filter(x=>x!=='Overall body').map(z=>z.toLowerCase());
+  if (pa.includes('Belly')) areas.push('Belly (visceral) fat reduction');
+  const others = zones.filter(z=>z!=='belly');
+  if (pa.includes('Overall body')) areas.push('Full-body fat loss with body contouring');
+  else if (others.length) areas.push('Targeted fat reduction on ' + others.join(', ').replace(/, ([^,]*)$/,' and $1'));
+  if (bmi >= 23) areas.push('Doctor-supervised diet plan built for your metabolism');
+  else areas.push('Inch loss and firming on your problem areas');
+  if (bmi >= 27.5) areas.push('Medically monitored weight management');
+  areas.push('Skin firmness and face-volume care during your programme');
+  return { bmi, goalBmi, toLose, rng, healthy, headline, note, fit, estMin, estMax, focus: areas.slice(0,4),
+           cat: bmiCat(bmi), goalCat: bmiCat(goalBmi) };
+}
+
+/* ---------- Step definitions ---------- */
+const CITIES = [
+  ['South Delhi','GK-1'],['Central / East Delhi','GK-1'],['North Delhi','Pitampura'],['West Delhi / Rohini','Pitampura'],
+  ['Gurgaon','GK-1'],['Noida / Ghaziabad','GK-1'],['Faridabad','GK-1'],['Other city','GK-1']
+];
+const STEPS = [
+  {key:'intro', tpl:'tpl-intro'},
+  {key:'gender', type:'choice', q:'First, are you…', sub:'This helps us read your BMI correctly.', opts:['Female','Male'], two:true},
+  {key:'age_band', type:'choice', q:'How old are you?', opts:['Under 18','18–24','25–34','35–44','45–54','55+'], two:true},
+  {key:'hw', type:'hw', q:'Your height and current weight', sub:'Watch your BMI update as you type.'},
+  {key:'goal_weight_kg', type:'number', q:'What weight would you like to reach?', unit:'kg', min:30, max:249, ph:'62', hint:''},
+  {key:'problem_areas', type:'multi', q:'Which areas bother you the most?', sub:'Pick all that apply.', opts:['Belly','Thighs','Arms','Hips','Back / love handles','Double chin','Overall body']},
+  {key:'name', type:'text', q:'Who is this report for?', sub:'Your name will appear on your body report.', ph:'Your full name'},
+  {key:'phone', type:'phone', q:'Your WhatsApp number, {name}', sub:'We send your report here. Our team may call to explain it.'},
+  {key:'city', type:'choice', q:'Which city or area do you live in?', sub:'We will connect you with your nearest Dermapurity branch.', opts:CITIES.map(l=>l[0]), two:true},
+  {key:'photo', tpl:'tpl-photo', onEnter:()=>loadPose().catch(()=>{})},  // warm up the photo checker on arrival
+  {key:'analysing', tpl:'tpl-analyse', progress:false},
+  {key:'bmi_card', tpl:'tpl-bmicard', progress:false},
+  {key:'thanks', tpl:'tpl-thanks', progress:false}
+];
+const QUESTION_KEYS = STEPS.filter(s=>s.type || s.key==='photo').map(s=>s.key);
+
+/* ---------- Rendering ---------- */
+const stage = document.getElementById('stage');
+const esc = s => String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function el(html){ const t=document.createElement('template'); t.innerHTML=html.trim(); return t.content.firstElementChild; }
+
+function buildScreen(step){
+  if (step.tpl) return document.getElementById(step.tpl).content.firstElementChild.cloneNode(true);
+  let body = '';
+  const letters = 'ABCDEFGHIJ';
+  if (step.type==='choice' || step.type==='multi') {
+    body = `<div class="opts ${step.two?'two':''}">` + step.opts.map((o,i)=>
+      `<button class="opt" data-val="${esc(o)}"><span class="k">${letters[i]}</span>${esc(o)}<span class="tick">✓</span></button>`).join('') + `</div>
+      <div class="err" data-err></div>` + (step.type==='multi' ? `<div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>` : '');
+  } else if (step.type==='number') {
+    body = `<label class="field"><input type="number" inputmode="decimal" step="0.1" placeholder="${step.ph}" aria-label="${esc(step.q)}"><span class="unit">${step.unit}</span></label>
+      <p class="hint">${step.hint||''}</p><div class="err" data-err></div>
+      <div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>`;
+  } else if (step.type==='hw') {
+    body = `<div class="toggle"><button data-u="cm" class="on">cm</button><button data-u="ft">feet / inches</button></div>
+      <p class="lbl">Height</p>
+      <div data-cm><label class="field"><input type="number" inputmode="numeric" placeholder="162" data-h="cm" aria-label="Height in cm"><span class="unit">cm</span></label></div>
+      <div data-ft hidden class="fields"><label class="field"><input type="number" inputmode="numeric" placeholder="5" data-h="ft" aria-label="Feet"><span class="unit">ft</span></label><label class="field"><input type="number" inputmode="numeric" placeholder="4" data-h="in" aria-label="Inches"><span class="unit">in</span></label></div>
+      <p class="lbl">Weight</p>
+      <label class="field"><input type="number" inputmode="decimal" step="0.1" placeholder="72" data-w aria-label="Weight in kg"><span class="unit">kg</span></label>
+      <div class="livebmi" data-live><span class="small">Your BMI will appear here</span></div>
+      <div class="err" data-err></div>
+      <div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>`;
+  } else if (step.type==='height') {
+    body = `<div class="toggle"><button data-u="cm" class="on">cm</button><button data-u="ft">feet / inches</button></div>
+      <div data-cm><label class="field"><input type="number" inputmode="numeric" placeholder="162" data-h="cm" aria-label="Height in cm"><span class="unit">cm</span></label></div>
+      <div data-ft hidden class="fields"><label class="field"><input type="number" inputmode="numeric" placeholder="5" data-h="ft" aria-label="Feet"><span class="unit">ft</span></label><label class="field"><input type="number" inputmode="numeric" placeholder="4" data-h="in" aria-label="Inches"><span class="unit">in</span></label></div>
+      <div class="err" data-err></div>
+      <div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>`;
+  } else if (step.type==='text') {
+    body = `<label class="field"><input type="text" autocomplete="given-name" placeholder="${step.ph}" maxlength="60" aria-label="Your name"></label>
+      <div class="err" data-err></div><div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>`;
+  } else if (step.type==='phone') {
+    body = `<label class="field"><span class="pre">+91</span><input type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="98100 12345" maxlength="11" aria-label="WhatsApp number"></label>
+      <div class="err" data-err></div>
+      <div class="row"><button class="btn gold" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>
+      <p class="small" style="margin-top:16px">By continuing you agree to be contacted by Dermapurity about your report.</p>`;
+  }
+  return el(`<section class="screen" data-key="${step.key}"><div class="wrap">
+    <p class="qnum" data-qnum></p><h2 data-q>${esc(step.q)}</h2>${step.sub?`<p class="sub">${esc(step.sub)}</p>`:'<div style="height:14px"></div>'}
+    ${body}</div></section>`);
+}
+
+const screens = STEPS.map(step => { const s = buildScreen(step); stage.appendChild(s); wire(step, s); return s; });
+let cur = -1, history = [];
+
+function setErr(scr, msg){ const e=scr.querySelector('[data-err]'); if(e) e.textContent = msg||''; }
+
+function go(i, back=false){
+  if (i === cur) return;
+  const prev = screens[cur];
+  if (prev){ prev.classList.remove('on'); prev.classList.toggle('up', !back); }
+  if (!back && cur>=0) history.push(cur);
+  cur = i;
+  const step = STEPS[i], scr = screens[i];
+  scr.classList.remove('up');
+  if (step.onEnter) step.onEnter(scr);
+  const qi = QUESTION_KEYS.indexOf(step.key);
+  const qn = scr.querySelector('[data-qnum]');
+  if (qn && qi>=0) qn.textContent = `Question ${qi+1} of ${QUESTION_KEYS.length}`;
+  const qEl = scr.querySelector('[data-q]');
+  if (qEl && step.q && step.q.includes('{name}')) qEl.textContent = step.q.replace('{name}', (S.name||'').split(' ')[0] || 'you');
+  requestAnimationFrame(()=>{ scr.classList.add('on'); scr.scrollTop=0; });
+  if(step.key==='thanks') window.history.pushState(null,'','/thankyou');
+  const prog = document.getElementById('prog');
+  const showProg = step.progress!==false && step.key!=='intro';
+  prog.classList.toggle('show', showProg);
+  if (qi>=0) prog.firstElementChild.style.width = ((qi)/(QUESTION_KEYS.length))*100 + '%';
+  document.getElementById('back').classList.toggle('show', history.length>0 && !['analysing','bmi_card','report','thanks'].includes(step.key) && step.key!=='intro');
+  setTimeout(()=>{ const inp = scr.querySelector('input:not([type=checkbox]):not([hidden]):not([type=file])'); if (inp && inp.offsetParent && matchMedia('(pointer:fine)').matches) inp.focus(); }, 380);
+  dl('dp_step', {step: step.key, step_index: i});
+}
+const next = () => go(cur+1);
+document.getElementById('back').addEventListener('click', ()=>{ if(history.length) go(history.pop(), true); });
+
+/* ---------- Wiring per step ---------- */
+function wire(step, scr){
+  scr.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click', ()=>{
+    if (step.key==='intro') dl('dp_funnel_start');
+    next();
+  }));
+
+  if (step.type==='choice') {
+    scr.querySelectorAll('.opt').forEach(o=>o.addEventListener('click', ()=>{
+      scr.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel')); o.classList.add('sel');
+      const v = o.dataset.val;
+      if (step.key==='age_band' && v==='Under 18') { setErr(scr, 'Sorry, this programme is only for adults aged 18 and above.'); S.age_band=null; return; }
+      setErr(scr,'');
+      S[step.key] = v;
+      const data = {[step.key]: v};
+      if (step.key==='city') { S.branch = CITIES.find(l=>l[0]===v)[1]; data.branch = S.branch; data.locality = v; data.city = v; save(step.key, STEPS.indexOf(step), data); setTimeout(next, 260); return; }
+      acc(data);
+      setTimeout(next, 260);
+    }));
+  }
+  if (step.type==='multi') {
+    scr.querySelectorAll('.opt').forEach(o=>o.addEventListener('click', ()=>{
+      const v=o.dataset.val; o.classList.toggle('sel');
+      if (v==='Nothing yet' && o.classList.contains('sel')) scr.querySelectorAll('.opt').forEach(x=>{ if(x!==o) x.classList.remove('sel'); });
+      else if (v!=='Nothing yet') scr.querySelectorAll('.opt[data-val="Nothing yet"]').forEach(x=>x.classList.remove('sel'));
+      setErr(scr,'');
+    }));
+    step.submit = () => {
+      const vals=[...scr.querySelectorAll('.opt.sel')].map(x=>x.dataset.val);
+      if (!vals.length) return setErr(scr,'Pick at least one option to continue.');
+      S[step.key]=vals; acc({[step.key]: vals.join(', ')}); next();
+    };
+  }
+  if (step.type==='number') {
+    const inp = scr.querySelector('input');
+    step.submit = () => {
+      const v = parseFloat(inp.value);
+      if (isNaN(v) || v<step.min || v>step.max) return setErr(scr, `Enter a number between ${step.min} and ${step.max} ${step.unit}.`);
+      if (step.key==='goal_weight_kg') {
+        if (v >= S.weight_kg) return setErr(scr, `Your goal should be lower than your current weight (${S.weight_kg} kg).`);
+        const minHealthy = Math.ceil(18.5 * Math.pow(S.height_cm/100,2));
+        if (v < minHealthy) return setErr(scr, `For your height, a healthy target starts around ${minHealthy} kg. Please choose ${minHealthy} kg or more.`);
+      }
+      setErr(scr,''); S[step.key]=round1(v);
+      const data={[step.key]: S[step.key]};
+      if (step.key==='weight_kg') { S.bmi = round1(bmiOf(S.weight_kg, S.height_cm)); data.bmi=S.bmi; data.bmi_category=bmiCat(S.bmi).label; }
+      if (step.key==='goal_weight_kg') { data.goal_bmi=round1(bmiOf(v,S.height_cm)); data.kg_to_lose=round1(S.weight_kg-v); }
+      acc(data); next();
+    };
+  }
+  if (step.type==='hw') {
+    let unit='cm';
+    const live = scr.querySelector('[data-live]');
+    const readCm = () => unit==='cm' ? parseFloat(scr.querySelector('[data-h=cm]').value)
+      : ((parseFloat(scr.querySelector('[data-h=ft]').value)||0)*12 + (parseFloat(scr.querySelector('[data-h=in]').value)||0))*2.54;
+    const refresh = () => {
+      const cm=readCm(), kg=parseFloat(scr.querySelector('[data-w]').value);
+      if (cm>=120 && cm<=220 && kg>=35 && kg<=250) {
+        const b=round1(bmiOf(kg,cm)), c=bmiCat(b);
+        live.innerHTML = `<b>${b.toFixed(1)}</b><div><span class="cat" style="background:${c.color}">${c.label}</span><div class="small" style="margin-top:4px">BMI (Asian standard)</div></div>`;
+      } else live.innerHTML = '<span class="small">Your BMI will appear here</span>';
+    };
+    scr.querySelectorAll('input').forEach(i=>i.addEventListener('input', ()=>{ setErr(scr,''); refresh(); }));
+    scr.querySelectorAll('.toggle button').forEach(b=>b.addEventListener('click', ()=>{
+      unit=b.dataset.u; scr.querySelectorAll('.toggle button').forEach(x=>x.classList.toggle('on', x===b));
+      scr.querySelector('[data-cm]').hidden = unit!=='cm'; scr.querySelector('[data-ft]').hidden = unit==='cm'; refresh();
+    }));
+    step.submit = () => {
+      const cm=readCm(), kg=parseFloat(scr.querySelector('[data-w]').value);
+      if (isNaN(cm) || cm<120 || cm>220) return setErr(scr, unit==='cm' ? 'Enter your height between 120 and 220 cm.' : 'Enter your height, for example 5 ft 4 in.');
+      if (isNaN(kg) || kg<35 || kg>250) return setErr(scr, 'Enter your weight between 35 and 250 kg.');
+      S.height_cm=Math.round(cm); S.weight_kg=round1(kg); S.bmi=round1(bmiOf(S.weight_kg,S.height_cm));
+      acc({height_cm:S.height_cm, weight_kg:S.weight_kg, bmi:S.bmi, bmi_category:bmiCat(S.bmi).label});
+      next();
+    };
+  }
+  if (step.key==='goal_weight_kg') step.onEnter = sc => {
+    const [lo,hi]=healthyRange(S.height_cm), c=bmiCat(S.bmi);
+    let info = sc.querySelector('.goalinfo');
+    if (!info) { info=document.createElement('div'); info.className='goalinfo'; sc.querySelector('.field').before(info); }
+    info.innerHTML = `Your BMI is <b>${S.bmi.toFixed(1)}</b> (${c.label.toLowerCase()}). A healthy weight for your height is <b>${lo}–${hi} kg</b>.`;
+  };
+  if (step.type==='height') {
+    let unit='cm';
+    scr.querySelectorAll('.toggle button').forEach(b=>b.addEventListener('click', ()=>{
+      unit=b.dataset.u; scr.querySelectorAll('.toggle button').forEach(x=>x.classList.toggle('on', x===b));
+      scr.querySelector('[data-cm]').hidden = unit!=='cm'; scr.querySelector('[data-ft]').hidden = unit==='cm'; setErr(scr,'');
+      const f = scr.querySelector(unit==='cm'?'[data-h=cm]':'[data-h=ft]'); f.focus();
+    }));
+    step.submit = () => {
+      let cm;
+      if (unit==='cm') cm = parseFloat(scr.querySelector('[data-h=cm]').value);
+      else { const ft=parseFloat(scr.querySelector('[data-h=ft]').value)||0, inch=parseFloat(scr.querySelector('[data-h=in]').value)||0; cm = (ft*12+inch)*2.54; }
+      if (isNaN(cm) || cm<120 || cm>220) return setErr(scr, unit==='cm' ? 'Enter your height between 120 and 220 cm.' : 'Enter your height, for example 5 ft 4 in.');
+      setErr(scr,''); S.height_cm = Math.round(cm);
+      acc({height_cm:S.height_cm}); next();
+    };
+  }
+  if (step.type==='text') {
+    const inp = scr.querySelector('input');
+    step.submit = () => {
+      const v = inp.value.trim().replace(/\s+/g,' ');
+      if (v.length<2 || !/[a-zA-Zऀ-ॿ]/.test(v)) return setErr(scr,'Please enter your name.');
+      setErr(scr,''); S.name = v.split(' ').map(w=>w[0].toUpperCase()+w.slice(1)).join(' ');
+      acc({name:S.name}); next();
+    };
+  }
+  if (step.type==='phone') {
+    const inp = scr.querySelector('input');
+    inp.addEventListener('input', ()=>{ inp.value = inp.value.replace(/\D/g,'').slice(0,10); });
+    step.submit = () => {
+      const v = inp.value.replace(/\D/g,'');
+      if (!/^[6-9]\d{9}$/.test(v)) return setErr(scr,'Enter a valid 10-digit mobile number.');
+      setErr(scr,''); S.phone = v;
+      save('phone', STEPS.indexOf(step), {phone:v, ...ATTR});
+      dl('generate_lead', {lead_stage:'contact'});
+      next();
+    };
+  }
+  scr.querySelectorAll('[data-ok]').forEach(b=>b.addEventListener('click', ()=>step.submit && step.submit()));
+  if (step.key==='photo') wirePhoto(step, scr);
+  if (step.key==='analysing') step.onEnter = runAnalysis;
+  if (step.key==='bmi_card') step.onEnter = renderCard;
+  if (step.key==='thanks') { wireReport(scr); step.onEnter = renderThanks; }
+}
+
+/* Keyboard: Enter submits, letters pick options */
+document.addEventListener('keydown', e=>{
+  const step = STEPS[cur], scr = screens[cur]; if (!step) return;
+  if (e.key==='Enter') {
+    if (step.submit) { e.preventDefault(); step.submit(); }
+    else if (step.tpl && scr.querySelector('[data-next]') && document.activeElement.tagName!=='BUTTON') { e.preventDefault(); scr.querySelector('[data-next]').click(); }
+    return;
+  }
+  if ((step.type==='choice'||step.type==='multi') && /^[a-j]$/i.test(e.key) && !e.metaKey && !e.ctrlKey) {
+    const o = scr.querySelectorAll('.opt')['abcdefghij'.indexOf(e.key.toLowerCase())]; if (o) o.click();
+  }
+});
+
+/* ---------- Gauge (SVG, 15–40 BMI) ---------- */
+function renderGauge(host, bmi, id){
+  const cat = bmiCat(bmi);
+  const min=15, max=40, cx=200, cy=200, r=160;
+  const ang = v => Math.PI * (1 - (Math.min(max,Math.max(min,v))-min)/(max-min));
+  const pt = (v,rr) => [cx + rr*Math.cos(ang(v)), cy - rr*Math.sin(ang(v))];
+  const arc = (a,b,color) => { const [x1,y1]=pt(a,r),[x2,y2]=pt(b,r); return `<path d="M${x1} ${y1} A${r} ${r} 0 0 1 ${x2} ${y2}" stroke="${color}" stroke-width="26" fill="none"/>`; };
+  const ticks = [18.5,23,27.5].map(v=>{ const [x,y]=pt(v,r+26); return `<text x="${x}" y="${y}" font-size="13" fill="#6b5a52" text-anchor="middle" font-family="system-ui">${v}</text>`; }).join('');
+  host.innerHTML = `<svg viewBox="0 0 400 212" role="img" aria-label="BMI ${bmi}, ${cat.label}">
+    ${arc(15,18.35,'#8fb3d9')}${arc(18.65,22.85,'#5fae8b')}${arc(23.15,27.35,'#e3a44b')}${arc(27.65,40,'#d8616f')}
+    ${ticks}
+    <g class="needle" style="transform:rotate(-90deg)"><line x1="200" y1="200" x2="200" y2="72" stroke="#2b2320" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="200" r="11" fill="#2b2320"/><circle cx="200" cy="200" r="4" fill="#d8b56d"/></g>
+  </svg>
+  <div class="gauge-read"><b data-count>0.0</b><span class="small">BMI</span><br><span class="cat" style="background:${cat.color}">${cat.label}</span></div>`;
+  const needle = host.querySelector('.needle');
+  const deg = ((Math.min(max,Math.max(min,bmi))-min)/(max-min))*180 - 90;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ needle.style.transform = `rotate(${deg}deg)`; }));
+  const num = host.querySelector('[data-count]'); const t0=performance.now();
+  (function tick(t){ const p=Math.min(1,(t-t0)/1400); num.textContent=(bmi*(1-Math.pow(1-p,3))).toFixed(1); if(p<1) requestAnimationFrame(tick); })(t0);
+  if (id==='peek') {
+    const h = document.getElementById('peekTitle');
+    h.textContent = bmi>=23 ? `Your BMI is in the ${cat.label.toLowerCase()} range` : `Your BMI is ${cat.label.toLowerCase()}`;
+  }
+}
+
+/* ---------- Photo step ---------- */
+function wirePhoto(step, scr){
+  const input = scr.querySelector('#photoInput'), pick = scr.querySelector('#photoPick'), edit = scr.querySelector('#photoEdit');
+  const canvas = scr.querySelector('#photoCanvas'), inner = scr.querySelector('#cropInner'), mask = scr.querySelector('#mask'), cut = scr.querySelector('#cut');
+  const status = scr.querySelector('#pstatus'), consent = scr.querySelector('#consent'), go = scr.querySelector('#photoGo');
+  let cutFrac = 0.25, hasPhoto = false, checking = false, detectToken = 0;
+  const liveCamera=scr.querySelector('#liveCamera'), video=scr.querySelector('#camVideo');
+  let camStream=null;
+  function stopStream(){ if(camStream){ camStream.getTracks().forEach(t=>t.stop()); camStream=null; } if(video) video.srcObject=null; }
+  function showPick(){ stopStream(); if(liveCamera) liveCamera.hidden=true; pick.hidden=false; edit.hidden=true; }
+  async function openCamera(){
+    try{
+      camStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',width:{ideal:1280},height:{ideal:960}}});
+      video.srcObject=camStream; pick.hidden=true; edit.hidden=true; liveCamera.hidden=false;
+    }catch(e){ log('camera denied',e); showPick(); setErr(scr,'Camera access is blocked. Allow the camera for this site (camera icon in the address bar), then click "Take photo" again.'); }
+  }
+  // Camera only. Phones: open the phone's camera app on the first tap (works in Instagram/Facebook browsers, no permission prompt).
+  // Desktop: live webcam view.
+  const isPhone = matchMedia('(pointer:coarse)').matches;
+  const startCamera = () => { setErr(scr,''); input.value=''; if (!isPhone && navigator.mediaDevices && navigator.mediaDevices.getUserMedia) openCamera(); else input.click(); };
+  function captureFrame(){
+    const w=video.videoWidth, h=video.videoHeight; if(!w) return;
+    const tmpCv=document.createElement('canvas'); tmpCv.width=w; tmpCv.height=h;
+    tmpCv.getContext('2d').drawImage(video,0,0,w,h); stopStream(); liveCamera.hidden=true;
+    const dataUrl=tmpCv.toDataURL('image/jpeg',0.92);
+    const img2=new Image(); img2.onload=()=>{ processImg(img2); }; img2.src=dataUrl;
+  }
+  scr.querySelector('#camBtn').addEventListener('click',startCamera);
+  scr.querySelector('#captureBtn').addEventListener('click',()=>captureFrame());
+  scr.querySelector('#cancelCam').addEventListener('click',()=>showPick());
+
+  const place = () => { const h = inner.clientHeight; const y = cutFrac*h; mask.style.height = y+'px'; cut.style.top = y+'px'; mask.textContent = y>40?'Face hidden':''; };
+  const update = () => { go.disabled = !(hasPhoto && consent.checked); };
+  consent.addEventListener('change', ()=>{ update(); setErr(scr,''); });
+  scr.querySelector('#retake').addEventListener('click', startCamera);
+  const setStatus = (msg, bad) => { status.textContent = msg; status.classList.toggle('bad', !!bad); };
+  const reject = msg => { hasPhoto = false; update(); setStatus(msg, true); dl('dp_photo_rejected'); };
+
+  function processImg(img){
+    const scale = Math.min(1, 1400/Math.max(img.width, img.height));
+    canvas.width = Math.round(img.width*scale); canvas.height = Math.round(img.height*scale);
+    canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+    pick.hidden = true; if(liveCamera) liveCamera.hidden=true; edit.hidden = false; hasPhoto = false; checking = true; cutFrac = 0.25; setErr(scr,'');
+    requestAnimationFrame(place); update();
+    setStatus('Checking your photo…');
+    const token = ++detectToken;
+    // 1. Light: whole photo must not be too dark or washed out
+    const lum = meanLuma(canvas, 0, 0, 1, 1);
+    if (lum < 55) { checking = false; return reject('Photo is too dark. Turn on more lights or face a window, then retake.'); }
+    if (lum > 235) { checking = false; return reject('Photo is too bright / washed out. Move away from direct light, then retake.'); }
+    // 2. Body: at least head to hips in frame, person clearly visible
+    analysePose(canvas).then(r=>{
+      if (token!==detectToken) return;
+      checking = false;
+      if (r.ok === false) return reject(r.msg);
+      hasPhoto = true; update();
+      if (r.frac) { cutFrac = r.frac; place(); setStatus('Photo looks good. Face hidden automatically. Drag the gold line lower if any part of your face still shows.'); }
+      else setStatus('Photo looks good. Drag the gold line just below your chin so your face is fully hidden.');
+    });
+  }
+  const onFile = inp => {
+    const f = inp.files && inp.files[0]; if (!f) return;
+    if (!f.type.startsWith('image/')) return setErr(scr,'Please choose an image file.');
+    const url = URL.createObjectURL(f); const img = new Image();
+    img.onload = () => { URL.revokeObjectURL(url); processImg(img); };
+    img.onerror = () => setErr(scr,'This photo could not be opened. Try a JPG or PNG.');
+    img.src = url;
+  };
+  input.addEventListener('change', ()=>onFile(input));
+
+  let dragging=false;
+  const moveTo = clientY => { const r = inner.getBoundingClientRect(); cutFrac = Math.min(.9, Math.max(.05, (clientY - r.top)/r.height)); place(); };
+  inner.addEventListener('pointerdown', e=>{ if(!hasPhoto) return; dragging=true; inner.setPointerCapture(e.pointerId); moveTo(e.clientY); status.textContent='Make sure no part of your face is visible below the line.'; });
+  inner.addEventListener('pointermove', e=>{ if(dragging) moveTo(e.clientY); });
+  inner.addEventListener('pointerup', ()=>{ dragging=false; });
+  window.addEventListener('resize', ()=>{ if(hasPhoto) place(); });
+
+  go.addEventListener('click', ()=>{
+    if (checking) return setErr(scr,'Please wait, we are checking your photo.');
+    if (!hasPhoto) return setErr(scr,'Take a clear body photo to continue.');
+    if (!consent.checked) return setErr(scr,'Please tick the consent box to continue.');
+    const top = Math.round(cutFrac*canvas.height), h = canvas.height - top;
+    const out = document.createElement('canvas'); out.width = canvas.width; out.height = h;
+    out.getContext('2d').drawImage(canvas, 0, top, canvas.width, h, 0, 0, canvas.width, h);
+    S.photoPromise = new Promise(res => out.toBlob(b => res(b), 'image/jpeg', 0.82))
+      .then(blob => uploadPhoto(blob))
+      .then(r => { acc({photo_url:r.path, photo_consent:'yes'}); if (r.ok) dl('dp_photo_uploaded'); return r; });
+    next();
+  });
+}
+
+/* Face locating with MediaPipe Pose (loaded only on this step, ~6 MB, falls back to manual line) */
+const MP = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14';
+const POSE_MODEL = 'https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task';
+let poseP = null;
+function loadPose(){
+  if (!poseP) poseP = (async()=>{
+    const vision = await import(MP + '/vision_bundle.mjs');
+    const files = await vision.FilesetResolver.forVisionTasks(MP + '/wasm');
+    return vision.PoseLandmarker.createFromOptions(files, { baseOptions:{ modelAssetPath: POSE_MODEL, delegate:'CPU' }, runningMode:'IMAGE', numPoses:1 });
+  })();
+  return poseP;
+}
+/* Average brightness (0-255) of a region given as fractions of the image */
+function meanLuma(cv, x0, y0, x1, y1){
+  try {
+    const W = cv.width, H = cv.height;
+    const sx = Math.max(0, Math.floor(x0*W)), sy = Math.max(0, Math.floor(y0*H));
+    const sw = Math.max(1, Math.min(W, Math.ceil(x1*W)) - sx), sh = Math.max(1, Math.min(H, Math.ceil(y1*H)) - sy);
+    const t = document.createElement('canvas'); t.width = 48; t.height = 48;
+    const c = t.getContext('2d'); c.drawImage(cv, sx, sy, sw, sh, 0, 0, 48, 48);
+    const d = c.getImageData(0, 0, 48, 48).data; let s = 0;
+    for (let i = 0; i < d.length; i += 4) s += 0.2126*d[i] + 0.7152*d[i+1] + 0.0722*d[i+2];
+    return s / (d.length/4);
+  } catch(e) { log('luma check failed', e); return 128; }
+}
+/* Photo check: person visible from head to at least hips, body well lit; also finds where to cut the face.
+   ok:false = reject with msg, ok:true = good, ok:null = checker could not load (photo allowed, manual face line) */
+async function analysePose(canvas){
+  let p;
+  try {
+    const lm = await Promise.race([loadPose(), new Promise((_,rej)=>setTimeout(()=>rej('timeout'), 12000))]);
+    const res = lm.detect(canvas); p = res && res.landmarks && res.landmarks[0];
+  } catch(e) { log('pose detect unavailable', e); return {ok:null, frac:null}; }
+  if (!p) return {ok:false, msg:'We could not see a person in this photo. Stand 2–3 steps back, facing the camera, then retake.'};
+  const seen = i => (p[i].visibility == null || p[i].visibility > 0.5) && p[i].x >= 0 && p[i].x <= 1 && p[i].y >= 0 && p[i].y <= 1;
+  if (!(seen(11) && seen(12))) return {ok:false, msg:'Your shoulders are not fully in the photo. Face the camera with your whole upper body in frame, then retake.'};
+  if (!(seen(23) && seen(24))) return {ok:false, msg:'Only part of your body is visible. Step back so at least head to hips is in the photo (full body is best), then retake.'};
+  const sh = (p[11].y + p[12].y)/2, hip = (p[23].y + p[24].y)/2;
+  if (hip - sh < 0.12) return {ok:false, msg:'You are too far from the camera. Come a little closer so your body fills more of the photo, then retake.'};
+  const xs = [11,12,23,24].map(i=>p[i].x);
+  if (meanLuma(canvas, Math.min(...xs), sh, Math.max(...xs), hip) < 50) return {ok:false, msg:'Your body is in shadow (light is behind you). Face a window or light, then retake.'};
+  // Face cut line
+  const faceIdx = [0,1,2,3,4,5,6,7,8,9,10];
+  const faceBottom = Math.max(...faceIdx.map(i=>p[i].y));
+  if (!(sh > faceBottom)) return {ok:true, frac:null};
+  const frac = faceBottom + (sh - faceBottom)*0.6;   // well below chin, above shoulders
+  return {ok:true, frac: (frac > 0.04 && frac < 0.8) ? frac : null};
+}
+
+/* ---------- Analysing ---------- */
+function runAnalysis(){
+  const items = [...document.querySelectorAll('#alist li')]; items.forEach(i=>i.classList.remove('done'));
+  S.result = buildResult();
+  S.report_id = 'DP-' + Date.now().toString(36).slice(-5).toUpperCase() + Math.random().toString(36).slice(2,4).toUpperCase();
+  const r = S.result;
+  acc({
+    report_id:S.report_id, est_loss_min:r.estMin, est_loss_max:r.estMax, programme_fit:r.fit,
+    focus_areas:r.focus.join(' | ')
+  });
+  items.forEach((li,i)=>setTimeout(()=>li.classList.add('done'), 550*(i+1)));
+  const minWait = new Promise(res=>setTimeout(res, 2600));
+  const photo = Promise.race([S.photoPromise || Promise.resolve(), new Promise(res=>setTimeout(res, 15000))]);
+  Promise.all([minWait, photo, document.fonts ? document.fonts.ready : null]).then(()=>{ if (STEPS[cur].key==='analysing') go(STEPS.findIndex(s=>s.key==='thanks')); });
+}
+
+/* ---------- BMI card ---------- */
+function renderCard(scr){
+  const r = S.result;
+  scr.querySelector('#cardHello').textContent = `${S.name}'s body score`;
+  renderGauge(scr.querySelector('#cardGauge'), r.bmi, 'card');
+  scr.querySelector('#cWeight').textContent = S.weight_kg;
+  scr.querySelector('#cGoal').textContent = S.goal_weight_kg;
+  scr.querySelector('#cGoalBmi').textContent = r.goalBmi.toFixed(1);
+  scr.querySelector('#cLose').textContent = r.toLose;
+  scr.querySelector('#cHealthy').textContent = `Healthy for you: ${r.healthy[0]}–${r.healthy[1]} kg`;
+  scr.querySelector('#cEst').textContent = r.headline;
+  scr.querySelector('#cEstNote').textContent = r.note;
+  scr.querySelector('#cEstLabel').textContent = r.rng ? "Estimated with Dermapurity's programme" : 'Your focus';
+}
+
+/* ---------- Report (canvas certificate, 1080×1440) ---------- */
+function wrap(ctx, text, x, y, maxW, lh){
+  const words = text.split(' '); let line=''; let lines=0;
+  for (const w of words) { const t = line ? line+' '+w : w; if (ctx.measureText(t).width > maxW && line) { ctx.fillText(line, x, y); y+=lh; line=w; lines++; } else line=t; }
+  if (line) { ctx.fillText(line, x, y); lines++; }
+  return y + lh;
+}
+function rrect(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
+function loadImg(src){ return new Promise(res=>{ const i=new Image(); i.onload=()=>res(i); i.onerror=()=>res(null); i.src=src; }); }
+
+async function drawReport(){
+  const r = S.result, W=1080; let H=1900;
+  const c = document.createElement('canvas'); c.width=W; c.height=H; const x = c.getContext('2d');
+  const D = '"Quicksand", "Segoe UI", sans-serif', B = 'system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif';
+  // background + borders
+  // logo
+  const logo = await loadImg(LOGO_SRC);
+  if (logo) { const lw=250, lh=lw*logo.height/logo.width; x.drawImage(logo, (W-lw)/2, 86, lw, lh); }
+  x.textAlign='center';
+  x.fillStyle='#2b2320'; x.font=`700 60px ${D}`; x.fillText('Body Transformation Report', W/2, 272);
+  x.fillStyle='#6b5a52'; x.font=`500 30px ${B}`;
+  const date = new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+  x.fillText(`Prepared for ${S.name}`, W/2, 326);
+  x.font=`500 22px ${B}`; x.fillStyle='#9a877d'; x.fillText(`${date}   |   Report ID ${S.report_id}`, W/2, 364);
+
+  // BMI row
+  const cardY = 404;
+  rrect(x, 96, cardY, W-192, 250, 26); x.fillStyle='#ffffff'; x.fill(); x.strokeStyle='#eadcd4'; x.lineWidth=2; x.stroke();
+  x.textAlign='left';
+  const col = (label, val, sub, cx0, color, size=70) => {
+    x.fillStyle='#6b5a52'; x.font=`600 24px ${B}`; x.fillText(label, cx0, cardY+56);
+    x.fillStyle='#2b2320'; x.font=`700 ${size}px ${D}`; x.fillText(val, cx0, cardY+134);
+    if (sub) { x.font=`700 22px ${B}`; const tw=x.measureText(sub).width+30; rrect(x,cx0,cardY+154,tw,38,19); x.fillStyle=color; x.fill(); x.fillStyle='#fff'; x.fillText(sub, cx0+15, cardY+181); }
+  };
+  col('Current BMI', r.bmi.toFixed(1), r.cat.label, 140, r.cat.hex);
+  col('Goal BMI', r.goalBmi.toFixed(1), r.goalCat.label, 420, r.goalCat.hex);
+  col('To lose', `${r.toLose} kg`, `Healthy ${r.healthy[0]}–${r.healthy[1]} kg`, 690, '#b8933f', 60);
+  // scale bar
+  const bx=140, bw=W-280, by=cardY+214, bh=12, seg=[[15,18.5,'#8fb3d9'],[18.5,23,'#5fae8b'],[23,27.5,'#e3a44b'],[27.5,40,'#d8616f']];
+  const pos = v => bx + bw*(Math.min(40,Math.max(15,v))-15)/25;
+  seg.forEach(([a,b,cl])=>{ x.fillStyle=cl; x.fillRect(pos(a), by, pos(b)-pos(a)-3, bh); });
+  [[r.bmi,'#2b2320'],[r.goalBmi,'#b8933f']].forEach(([v,cl])=>{ x.beginPath(); x.arc(pos(v), by+bh/2, 13, 0, Math.PI*2); x.fillStyle='#fff'; x.fill(); x.lineWidth=5; x.strokeStyle=cl; x.stroke(); });
+
+  // weight summary
+  let y = cardY + 310;
+  x.fillStyle='#2b2320'; x.font=`600 30px ${B}`;
+  x.fillText(`${S.weight_kg} kg now   →   ${S.goal_weight_kg} kg goal   |   ${r.toLose} kg to lose`, 120, y);
+
+  // estimate box
+  y += 40;
+  const boxY = y;
+  rrect(x, 96, boxY, W-192, 318, 26);
+  const eg = x.createLinearGradient(96,boxY,W-96,boxY+318); eg.addColorStop(0,'#fbeef1'); eg.addColorStop(1,'#fff4e2'); x.fillStyle=eg; x.fill();
+  x.fillStyle='#6b5a52'; x.font=`600 24px ${B}`;
+  x.fillText(r.rng ? "Estimated result with Dermapurity's 3-month programme" : 'Your recommended focus', 140, boxY+54);
+  x.fillStyle='#c9667c'; x.font=`700 58px ${D}`; x.fillText(r.headline, 140, boxY+126);
+  x.fillStyle='#2b2320'; x.font=`500 25px ${B}`; wrap(x, r.note, 140, boxY+176, W-300, 34);
+  x.font=`700 23px ${B}`; const fitTxt = 'Programme fit: ' + r.fit; const fw = x.measureText(fitTxt).width + 36;
+  rrect(x, 140, boxY+246, fw, 46, 23); x.fillStyle='#2b2320'; x.fill(); x.fillStyle='#fff'; x.fillText(fitTxt, 158, boxY+277);
+
+  // focus areas
+  y = boxY + 318 + 70;
+  x.fillStyle='#2b2320'; x.font=`700 34px ${D}`; x.fillText('Areas to work on', 120, y);
+  y += 54;
+  x.font=`500 27px ${B}`;
+  r.focus.forEach(item=>{
+    x.beginPath(); x.arc(134, y-9, 9, 0, Math.PI*2); x.fillStyle='#f6a9b6'; x.fill();
+    x.fillStyle='#2b2320'; y = wrap(x, item, 162, y, W-300, 36) + 8;
+  });
+
+  // seal (top right)
+  const sx=W-165, sy=150;
+  x.beginPath(); x.arc(sx, sy, 66, 0, Math.PI*2); x.fillStyle='#fff'; x.fill(); x.lineWidth=4; x.strokeStyle='#d8b56d'; x.stroke();
+  x.beginPath(); x.arc(sx, sy, 56, 0, Math.PI*2); x.lineWidth=1.5; x.stroke();
+  x.textAlign='center'; x.fillStyle='#b8933f'; x.font=`700 13px ${D}`; x.fillText('DERMAPURITY', sx, sy-10); x.font=`600 15px ${B}`; x.fillText('Body Score', sx, sy+12); x.fillText('Assessed', sx, sy+32);
+
+  // final canvas sized to content, with background, border and disclaimer
+  H = Math.max(1440, Math.round(y + 190));
+  const f = document.createElement('canvas'); f.width=W; f.height=H; const z = f.getContext('2d');
+  z.fillStyle='#fdf7f4'; z.fillRect(0,0,W,H);
+  const g = z.createRadialGradient(W*0.85, 120, 20, W*0.85, 120, 560); g.addColorStop(0,'rgba(246,169,182,.35)'); g.addColorStop(1,'rgba(246,169,182,0)'); z.fillStyle=g; z.fillRect(0,0,W,H);
+  z.drawImage(c, 0, 0);
+  z.strokeStyle='#d8b56d'; z.lineWidth=6; z.strokeRect(34,34,W-68,H-68);
+  z.lineWidth=1.5; z.strokeRect(52,52,W-104,H-104);
+  z.strokeStyle='#eadcd4'; z.lineWidth=2; z.beginPath(); z.moveTo(120, H-170); z.lineTo(W-120, H-170); z.stroke();
+  z.textAlign='center'; z.fillStyle='#9a877d'; z.font=`400 20px ${B}`;
+  z.fillText('Preliminary assessment based on your answers, not a medical diagnosis.', W/2, H-128);
+  z.fillText('Results vary from person to person. Your final plan is decided by the doctor.', W/2, H-100);
+  z.fillText('Dermapurity, GK-1 & Pitampura, Delhi', W/2, H-72);
+  return f;
+}
+function wireReport(scr){
+  let blob=null;
+  const fname = () => `Dermapurity-Body-Report-${(S.name||'').replace(/\W+/g,'-')}.jpg`;
+  scr.querySelector('#saveReport').addEventListener('click', ()=>{
+    const a=document.createElement('a'); a.href=scr.querySelector('#reportImg').src; a.download=fname(); document.body.appendChild(a); a.click(); a.remove();
+    dl('dp_report_saved');
+  });
+  scr.querySelector('#shareReport').addEventListener('click', async ()=>{
+    dl('dp_report_shared');
+    try {
+      if (blob && navigator.canShare) { const file = new File([blob], fname(), {type:'image/jpeg'}); if (navigator.canShare({files:[file]})) { await navigator.share({files:[file], title:'My Dermapurity body report'}); return; } }
+    } catch(e) { if (e && e.name==='AbortError') return; }
+  });
+  scr._setBlob = b => { blob=b; };
+}
+
+/* ---------- Thank you (with report) ---------- */
+async function renderThanks(scr){
+  const r = S.result;
+  scr.querySelector('#tyTitle').textContent = `You're all set, ${S.name}`;
+  scr.querySelector('#tySub').textContent = `Your body report is ready. Save it and WhatsApp us to book your consultation.`;
+  if (CONFIG.SHOW_PRICE && CONFIG.PRICE_TEXT) scr.querySelector('#priceText').textContent = CONFIG.PRICE_TEXT + '*';
+  else scr.querySelector('#priceWrap').hidden = true;
+  scr.querySelector('#whatsappBtn').addEventListener('click',()=>dl('dp_whatsapp_click',{branch:S.branch||'GK-1'}));
+  // render BMI card data
+  scr.querySelector('#cardHello').textContent = `${S.name}'s body score`;
+  renderGauge(scr.querySelector('#cardGauge'), r.bmi, 'card');
+  scr.querySelector('#cWeight').textContent = S.weight_kg;
+  scr.querySelector('#cGoal').textContent = S.goal_weight_kg;
+  scr.querySelector('#cGoalBmi').textContent = r.goalBmi.toFixed(1);
+  scr.querySelector('#cLose').textContent = r.toLose;
+  scr.querySelector('#cHealthy').textContent = `Healthy for you: ${r.healthy[0]}–${r.healthy[1]} kg`;
+  scr.querySelector('#cEst').textContent = r.headline;
+  scr.querySelector('#cEstNote').textContent = r.note;
+  scr.querySelector('#cEstLabel').textContent = r.rng ? "Estimated with Dermapurity's programme" : 'Your focus';
+  // generate report
+  const c = await drawReport();
+  const jpgData = c.toDataURL('image/jpeg', 0.9);
+  scr.querySelector('#reportImg').src = jpgData;
+  c.toBlob(b=>{ if(scr._setBlob) scr._setBlob(b); }, 'image/jpeg', 0.92);
+  const uploadData = c.toDataURL('image/jpeg', 0.6);
+  const rb64 = uploadData.split(',')[1];
+  uploadToDrive(rb64, 'report').then(url=>{
+    acc({report_viewed:'yes'});
+    if(url) _acc['Report Link'] = url;
+    save('thanks', STEPS.findIndex(s=>s.key==='thanks'), {});
+  });
+  dl('dp_funnel_complete');
+}
+
+go(0);
+</script>
+
+</body>
+</html>

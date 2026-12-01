@@ -1,0 +1,25 @@
+/* Linked only at the source hair page's existing mobile breakpoint. */
+.hair-poster-hero,
+.hair-poster-hero > a {
+    display: block;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0;
+    line-height: 0;
+}
+
+.hair-poster-hero img.hair-regrowth-poster {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1212 / 1298;
+    object-fit: contain;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0;
+}
+
+.hair-poster-hero > a:focus-visible {
+    outline: 2px solid #65241e;
+    outline-offset: -3px;
+}

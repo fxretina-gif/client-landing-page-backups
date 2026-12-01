@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta content="default-src 'self'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; worker-src 'self' blob:" http-equiv="Content-Security-Policy"/><meta content="noindex, nofollow" name="robots"/><script src="../../../preview-form-test.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Dental Implant Check | Realtooth Lucknow</title>
+<meta content="Missing a tooth? Take a 60-second smile scan and get your personalised dental implant guideline report from Realtooth, Lucknow." name="description"/>
+<meta content="#ffffff" name="theme-color"/>
+
+<link id="fav" rel="icon"/>
+<style>
+:root{
+  --bg:#f4f8fd; --mist:#e8f1fc; --blue:#2f7be0; --blue-d:#1c5fc0; --green:#8cc63f; --green-d:#5a9420;
+  --ink:#14213a; --ink-2:#56657b; --line:#dbe4f0; --ok:#3fa56b; --warn:#e3a13b; --bad:#dc5a5a;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow:hidden}
+button,input{font:inherit;color:inherit}
+.app{position:fixed;inset:0;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:12px 20px 8px;max-width:760px;width:100%;margin:0 auto;position:relative;z-index:3}
+.bar img{height:40px;width:auto}
+.back{border:0;background:none;display:flex;align-items:center;gap:6px;font-size:15px;color:var(--ink-2);cursor:pointer;padding:8px 6px;border-radius:8px;visibility:hidden;min-width:64px}
+.back.show{visibility:visible}
+.back:focus-visible,.opt:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.tooth{outline:none;-webkit-tap-highlight-color:transparent}
+.tooth:focus-visible path:first-child{stroke:var(--green);stroke-width:3}
+.prog{height:4px;background:var(--line);max-width:720px;width:calc(100% - 40px);margin:0 auto;border-radius:4px;overflow:hidden;opacity:0;transition:opacity .3s}
+.prog.show{opacity:1}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--green));transition:width .45s ease}
+.stage{flex:1;position:relative;overflow:hidden}
+.screen{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:26px 22px 60px;display:flex;justify-content:center;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s .45s}
+.screen.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.screen.up{transform:translateY(-24px)}
+.wrap{width:100%;max-width:620px;margin:auto 0}
+.qnum{font-size:14px;color:var(--blue-d);font-weight:700;margin-bottom:10px}
+h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.15}
+h1{font-size:clamp(32px,7vw,50px)}
+h1 em{font-style:normal;color:var(--blue)}
+h2{font-size:clamp(25px,5.2vw,36px);margin-bottom:10px}
+.sub{font-size:17px;line-height:1.55;color:var(--ink-2);margin-bottom:24px;max-width:54ch}
+.opts{display:grid;gap:10px;margin-bottom:18px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;font-size:17px;cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+.opt:hover{border-color:var(--blue)}
+.opt:active{transform:scale(.99)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:7px;border:1.5px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--ink-2);background:var(--bg)}
+.opt.sel{border-color:var(--blue);background:var(--mist)}
+.opt.sel .k{background:var(--blue);border-color:var(--blue);color:#fff}
+.opt .tick{margin-left:auto;opacity:0;color:var(--blue-d);font-weight:700}
+.opt.sel .tick{opacity:1}
+.field{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--line);padding:6px 2px;margin-bottom:10px;transition:border-color .2s}
+.field:focus-within{border-color:var(--blue)}
+.field input{border:0;background:transparent;font-size:clamp(28px,7vw,42px);font-weight:700;width:100%;min-width:0;outline:none;padding:4px 0}
+.field input::placeholder{color:#b9c5d6}
+.pre{font-size:clamp(24px,6vw,36px);color:var(--ink-2);font-weight:700}
+.err{min-height:22px;color:var(--bad);font-size:15px;margin-bottom:12px}
+.btn{text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;background:var(--ink);color:#fff;font-weight:700;font-size:17px;padding:15px 26px;border-radius:12px;transition:transform .1s,opacity .2s,background .2s}
+.btn:hover{background:#26344f}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{opacity:.35;cursor:not-allowed}
+.btn.pri{background:var(--blue)}
+.btn.pri:hover{background:var(--blue-d)}
+.btn.wa{background:#1aa979}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.block{width:100%}
+.linkbtn{border:0;background:none;color:var(--ink-2);text-decoration:underline;font-size:15px;cursor:pointer;padding:8px 4px}
+.enter{font-size:13px;color:var(--ink-2);margin-left:12px}
+.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.small{font-size:13px;color:var(--ink-2);line-height:1.5}
+/* intro */
+.hero-mark{width:86px;height:86px;margin-bottom:20px}
+.intro h1{margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 28px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14px;color:var(--ink);font-weight:600}
+.chip b{color:var(--blue-d)}
+.guide{display:flex;gap:10px;align-items:flex-start;background:#eef6ff;border:1px solid #cfe1f7;border-radius:12px;padding:11px 13px;font-size:14px;line-height:1.5;color:#2c4263;margin:12px 0}
+.guide svg{flex:none;margin-top:2px}
+/* jaw map */
+.jaw{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 8px 6px;margin-bottom:12px}
+.jaw svg{width:100%;height:auto;display:block;max-height:52vh}
+.tooth{cursor:pointer}
+.tooth path{fill:#fff;stroke:#9fb3cc;stroke-width:1.6;transition:fill .15s,stroke .15s}
+.tooth:hover path{stroke:var(--blue)}
+.tooth.miss path{fill:#ffe4e4;stroke:var(--bad);stroke-dasharray:4 3}
+.tooth.miss .x{opacity:1}
+.tooth .x{opacity:0;stroke:var(--bad);stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+.jawlbl{font-size:12px;fill:var(--ink-2);font-weight:700;letter-spacing:.06em}
+.jawbtns{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.jawbtns button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600;cursor:pointer}
+.jawcount{font-size:15px;font-weight:700;color:var(--blue-d);margin:4px 0 12px;min-height:20px}
+/* photo */
+.shot-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.shot{display:flex;flex-direction:column;align-items:center;gap:8px;border:2px dashed var(--blue);background:#fff;border-radius:16px;padding:22px 10px;cursor:pointer;text-align:center;font-weight:700}
+.shot.alt{border-style:solid;border-color:var(--line)}
+.smileguide{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.smileguide svg{flex:none}
+.facebox{position:relative;border-radius:18px;overflow:hidden;background:#0f1a2c;max-width:420px;margin:0 auto 12px;line-height:0}
+.facebox{display:flex;justify-content:center}
+.facebox canvas{max-width:100%;max-height:44vh;width:auto;height:auto;display:block}
+.pstatus{font-size:15px;color:var(--ink-2);margin-bottom:10px;min-height:20px}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 12px}
+.checks li{font-size:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;color:var(--ink-2)}
+.checks li.ok{color:var(--ink)}
+.checks li.ok::before{content:"✓ ";color:var(--ok);font-weight:700}
+.checks li.no{color:var(--bad)}
+.checks li.no::before{content:"✕ ";font-weight:700}
+.consent{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px;font-size:14px;line-height:1.5;cursor:pointer}
+.consent input{width:20px;height:20px;accent-color:var(--blue);flex:none;margin-top:2px}
+/* scanning */
+.analyse{text-align:center}
+.scanwrap{position:relative;max-width:380px;margin:0 auto 18px;border-radius:20px;overflow:hidden;line-height:0;background:#0f1a2c}
+.scanwrap canvas{width:100%;height:auto;display:block}
+.scanline{position:absolute;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--green),transparent);box-shadow:0 0 18px 4px rgba(140,198,63,.55);animation:scan 2.2s ease-in-out infinite}
+@keyframes scan{0%{top:4%}50%{top:94%}100%{top:4%}}
+.ring{width:110px;height:110px;margin:10px auto 24px;border-radius:50%;border:6px solid var(--mist);border-top-color:var(--blue);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.alist{list-style:none;display:inline-block;text-align:left;margin-top:14px}
+.alist li{padding:6px 0;color:var(--ink-2);opacity:.35;transition:opacity .3s}
+.alist li.done{opacity:1;color:var(--ink)}
+.alist li.done::before{content:"✓ ";color:var(--ok);font-weight:700}
+/* result */
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 18px;box-shadow:0 18px 40px -26px rgba(20,33,58,.35)}
+.scorebox{display:flex;align-items:center;gap:18px;margin:6px 0 10px}
+.dial{position:relative;width:128px;height:128px;flex:none}
+.dial svg{width:100%;height:100%;transform:rotate(-90deg)}
+.dial .n{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.dial .n b{font-size:40px;font-weight:800;line-height:1;display:block}
+.dial .n small{font-size:12px;color:var(--ink-2)}
+.urg{display:inline-block;padding:5px 12px;border-radius:999px;font-size:14px;font-weight:700;color:#fff;margin:4px 0 8px}
+.scoretxt p{font-size:15px;color:var(--ink-2);line-height:1.5}
+.sect{font-size:19px;font-weight:800;margin:22px 0 10px}
+.mouthview{position:relative;border-radius:14px;overflow:hidden;line-height:0;background:#0f1a2c;margin:6px 0 8px}
+.mouthview canvas{width:100%;height:auto;display:block}
+.clock{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px}
+.clock .track2{position:relative;height:12px;border-radius:12px;background:linear-gradient(90deg,#8cc63f,#e3a13b 55%,#dc5a5a);margin:26px 4px 8px}
+.clock .pin{position:absolute;top:-24px;transform:translateX(-50%);font-size:12px;font-weight:800;color:var(--ink);white-space:nowrap}
+.clock .pin::after{content:"";position:absolute;left:50%;top:18px;width:4px;height:26px;margin-left:-2px;background:var(--ink);border-radius:2px}
+.clock .ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-2);margin-top:12px}
+.clock h4{font-size:16px;margin-bottom:2px}
+.clock p{font-size:14px;color:var(--ink-2);line-height:1.5}
+.bars{display:grid;gap:12px}
+.bar-row{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;font-size:15px}
+.bar-row .src{font-size:11px;color:var(--ink-2);font-weight:600;margin-left:6px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.bar-row .lv{font-size:13px;font-weight:700}
+.bar-row .track{grid-column:1/3;height:9px;border-radius:9px;background:#edf2f8;overflow:hidden}
+.bar-row .track i{display:block;height:100%;width:0;border-radius:9px;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.recs{display:grid;gap:10px}
+.rec{background:linear-gradient(135deg,#eef6ff,#f3faea);border:1px solid #d6e6f6;border-radius:14px;padding:14px}
+.rec b{font-size:17px}
+.rec p{font-size:14px;color:var(--ink-2);line-height:1.5;margin-top:3px}
+.rec .why{color:var(--blue-d);font-weight:700}
+.nextstep{background:var(--ink);color:#fff;border-radius:16px;padding:16px;margin-top:14px}
+.nextstep b{font-size:17px}
+.nextstep p{font-size:14px;color:#d5deea;line-height:1.5;margin-top:4px}
+/* report */
+.report-img{width:100%;border-radius:14px;display:block;box-shadow:0 22px 50px -28px rgba(20,33,58,.45);background:#fff}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+/* thanks */
+.prog-card{background:var(--ink);color:#fff;border-radius:20px;padding:22px;margin:20px 0}
+.prog-card h3{font-size:20px;margin-bottom:6px}
+.prog-card ul{list-style:none;margin:12px 0 4px;display:grid;gap:7px}
+.prog-card li{font-size:15px;color:#e6edf6;line-height:1.45}
+.prog-card li::before{content:"✓";color:var(--green);margin-right:9px;font-weight:800}
+.reviews{display:grid;gap:10px;margin:18px 0}
+.review{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.review .st{color:#f5a623;letter-spacing:2px;font-size:14px}
+.review p{font-size:15px;line-height:1.5;margin:6px 0}
+.review small{color:var(--ink-2);font-size:13px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center}
+.trust b{display:block;font-size:19px;color:var(--blue-d)}
+.trust span{font-size:12px;color:var(--ink-2)}
+.ba-wrap{margin:18px 0}
+.ba-grid{display:grid;gap:12px}
+.ba{position:relative;border-radius:14px;overflow:hidden;line-height:0;background:#0f1a2c;aspect-ratio:4/3;user-select:none;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .bf{clip-path:inset(0 50% 0 0)}
+.ba .hd{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.4);pointer-events:none}
+.ba .hd::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-size:16px;line-height:34px;text-align:center}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .tag{position:absolute;top:10px;padding:4px 9px;border-radius:999px;background:rgba(20,33,58,.75);color:#fff;font-size:12px;font-weight:700;line-height:1.2}
+.ba .tag.l{left:10px}.ba .tag.r{right:10px}
+.ba-cap{font-size:14px;color:var(--ink-2);margin:6px 2px 0;line-height:1.4}
+@media (max-width:520px){
+  .opts.two{grid-template-columns:1fr}
+  .enter{display:none}
+  .checks{grid-template-columns:1fr}
+  .btn{padding:15px 20px}
+  .scorebox{gap:14px}
+  .dial{width:112px;height:112px}
+}
+@media (prefers-reduced-motion:reduce){
+  .screen,.prog i,.bar-row .track i{transition:none!important}
+  .ring{animation-duration:3s} .scanline{animation:none;top:50%}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<div class="bar">
+<button aria-label="Go back" class="back" id="back">
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24" width="18"><path d="M15 18l-6-6 6-6"></path></svg>Back
+    </button>
+<img alt="Realtooth — Painless Dentistry by Experts" height="40" src="data:image/webp;base64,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" width="125"/>
+<span style="width:64px"></span>
+</div>
+<div class="prog" id="prog"><i></i></div>
+<main class="stage" id="stage"></main>
+</div>
+<template id="tpl-intro">
+<section class="screen intro" data-key="intro">
+<div class="wrap">
+<svg aria-hidden="true" class="hero-mark" viewbox="0 0 86 86"><circle cx="43" cy="43" fill="#e8f1fc" r="42"></circle><path d="M29 24c5-3 9-1 14 1 5-2 9-4 14-1 6 4 5 13 3 20-2 8-3 17-7 17-3 0-3-10-10-10s-7 10-10 10c-4 0-5-9-7-17-2-7-3-16 3-20z" fill="#fff" stroke="#2f7be0" stroke-linejoin="round" stroke-width="2.4"></path><path d="M14 22h8M14 22v8M72 22h-8M72 22v8M14 64h8M14 64v-8M72 64h-8M72 64v-8" stroke="#8cc63f" stroke-linecap="round" stroke-width="2.6"></path></svg>
+<h1>Missing a tooth? <em>Check your implant readiness</em> in 60 seconds.</h1>
+<p class="sub">Answer a few quick questions and add a smile photo. Our smile scan checks for visible gaps, gum signs and staining, then shows which implant option may suit you.</p>
+<div class="chips"><span class="chip"><b>10,000+</b> implants placed in Lucknow</span><span class="chip"><b>4.9★</b> Google rating</span><span class="chip">5 clinics in Lucknow</span><span class="chip">In-house 3D CT scan</span></div>
+<button class="btn pri" data-next="">Start my smile check</button>
+<p class="small" style="margin-top:18px">For adults 18+. Your photo is analysed on your phone and stored privately for our dental team.</p>
+<div class="guide"><svg fill="none" height="18" stroke="#2f7be0" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span>Your report gives general guidelines. Your final treatment plan is shared by the dentist after a clinical examination and 3D scan.</span></div>
+</div>
+</section>
+</template>
+<template id="tpl-jaw">
+<section class="screen" data-key="teeth_map">
+<div class="wrap">
+<p class="qnum" data-qnum=""></p>
+<h2>Tap the teeth that are missing or damaged</h2>
+<p class="sub" style="margin-bottom:14px">Roughly is fine. Front teeth are at the top and bottom, back teeth at the sides.</p>
+<div class="jaw" id="jaw"></div>
+<div class="jawbtns"><button data-all="U" type="button">All upper teeth</button><button data-all="L" type="button">All lower teeth</button><button data-all="clear" type="button">Clear</button></div>
+<p class="jawcount" id="jawCount"></p>
+<div class="err" data-err=""></div>
+<div class="row"><button class="btn" id="jawGo">Continue</button><button class="linkbtn" id="jawSkip">Not sure, skip</button></div>
+</div>
+</section>
+</template>
+<template id="tpl-photo">
+<section class="screen" data-key="photo">
+<div class="wrap">
+<p class="qnum" data-qnum=""></p>
+<h2>Take a photo of your smile</h2>
+<p class="sub" style="margin-bottom:12px">Your report is built from this photo. Smile wide or say "eee" so your teeth show clearly, with your whole face in the frame.</p>
+<div id="pick">
+<div class="smileguide">
+<svg aria-hidden="true" height="66" viewbox="0 0 60 66" width="60"><ellipse cx="30" cy="31" fill="none" rx="20" ry="25" stroke="#2f7be0" stroke-dasharray="5 4" stroke-width="2.4"></ellipse><path d="M21 26h4M35 26h4" stroke="#14213a" stroke-linecap="round" stroke-width="2.2"></path><path d="M19 38c3 8 19 8 22 0z" fill="#fff" stroke="#14213a" stroke-linejoin="round" stroke-width="2"></path><path d="M23 38.5v3M27 38.5v4M31 38.5v4M35 38.5v3" stroke="#9fb3cc" stroke-width="1.2"></path></svg>
+<p class="small"><b>For an accurate scan:</b> stand facing a window or bright light (not with the light behind you), phone at face level about an arm's length away, no filters or beauty mode.</p>
+</div>
+<div class="shot-btns">
+<label class="shot" for="camInput"><svg fill="none" height="30" stroke="#2f7be0" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="30"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Take photo</label>
+<label class="shot alt" for="galInput"><svg fill="none" height="30" stroke="#56657b" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="30"><rect height="16" rx="2" width="18" x="3" y="4"></rect><circle cx="9" cy="10" r="2"></circle><path d="M21 16l-5-5-9 9"></path></svg>Upload photo</label>
+</div>
+<input accept="image/*" capture="user" hidden="" id="camInput" type="file"/>
+<input accept="image/*" hidden="" id="galInput" type="file"/>
+</div>
+<div hidden="" id="review">
+<div class="facebox"><canvas id="faceCanvas"></canvas></div>
+<p class="pstatus" id="fstatus">Checking your photo…</p>
+<ul class="checks" id="checks"></ul>
+<button class="btn ghost" id="retake" style="margin-bottom:14px">Take another photo</button>
+</div>
+<label class="consent"><input id="consent" type="checkbox"/><span>I agree that Realtooth may store this photo privately so the dental team can review my teeth. It is never used in ads.</span></label>
+<div class="err" data-err=""></div>
+<button class="btn pri block" disabled="" id="scanGo">Scan my smile</button>
+</div>
+</section>
+</template>
+<template id="tpl-scan">
+<section class="screen analyse" data-key="scanning">
+<div class="wrap">
+<div class="scanwrap" id="scanBox"><canvas id="scanCanvas"></canvas><div class="scanline"></div></div>
+<div class="ring" hidden="" id="scanRing"></div>
+<h2 style="font-size:26px">Analysing your smile</h2>
+<ul class="alist" id="alist">
+<li>Locating your teeth and gums</li>
+<li>Checking for visible gaps</li>
+<li>Reading gum and stain signs</li>
+<li>Matching implant options at your clinic</li>
+</ul>
+<div class="guide"><svg fill="none" height="18" stroke="#2f7be0" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span data-guide=""></span></div>
+</div>
+</section>
+</template>
+<template id="tpl-result">
+<section class="screen" data-key="result">
+<div class="wrap">
+<div class="card">
+<p class="qnum" id="rHello"></p>
+<div class="scorebox">
+<div class="dial"><svg viewbox="0 0 120 120"><circle cx="60" cy="60" fill="none" r="52" stroke="#edf2f8" stroke-width="11"></circle><circle cx="60" cy="60" fill="none" id="rArc" r="52" stroke="#2f7be0" stroke-dasharray="326.7" stroke-dashoffset="326.7" stroke-linecap="round" stroke-width="11" style="transition:stroke-dashoffset 1.3s cubic-bezier(.2,.8,.2,1)"></circle></svg><div class="n"><div><b id="rScore">0</b><small>/100 smile health</small></div></div></div>
+<div class="scoretxt"><span class="urg" id="rUrg"></span><p id="rNote"></p></div>
+</div>
+<div hidden="" id="rMouthWrap"><p class="sect" style="margin-top:12px">What your photo shows</p><div class="mouthview"><canvas id="rMouth"></canvas></div><p class="small" id="rMouthNote"></p></div>
+<p class="sect" id="rClockTitle">Your bone-loss clock</p>
+<div class="clock"><div class="track2"><span class="pin" id="rPin">You are here</span></div><div class="ticks"><span>0–6 mo</span><span>6–12 mo</span><span>1–3 yrs</span><span>3+ yrs</span></div><h4 id="rClockH" style="margin-top:12px"></h4><p id="rClockP"></p></div>
+<p class="sect">Your smile check</p>
+<div class="bars" id="rBars"></div>
+<p class="sect">Implant options that match you</p>
+<div class="guide"><svg fill="none" height="18" stroke="#2f7be0" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span data-guide=""></span></div>
+<div class="recs" id="rRecs"></div>
+<div class="ba-wrap" data-ba="" hidden=""><p class="sect">Real Realtooth implant results</p><div class="ba-grid"></div><p class="small" style="margin-top:8px">Real patients, shared with consent. Individual results vary.</p></div>
+<div class="nextstep"><b>Your next step: 3D CT implant assessment</b><p>An in-house 3D CT scan checks your bone, gums and nerve position so your implant is planned precisely. You get a written treatment plan before anything begins.</p></div>
+<p class="small" id="rBasis" style="margin-top:14px"></p>
+</div>
+<button class="btn pri block" data-next="" style="margin-top:18px">Get my implant report</button>
+</div>
+</section>
+</template>
+<template id="tpl-report">
+<section class="screen" data-key="report">
+<div class="wrap">
+<h2 style="font-size:26px">Your implant report</h2>
+<p class="sub" style="margin-bottom:6px">Save it and bring it to your assessment.</p>
+<div class="guide"><svg fill="none" height="18" stroke="#2f7be0" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span data-guide=""></span></div>
+<img alt="Your Realtooth implant report" class="report-img" id="reportImg"/>
+<div class="actions">
+<button class="btn ghost" id="saveReport">Save report</button>
+<button class="btn wa" id="shareReport">Share on WhatsApp</button>
+</div>
+<button class="btn pri block" data-next="" style="margin-top:10px">Book my implant assessment</button>
+</div>
+</section>
+</template>
+<template id="tpl-thanks">
+<section class="screen" data-key="thanks">
+<div class="wrap">
+<h2 id="tyTitle">You're all set</h2>
+<p class="sub" id="tySub"></p>
+<div class="actions" style="margin-top:0">
+<a class="btn wa" href="#" id="waBtn" rel="noopener" target="_blank">WhatsApp us</a>
+<a class="btn ghost" href="#" id="callBtn">Call now</a>
+</div>
+<div class="prog-card">
+<h3>What happens at your implant assessment</h3>
+<ul>
+<li>An in-house 3D CT scan of your jaw and teeth</li>
+<li>The dentist checks your bone, gums and the teeth around the gap</li>
+<li>You get a written treatment plan before anything begins</li>
+<li>No treatment is started without your go-ahead</li>
+</ul>
+</div>
+<div class="trust"><div><b>10,000+</b><span>implants placed</span></div><div><b>4.9★</b><span>Google rating</span></div><div><b>5</b><span>clinics in Lucknow</span></div></div>
+<div class="ba-wrap" data-ba="" hidden=""><p class="sect">Smiles we have restored</p><div class="ba-grid"></div><p class="small" style="margin-top:8px">Real patients, shared with consent. Individual results vary.</p></div>
+<div class="reviews">
+<div class="review"><span class="st">★★★★★</span><p>"My dental implant was handled with great precision and care. Completely satisfied with the result."</p><small>Naincy Verma · Google review</small></div>
+<div class="review"><span class="st">★★★★★</span><p>"Very good clinic — my treatment was a completely painless experience. The doctors and staff genuinely care."</p><small>Saumya Agrawal · Google review</small></div>
+</div>
+<div class="guide"><svg fill="none" height="18" stroke="#2f7be0" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg><span data-guide=""></span></div>
+<p class="small" style="margin-top:8px">Your smile report is not a medical diagnosis.</p>
+</div>
+</section>
+</template>
+<script>
+/* ======================= CONFIG — check before going live ======================= */
+const CONFIG = {
+  SHEET_WEBHOOK: "__SHEET_WEBHOOK_URL__",   // Google Apps Script web app URL (…/exec)
+  GTM_ID: "GTM-W4ZP6V55",                   // Realtooth Meta container (fires pixel 809558037949819)
+  WHATSAPP: "918881900300",                 // Realtooth main number used in Meta campaigns
+  CALL: "+918881900300",
+  FIRE_PIXEL_LEAD: true                     // fbq('track','Lead') at the WhatsApp step (container's own Lead tag only fires on /thank-you URLs)
+};
+/* Implant options — wording taken from realtooth-landing.vercel.app/dental-implants/. No prices anywhere. */
+const TREATMENTS = {
+  single:   {name:'Single Tooth Implant', what:'A permanent, fixed tooth that looks and works like your own, without grinding down the teeth next to it.'},
+  multiple: {name:'Multiple Teeth Implants', what:'Implant-supported bridges that replace several teeth with stable, fixed teeth.'},
+  full:     {name:'All-on-4 & Full Mouth Implants', what:'A complete fixed set of teeth on implants, so no loose dentures. Zygomatic options exist for severe bone loss.'},
+  graft:    {name:'Bone Grafting', what:'Rebuilds the bone so implants can anchor firmly. Your 3D CT scan decides whether you need it.'},
+  save:     {name:'Tooth-saving check, or Extraction + Implant', what:'The dentist first checks whether the tooth can be saved with root canal treatment. If not, it is gently removed and replaced with an implant.'},
+  gum:      {name:'Gum Treatment & Scaling', what:'Healthy gums come first. A deep clean and gum care prepare the base for a long-lasting implant.'}
+};
+/* REAL before/after photos only (patient consent required, no AI images). Put files in /assets/results/ and list them here.
+   The results section stays hidden while this list is empty. Example:
+   {before:'assets/results/case1-before.webp', after:'assets/results/case1-after.webp', caption:'Single tooth implant · front tooth'} */
+const BEFORE_AFTER = [];
+const BRANCHES = ['Mahanagar','Aliganj','Hazratganj','Gomti Nagar (Vibhuti Khand)','Gomti Nagar Extension'];
+/* ============================================================================== */
+
+(function(){ try{ const c=window.console=window.console||{}; const base=typeof c.log==='function'?c.log.bind(c):function(){}; ['log','info','warn','error','debug'].forEach(m=>{ if(typeof c[m]!=='function') c[m]=base; }); }catch(e){} })();
+const log = (...a) => { try { const c = window.console; if (c && typeof c.log === 'function') c.log(...a); } catch(e) {} };
+const LOGO_SRC = document.querySelector('.bar img').src;
+document.getElementById('fav').href = LOGO_SRC;
+const isSet = v => v && !/^__.*__$/.test(v);
+const SID = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : ('s'+Date.now().toString(36)+Math.random().toString(36).slice(2,10));
+const S = {};
+const qs = new URLSearchParams(location.search);
+const TEST = qs.has('test') || location.protocol==='file:' || /^(localhost|127\.|0\.0\.0\.0)/.test(location.hostname); // no GTM / pixel on test runs
+window.dataLayer = window.dataLayer || [];
+const dl = (event, extra={}) => dataLayer.push({event, funnel:'rt_implant', ...extra}); // never push photo, names, phone or health answers
+
+if (isSet(CONFIG.GTM_ID) && !TEST) {
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='about:blank'+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',CONFIG.GTM_ID);
+}
+function firePixelLead(tries=0){
+  if (!CONFIG.FIRE_PIXEL_LEAD || TEST) return;
+  if (typeof window.fbq==='function'){ try{ fbq('track','Lead',{content_name:'Implant Smile Check'},{eventID:'lead-'+SID}); }catch(e){} return; }
+  if (tries<15) setTimeout(()=>firePixelLead(tries+1),1000);
+}
+
+/* ---------- Attribution ---------- */
+const ATTR = {};
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'].forEach(k=>{ if(qs.get(k)) ATTR[k]=qs.get(k); });
+ATTR.referrer = document.referrer || ''; ATTR.page_url = location.href; ATTR.user_agent = navigator.userAgent;
+fetch('https://api.ipify.org?format=json').then(r=>r.json()).then(j=>{ATTR.ip=j.ip}).catch(()=>{});
+
+/* ---------- Google Sheet (Apps Script) ---------- */
+function send(step, idx, data={}) {
+  const body = new URLSearchParams({session_id:SID, step, step_index:String(idx)});
+  Object.entries(data).forEach(([k,v])=>{ if (v!==undefined && v!==null) body.append(k, Array.isArray(v)? v.join(', ') : String(v)); });
+  if (!isSet(CONFIG.SHEET_WEBHOOK)) { log('[demo mode] sheet', step, Object.fromEntries([...body].filter(([k])=>k!=='photo_base64'))); return Promise.resolve(); }
+  const big = body.has('photo_base64');
+  return fetch(CONFIG.SHEET_WEBHOOK, {method:'POST', mode:'no-cors', keepalive:!big, body}).catch(e=>log('sheet send failed', e));
+}
+
+/* ---------- Steps ---------- */
+const SITUATIONS = [
+  ['One tooth is missing','one'],['2–3 teeth are missing','few'],['Many or most teeth are missing','many'],
+  ['I wear dentures (full or partial)','dentures'],['A tooth is broken, loose or badly damaged','broken']
+];
+const DURATIONS = ['Less than 6 months','6–12 months','1–3 years','More than 3 years'];
+const BOTHERS = ['Difficulty chewing food','Smiling or talking with confidence','Dentures that slip or hurt','Food getting stuck in the gap','Pain or discomfort','Worried my other teeth will shift'];
+const HEALTH = ['Bleeding or swollen gums','A loose or shaky tooth','Tooth pain or sensitivity','I smoke or chew tobacco','I have diabetes','None of these'];
+const AGES = ['18–30','31–45','46–60','61 or above'];
+const TIMELINES = ['Urgently, within this week','As soon as possible, this month','In the next 1–3 months'];
+const AREAS = [...BRANCHES, 'Not sure, suggest the nearest', 'I live outside Lucknow'];
+const STEPS = [
+  {key:'intro', tpl:'tpl-intro'},
+  {key:'situation', type:'choice', q:'What best describes your teeth right now?', sub:'Pick the closest one.', opts:SITUATIONS.map(s=>s[0])},
+  {key:'teeth_map', tpl:'tpl-jaw'},
+  {key:'duration', type:'choice', q:'How long ago did you lose the tooth?', qBroken:'How long has the tooth been like this?', qMany:'How long ago did you lose these teeth?', sub:'This tells us how your jaw bone may have changed.', opts:DURATIONS, two:true},
+  {key:'bother', type:'multi', q:'What bothers you the most?', sub:'Pick all that apply.', opts:BOTHERS},
+  {key:'health', type:'multi', q:'Do any of these apply to you?', sub:'None of these rule out implants. They help the dentist plan your case.', opts:HEALTH},
+  {key:'age_range', type:'choice', q:'What is your age group?', sub:'Age is rarely a barrier. Overall health and bone matter more.', opts:AGES, two:true},
+  {key:'timeline', type:'choice', q:'How soon do you want to fix this?', sub:'The earlier a missing tooth is replaced, the simpler the treatment usually is.', opts:TIMELINES},
+  {key:'name', type:'text', q:'Who is this implant report for?', sub:'Your name will appear on your report.', ph:'Your full name'},
+  {key:'phone', type:'phone', q:'Your WhatsApp number, {name}', sub:'We send your report here. Our implant team may call to explain it.'},
+  {key:'area', type:'choice', q:'Which Realtooth clinic is closest to you?', sub:'All 5 clinics are in Lucknow.', opts:AREAS},
+  {key:'photo', tpl:'tpl-photo'},
+  {key:'scanning', tpl:'tpl-scan', progress:false},
+  {key:'result', tpl:'tpl-result', progress:false},
+  {key:'report', tpl:'tpl-report', progress:false},
+  {key:'thanks', tpl:'tpl-thanks', progress:false}
+];
+const QKEYS = STEPS.filter(s=>s.type || ['teeth_map','photo'].includes(s.key)).map(s=>s.key);
+
+/* jaw map tooth types (patient's right molar → left molar, no wisdom teeth) */
+const TTYPE = ['molar','molar','premolar','premolar','canine','incisor','incisor','incisor','incisor','canine','premolar','premolar','molar','molar'];
+const TW_ = {molar:15, premolar:11.5, canine:10, incisor:9};
+
+/* ---------- Rendering ---------- */
+const stage = document.getElementById('stage');
+const esc = s => String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function el(html){ const t=document.createElement('template'); t.innerHTML=html.trim(); return t.content.firstElementChild; }
+function buildScreen(step){
+  if (step.tpl) return document.getElementById(step.tpl).content.firstElementChild.cloneNode(true);
+  const L='ABCDEFGHIJ'; let body='';
+  if (step.type==='choice'||step.type==='multi') {
+    body = `<div class="opts ${step.two?'two':''}">`+step.opts.map((o,i)=>`<button class="opt" data-val="${esc(o)}"><span class="k">${L[i]}</span>${esc(o)}<span class="tick">✓</span></button>`).join('')+`</div><div class="err" data-err></div>`
+      + (step.type==='multi'?`<div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>`:'');
+  } else if (step.type==='text') {
+    body = `<label class="field"><input type="text" autocomplete="name" placeholder="${step.ph}" maxlength="60" aria-label="Your name"></label><div class="err" data-err></div><div class="row"><button class="btn" data-ok>Continue</button><span class="enter">press Enter ↵</span></div>`;
+  } else if (step.type==='phone') {
+    body = `<label class="field"><span class="pre">+91</span><input type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="98100 12345" maxlength="10" aria-label="WhatsApp number"></label><div class="err" data-err></div><div class="row"><button class="btn pri" data-ok>Continue</button><span class="enter">press Enter ↵</span></div><p class="small" style="margin-top:16px">By continuing you agree to be contacted by Realtooth about your report.</p>`;
+  }
+  return el(`<section class="screen" data-key="${step.key}"><div class="wrap"><p class="qnum" data-qnum></p><h2 data-q>${esc(step.q)}</h2>${step.sub?`<p class="sub">${esc(step.sub)}</p>`:'<div style="height:14px"></div>'}${body}</div></section>`);
+}
+const screens = STEPS.map(step=>{ const s=buildScreen(step); stage.appendChild(s); wire(step,s); return s; });
+let cur=-1; const hist=[];
+const setErr=(scr,m)=>{ const e=scr.querySelector('[data-err]'); if(e) e.textContent=m||''; };
+const idxOf = k => STEPS.findIndex(s=>s.key===k);
+
+function go(i, back=false){
+  if (i===cur) return;
+  const prev=screens[cur];
+  if (prev){ prev.classList.remove('on'); prev.classList.toggle('up', !back); }
+  if (!back && cur>=0) hist.push(cur);
+  cur=i; const step=STEPS[i], scr=screens[i];
+  scr.classList.remove('up');
+  if (step.onEnter) step.onEnter(scr);
+  const qi=QKEYS.indexOf(step.key), qn=scr.querySelector('[data-qnum]');
+  if (qn && qi>=0) qn.textContent=`Question ${qi+1} of ${QKEYS.length}`;
+  const qEl=scr.querySelector('[data-q]');
+  if (qEl && step.q){ let q=step.q; if (step.qBroken && S.situationKey==='broken') q=step.qBroken; if (step.qMany && ['few','many','dentures'].includes(S.situationKey)) q=step.qMany; qEl.textContent=q.replace('{name}', (S.name||'').split(' ')[0]||'you'); }
+  requestAnimationFrame(()=>{ scr.classList.add('on'); scr.scrollTop=0; });
+  const prog=document.getElementById('prog');
+  prog.classList.toggle('show', step.progress!==false && step.key!=='intro');
+  if (qi>=0) prog.firstElementChild.style.width=(qi/QKEYS.length)*100+'%';
+  document.getElementById('back').classList.toggle('show', hist.length>0 && !['intro','scanning','result','report','thanks'].includes(step.key));
+  setTimeout(()=>{ const inp=scr.querySelector('input[type=text],input[type=tel]'); if(inp && matchMedia('(pointer:fine)').matches) inp.focus(); },380);
+  send(step.key, i, i===1 ? {...ATTR, created_at:new Date().toISOString()} : {});
+  dl('rt_step',{step:step.key, step_index:i});
+}
+const next=()=>go(cur+1);
+document.getElementById('back').addEventListener('click',()=>{ if(hist.length) go(hist.pop(), true); });
+
+function wire(step, scr){
+  scr.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{
+    if (step.key==='intro') dl('rt_funnel_start');
+    if (step.key==='report') dl('rt_book_assessment_click');
+    next();
+  }));
+  if (step.type==='choice') scr.querySelectorAll('.opt').forEach(o=>o.addEventListener('click',()=>{
+    scr.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel')); o.classList.add('sel');
+    const v=o.dataset.val; S[step.key]=v; const data={[step.key]:v};
+    if (step.key==='situation'){ S.situationKey=SITUATIONS.find(s=>s[0]===v)[1]; }
+    if (step.key==='area'){ S.branch = BRANCHES.includes(v) ? v : 'Nearest clinic'; S.outside = /outside/i.test(v); data.branch=S.branch; }
+    if (step.key==='timeline'){ S.priority = /this week/i.test(v) ? 'urgent' : /this month/i.test(v) ? 'hot' : 'warm'; data.lead_priority=S.priority; }
+    send(step.key, STEPS.indexOf(step), data); setTimeout(next,260);
+  }));
+  if (step.type==='multi') {
+    const none = step.opts.find(o=>/^None of these$/.test(o));
+    scr.querySelectorAll('.opt').forEach(o=>o.addEventListener('click',()=>{
+      o.classList.toggle('sel');
+      if (none){ if (o.dataset.val===none && o.classList.contains('sel')) scr.querySelectorAll('.opt').forEach(x=>{ if(x!==o) x.classList.remove('sel'); }); else if (o.dataset.val!==none) scr.querySelectorAll(`.opt[data-val="${none}"]`).forEach(x=>x.classList.remove('sel')); }
+      setErr(scr,'');
+    }));
+    step.submit=()=>{ const vals=[...scr.querySelectorAll('.opt.sel')].map(x=>x.dataset.val); if(!vals.length) return setErr(scr,'Pick at least one option to continue.'); S[step.key]=vals; send(step.key, STEPS.indexOf(step), {[step.key]:vals}); next(); };
+  }
+  if (step.type==='text') {
+    const inp=scr.querySelector('input');
+    step.submit=()=>{ const v=inp.value.trim().replace(/\s+/g,' '); if(v.length<2||!/[a-zA-Z\u0900-\u097F]/.test(v)) return setErr(scr,'Please enter your name.'); setErr(scr,''); S.name=v.split(' ').map(w=>w[0].toUpperCase()+w.slice(1)).join(' '); send('name', STEPS.indexOf(step), {name:S.name}); next(); };
+  }
+  if (step.type==='phone') {
+    const inp=scr.querySelector('input'); inp.addEventListener('input',()=>{ inp.value=inp.value.replace(/\D/g,'').slice(0,10); });
+    step.submit=()=>{ const v=inp.value; if(!/^[6-9]\d{9}$/.test(v)) return setErr(scr,'Enter a valid 10-digit mobile number.'); setErr(scr,''); const first=!S.phone; S.phone=v; send('phone', STEPS.indexOf(step), {phone:v, ...ATTR}); if(first){ dl('generate_lead',{lead_stage:'contact'}); firePixelLead(); } next(); };
+  }
+  scr.querySelectorAll('[data-ok]').forEach(b=>b.addEventListener('click',()=>step.submit&&step.submit()));
+  if (step.key==='teeth_map') wireJaw(step, scr);
+  if (step.key==='photo') wirePhoto(step, scr);
+  if (step.key==='scanning') step.onEnter=runScan;
+  if (step.key==='result') step.onEnter=renderResult;
+  if (step.key==='report') wireReport(step, scr);
+  if (step.key==='thanks') step.onEnter=renderThanks;
+}
+document.addEventListener('keydown', e=>{
+  const step=STEPS[cur], scr=screens[cur]; if(!step) return;
+  if (e.key==='Enter'){ if(step.submit){ e.preventDefault(); step.submit(); } else if(step.tpl && scr.querySelector('[data-next]') && document.activeElement.tagName!=='BUTTON'){ e.preventDefault(); scr.querySelector('[data-next]').click(); } return; }
+  if ((step.type==='choice'||step.type==='multi') && /^[a-j]$/i.test(e.key) && !e.metaKey && !e.ctrlKey && document.activeElement.tagName!=='INPUT'){ const o=scr.querySelectorAll('.opt')['abcdefghij'.indexOf(e.key.toLowerCase())]; if(o) o.click(); }
+});
+
+/* ---------- Jaw map (14 teeth per arch, no wisdom teeth) ---------- */
+// type per position 0..13 (patient's right molar → left molar)
+function toothPath(w,h){ // rounded tooth crown shape centred at 0,0
+  const r=Math.min(w,h)*0.45;
+  return `M${-w} ${-h+r} Q${-w} ${-h} ${-w+r} ${-h} L${w-r} ${-h} Q${w} ${-h} ${w} ${-h+r} L${w} ${h-r} Q${w} ${h} ${w-r} ${h} L${-w+r} ${h} Q${-w} ${h} ${-w} ${h-r} Z`;
+}
+function buildJaw(){
+  const W=340, cx=170; let g='';
+  const arch=(jaw, cy, dir)=>{ // dir -1 upper (front at top), +1 lower (front at bottom)
+    const n=14, rx=128, ry=128;
+    for(let i=0;i<n;i++){
+      const t=-Math.PI*0.46 + (Math.PI*0.92)*(i/(n-1));
+      const x=cx + rx*Math.sin(t), y=cy + dir*ry*Math.cos(t);
+      const ang=(dir<0? t : -t)*180/Math.PI;
+      const w=TW_[TTYPE[i]]*1.04, h=w*0.8+2.5;
+      const id=jaw+i;
+      g+=`<g class="tooth" data-id="${id}" data-type="${TTYPE[i]}" tabindex="0" role="button" aria-pressed="false" aria-label="${jaw==='U'?'Upper':'Lower'} ${TTYPE[i]} ${i+1}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${ang.toFixed(1)})"><path d="${toothPath(w,h)}"/><path class="x" d="M-5 -5L5 5M5 -5L-5 5"/></g>`;
+    }
+  };
+  arch('U', 162, -1); arch('L', 214, 1);
+  return `<svg viewBox="0 0 ${W} 376" aria-label="Tap missing teeth">
+    <text class="jawlbl" x="${cx}" y="13" text-anchor="middle">FRONT</text>
+    <text class="jawlbl" x="${cx}" y="112" text-anchor="middle" style="font-size:14px;fill:#1c5fc0">UPPER TEETH</text>
+    <line x1="40" y1="188" x2="300" y2="188" stroke="#dbe4f0" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <text class="jawlbl" x="${cx}" y="274" text-anchor="middle" style="font-size:14px;fill:#1c5fc0">LOWER TEETH</text>
+    <text class="jawlbl" x="${cx}" y="372" text-anchor="middle">FRONT</text>${g}</svg>`;
+}
+function jawSummary(ids){
+  const n=ids.length, front=ids.filter(id=>{ const i=+id.slice(1); return i>=4 && i<=9; }).length;
+  const back=n-front, upper=ids.filter(id=>id[0]==='U').length, lower=n-upper;
+  return {n, front, back, upper, lower, zone: !n?'':(front&&back?'front and back':front?'front':'back')};
+}
+function wireJaw(step, scr){
+  const box=scr.querySelector('#jaw'); box.innerHTML=buildJaw();
+  const count=scr.querySelector('#jawCount');
+  const sel=new Set();
+  const refresh=()=>{ box.querySelectorAll('.tooth').forEach(t=>{ const on=sel.has(t.dataset.id); t.classList.toggle('miss',on); t.setAttribute('aria-pressed',on); });
+    const s=jawSummary([...sel]); count.textContent = s.n ? `${s.n} ${s.n>1?'teeth':'tooth'} marked · ${s.zone}` : ''; setErr(scr,''); };
+  const toggle=t=>{ const id=t.dataset.id; sel.has(id)?sel.delete(id):sel.add(id); refresh(); };
+  box.querySelectorAll('.tooth').forEach(t=>{ t.addEventListener('click',()=>toggle(t)); t.addEventListener('keydown',e=>{ if(e.key===' '||e.key==='Enter'){ e.preventDefault(); e.stopPropagation(); toggle(t);} }); });
+  scr.querySelectorAll('[data-all]').forEach(b=>b.addEventListener('click',()=>{ const a=b.dataset.all;
+    if(a==='clear') sel.clear(); else { const ids=[...Array(14)].map((_,i)=>a+i); const all=ids.every(i=>sel.has(i)); ids.forEach(i=>all?sel.delete(i):sel.add(i)); } refresh(); }));
+  const done=(skipped)=>{ const ids=skipped?[]:[...sel]; const s=jawSummary(ids); S.teeth=ids; S.jaw=s; S.jawSkipped=skipped;
+    send('teeth_map', STEPS.indexOf(step), {teeth_marked: skipped?'skipped':ids.join(' '), teeth_count:s.n, front_back:s.zone||'unknown'}); next(); };
+  scr.querySelector('#jawGo').addEventListener('click',()=>{ if(!sel.size) return setErr(scr,'Tap at least one tooth, or choose "Not sure, skip".'); done(false); });
+  scr.querySelector('#jawSkip').addEventListener('click',()=>done(true));
+  step.submit=()=>scr.querySelector('#jawGo').click();
+}
+
+/* =====================================================================
+   SMILE SCAN — runs fully in the browser (MediaPipe Face Landmarker to find
+   the lips, then simple pixel measurements inside the mouth). Free, no API key.
+   This is a visual screening overview, NOT a diagnosis.
+   ===================================================================== */
+const MP='https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14';
+const FACE_MODEL='https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task';
+const INNER=[78,191,80,81,82,13,312,311,310,415,308,324,318,402,317,14,87,178,88,95];
+const OUTER=[61,185,40,39,37,0,267,269,270,409,291,375,321,405,314,17,84,181,91,146];
+let landmarkerP=null;
+function loadLandmarker(){
+  if(!landmarkerP) landmarkerP=(async()=>{
+    const vision=await import(MP+'/vision_bundle.mjs');
+    const files=await vision.FilesetResolver.forVisionTasks(MP+'/wasm');
+    return vision.FaceLandmarker.createFromOptions(files,{baseOptions:{modelAssetPath:FACE_MODEL, delegate:'CPU'}, runningMode:'IMAGE', numFaces:2});
+  })();
+  return landmarkerP;
+}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const sc=(v,lo,hi)=>Math.round(clamp((v-lo)/(hi-lo)*100,0,100));
+function boxBlur(src,w,h,r){
+  const tmp=new Float32Array(w*h), out=new Float32Array(w*h), d=2*r+1;
+  for(let y=0;y<h;y++){ let s=0; const row=y*w;
+    for(let x=-r;x<=r;x++) s+=src[row+clamp(x,0,w-1)];
+    for(let x=0;x<w;x++){ tmp[row+x]=s/d; s+=src[row+clamp(x+r+1,0,w-1)]-src[row+clamp(x-r,0,w-1)]; } }
+  for(let x=0;x<w;x++){ let s=0;
+    for(let y=-r;y<=r;y++) s+=tmp[clamp(y,0,h-1)*w+x];
+    for(let y=0;y<h;y++){ out[y*w+x]=s/d; s+=tmp[clamp(y+r+1,0,h-1)*w+x]-tmp[clamp(y-r,0,h-1)*w+x]; } }
+  return out;
+}
+async function detectMouth(canvas){
+  const lmk=await Promise.race([loadLandmarker(), new Promise((_,rej)=>setTimeout(()=>rej(new Error('timeout')),15000))]);
+  const res=lmk.detect(canvas); const faces=(res&&res.faceLandmarks)||[];
+  const W=canvas.width, H=canvas.height;
+  if(!faces.length) return {found:false};
+  const f=faces.map(p=>({p, w:Math.abs(p[454].x-p[234].x)})).sort((a,b)=>b.w-a.w)[0].p;
+  const P=i=>({x:f[i].x*W, y:f[i].y*H});
+  const mouthW=Math.hypot(P(291).x-P(61).x, P(291).y-P(61).y);
+  const yawR=(P(1).x-P(234).x)/(P(454).x-P(234).x);
+  const roll=Math.abs(Math.atan2(P(263).y-P(33).y, P(263).x-P(33).x))*180/Math.PI;
+  const g=canvas.getContext('2d',{willReadFrequently:true});
+  const faceW=Math.hypot(P(454).x-P(234).x, P(454).y-P(234).y);
+  const patch=(c)=>{ const r=Math.max(4,Math.round(faceW*0.05)); const d=g.getImageData(Math.round(c.x-r),Math.round(c.y-r),2*r,2*r).data; let s=0,n=0,R=0,G=0,B=0; for(let i=0;i<d.length;i+=4){ s+=0.299*d[i]+0.587*d[i+1]+0.114*d[i+2]; R+=d[i];G+=d[i+1];B+=d[i+2]; n++; } return {L:s/n,R:R/n,G:G/n,B:B/n}; };
+  const lc=patch(P(205)), rc=patch(P(425));
+  const cheek={L:(lc.L+rc.L)/2, yel:(((lc.R+rc.R)/2+(lc.G+rc.G)/2)/2-(lc.B+rc.B)/2)/((lc.L+rc.L)/2+1)};
+  let a=null; try{ a=analyseTeeth(canvas,f,cheek); }catch(e){ log('teeth analysis failed',e); }
+  const checks={
+    single: faces.length===1,
+    close: mouthW/W>=0.10 && mouthW>=80,
+    straight: yawR>0.32 && yawR<0.68 && roll<18,
+    light: Math.min(lc.L,rc.L)>60 && Math.max(lc.L,rc.L)<235 && Math.abs(lc.L-rc.L)<60,
+    teeth: !!a && a.raw.toothFrac>=0.2 && a.raw.open>=0.07
+  };
+  return {found:true, lm:f, checks, analysis:a, W, H};
+}
+/* Measurements inside the inner-lip outline, on a crop normalised to 400px wide */
+function analyseTeeth(canvas, lm, cheek){
+  const W=canvas.width, H=canvas.height, P=i=>({x:lm[i].x*W, y:lm[i].y*H});
+  const poly=INNER.map(P), xs=poly.map(p=>p.x), ys=poly.map(p=>p.y);
+  const mw=Math.max(...xs)-Math.min(...xs);
+  const bx0=Math.min(...xs)-mw*0.04, bx1=Math.max(...xs)+mw*0.04, by0=Math.min(...ys)-mw*0.04, by1=Math.max(...ys)+mw*0.04;
+  const TW=400, scale=TW/(bx1-bx0), TH=Math.max(8,Math.round((by1-by0)*scale));
+  const c=document.createElement('canvas'); c.width=TW; c.height=TH;
+  const g=c.getContext('2d',{willReadFrequently:true}); g.drawImage(canvas,bx0,by0,bx1-bx0,by1-by0,0,0,TW,TH);
+  const mc=document.createElement('canvas'); mc.width=TW; mc.height=TH; const mg=mc.getContext('2d');
+  mg.beginPath(); poly.forEach((p,i)=>{ const x=(p.x-bx0)*scale, y=(p.y-by0)*scale; i?mg.lineTo(x,y):mg.moveTo(x,y); }); mg.closePath(); mg.fillStyle='#000'; mg.fill();
+  const d=g.getImageData(0,0,TW,TH).data, md=mg.getImageData(0,0,TW,TH).data, N=TW*TH;
+  const M=new Uint8Array(N), L=new Float32Array(N), SAT=new Float32Array(N), RED=new Float32Array(N), YEL=new Float32Array(N), RB=new Float32Array(N);
+  const hist=new Uint32Array(256); let mCount=0;
+  for(let i=0,j=0;j<N;i+=4,j++){ const R=d[i],G=d[i+1],B=d[i+2]; const l=0.299*R+0.587*G+0.114*B; L[j]=l;
+    const mx=Math.max(R,G,B), mn=Math.min(R,G,B); SAT[j]=(mx-mn)/(mx+1); RED[j]=(R-G)/(R+G+1); YEL[j]=((R+G)/2-B)/(l+1); RB[j]=R-B;
+    if(md[i+3]>127){ M[j]=1; mCount++; hist[Math.min(255,Math.round(l))]++; } }
+  if(mCount<200) throw new Error('mouth too small');
+  let acc=0, p90=255; for(let v=0;v<256;v++){ acc+=hist[v]; if(acc>=mCount*0.9){ p90=v; break; } }
+  const toothThr=Math.max(75,p90*0.62), darkThr=Math.max(28,p90*0.3);
+  const T=new Float32Array(N); let tCount=0, yelSum=0, lSum=0;
+  for(let j=0;j<N;j++) if(M[j] && L[j]>toothThr && SAT[j]<0.55 && RED[j]<0.2){ T[j]=1; tCount++; yelSum+=YEL[j]; lSum+=L[j]; }
+  const toothFrac=tCount/mCount;
+  const open=Math.hypot(P(13).x-P(14).x,P(13).y-P(14).y)/Math.max(1,Math.hypot(P(78).x-P(308).x,P(78).y-P(308).y));
+  // per-column profile
+  const colM=new Array(TW).fill(0), colT=new Array(TW).fill(0), top=new Array(TW).fill(-1), bot=new Array(TW).fill(-1), tTop=new Array(TW).fill(-1), tBot=new Array(TW).fill(-1);
+  for(let x=0;x<TW;x++) for(let y=0;y<TH;y++){ const j=y*TW+x; if(!M[j]) continue; colM[x]++; if(top[x]<0) top[x]=y; bot[x]=y; if(T[j]){ colT[x]++; if(tTop[x]<0) tTop[x]=y; tBot[x]=y; } }
+  const maxH=Math.max(...colM); const valid=colM.map(v=>v>=maxH*0.35);
+  const vx=valid.map((v,i)=>v?i:-1).filter(i=>i>=0); const xL=vx[0]||0, xR=vx[vx.length-1]||TW-1, span=Math.max(1,xR-xL);
+  const cx0=Math.round(xL+span*0.14), cx1=Math.round(xR-span*0.14);
+  const median=a=>{ const s=a.filter(v=>!isNaN(v)).sort((p,q)=>p-q); return s.length? s[Math.floor(s.length/2)] : 0; };
+  const runsFrom=(fr,half)=>{ const med=median(fr.slice(cx0,cx1+1)); const thr=Math.min(0.3,0.4*med); const minRun=Math.max(6,span*0.035); const out=[]; let s=-1, lastLow=-10;
+    for(let x=cx0;x<=cx1+1;x++){ const low = x<=cx1 && valid[x] && !isNaN(fr[x]) && fr[x]<thr;
+      if(low){ if(s<0 || x-lastLow>3){ if(s>=0 && lastLow-s+1>=minRun) out.push({x0:s,x1:lastLow,half}); s=x; } lastLow=x; }
+      else if(s>=0 && x-lastLow>3){ if(lastLow-s+1>=minRun) out.push({x0:s,x1:lastLow,half}); s=-1; } }
+    if(s>=0 && lastLow-s+1>=minRun && !out.some(r=>r.x0===s)) out.push({x0:s,x1:lastLow,half});
+    // a real gap sits BETWEEN teeth: require tooth columns on both sides (drops dark mouth corners)
+    const win=Math.max(8,Math.round(span*0.08)), good=x=>x>=0 && x<TW && valid[x] && fr[x]>=0.7*med;
+    const flanked=r=>{ let l=false,rt=false; for(let x=r.x0-1;x>=Math.max(xL,r.x0-win);x--) if(good(x)){l=true;break;} for(let x=r.x1+1;x<=Math.min(xR,r.x1+win);x++) if(good(x)){rt=true;break;} return l&&rt; };
+    return {runs:out.filter(flanked), med}; };
+  const tf=colM.map((m,x)=>m? colT[x]/m : NaN);
+  let gaps=runsFrom(tf,'both').runs;
+  if(open>=0.2){ // mouth open: look at upper and lower rows separately
+    const fu=new Array(TW).fill(NaN), fl=new Array(TW).fill(NaN);
+    for(let x=0;x<TW;x++){ if(top[x]<0) continue; const mid=(top[x]+bot[x])/2; let mu=0,tu=0,ml=0,tl=0; for(let y=top[x];y<=bot[x];y++){ const j=y*TW+x; if(!M[j]) continue; if(y<mid){mu++; tu+=T[j];} else {ml++; tl+=T[j];} } fu[x]=mu?tu/mu:NaN; fl[x]=ml?tl/ml:NaN; }
+    const ru=runsFrom(fu,'upper'), rl=runsFrom(fl,'lower');
+    if(ru.med>0.25) gaps=gaps.concat(ru.runs.filter(r=>!gaps.some(g=>r.x0<=g.x1&&r.x1>=g.x0)));
+    if(rl.med>0.25) gaps=gaps.concat(rl.runs.filter(r=>!gaps.some(g=>r.x0<=g.x1&&r.x1>=g.x0)));
+  }
+  const central=Math.max(1,cx1-cx0);
+  const cover=gaps.reduce((s,r)=>s+(r.x1-r.x0+1)*(r.half==='both'?1:0.6),0)/central;
+  gaps.forEach(r=>{ const mid=(r.x0+r.x1)/2; r.zone = Math.abs(mid-(xL+xR)/2) < span*0.22 ? 'front' : 'side'; });
+  // tooth-line evenness: detrended top edge of teeth (outside gaps)
+  const inGap=x=>gaps.some(r=>x>=r.x0-2&&x<=r.x1+2);
+  const pts=[]; for(let x=cx0;x<=cx1;x++) if(tTop[x]>=0 && !inGap(x)) pts.push([(x-(xL+xR)/2)/span, tTop[x]/span]);
+  let lineStd=0;
+  if(pts.length>20){ // quadratic least squares
+    let s=[0,0,0,0,0], t=[0,0,0]; pts.forEach(([x,y])=>{ const x2=x*x; s[0]++; s[1]+=x; s[2]+=x2; s[3]+=x2*x; s[4]+=x2*x2; t[0]+=y; t[1]+=x*y; t[2]+=x2*y; });
+    const A=[[s[0],s[1],s[2]],[s[1],s[2],s[3]],[s[2],s[3],s[4]]]; const det=m=>m[0][0]*(m[1][1]*m[2][2]-m[1][2]*m[2][1])-m[0][1]*(m[1][0]*m[2][2]-m[1][2]*m[2][0])+m[0][2]*(m[1][0]*m[2][1]-m[1][1]*m[2][0]);
+    const D=det(A); if(Math.abs(D)>1e-12){ const co=[0,1,2].map(k=>{ const m=A.map((r,i)=>r.map((v,jj)=>jj===k?t[i]:v)); return det(m)/D; });
+      const sm=[]; const rs=pts.map(([x,y])=>y-(co[0]+co[1]*x+co[2]*x*x)); for(let i=0;i<rs.length;i++){ const w=rs.slice(Math.max(0,i-3),i+4); sm.push(w.reduce((a,b)=>a+b,0)/w.length); }
+      lineStd=Math.sqrt(sm.reduce((a,b)=>a+b*b,0)/sm.length); }
+  }
+  // gum band: masked pixels above the upper teeth / below the lower teeth
+  let gN=0, gRed=0;
+  for(let x=cx0;x<=cx1;x++){ if(tTop[x]<0) continue; for(let y=top[x];y<tTop[x];y++){ const j=y*TW+x; if(M[j] && RED[j]>0.1 && L[j]>40 && !T[j]){ gN++; gRed+=RED[j]; } }
+    if(open>=0.12) for(let y=tBot[x]+1;y<=bot[x];y++){ const j=y*TW+x; if(M[j] && RED[j]>0.1 && L[j]>40 && !T[j]){ gN++; gRed+=RED[j]; } } }
+  const gumVisible=gN>=mCount*0.015; const gumRed=gN?gRed/gN:0;
+  // brownish spots sitting inside tooth areas
+  const Tb=boxBlur(T,TW,TH,3); const meanTL=tCount?lSum/tCount:0; let spots=0;
+  for(let j=0;j<N;j++) if(M[j] && !T[j] && Tb[j]>=0.6 && L[j]>darkThr && L[j]<meanTL*0.75 && RB[j]>20 && SAT[j]>0.25) spots++;
+  const spotFrac=tCount?spots/tCount:0;
+  const toothYel=tCount?yelSum/tCount:0; const relYel=toothYel-0.4*((cheek?cheek.yel:0.3)-0.3);
+  const raw={toothFrac, open, cover, lineStd, gumVisible, gumRed, spotFrac, toothYel, relYel, gapsFound:gaps.length};
+  const photo={
+    gap: gaps.length? Math.max(45, sc(cover,0.015,0.14)) : sc(cover,0.015,0.14),
+    line: sc(lineStd,0.010,0.040),
+    gum: gumVisible ? sc(gumRed,0.20,0.40) : null,
+    stain: Math.round(0.7*sc(relYel,0.12,0.34)+0.3*sc(spotFrac,0.004,0.04))
+  };
+  return {raw, photo, gaps, map:{bx0,by0,scale,TW,TH}};
+}
+
+/* ---------- Scoring: answers + photo ---------- */
+const LEVEL=v=> v>=60?{t:'High',c:'#dc5a5a'}: v>=35?{t:'Moderate',c:'#e3a13b'}:{t:'Low',c:'#3fa56b'};
+const DUR_IDX = d => Math.max(0, DURATIONS.indexOf(d));
+function computeResult(){
+  const sk=S.situationKey||'one', di=DUR_IDX(S.duration), J=S.jaw||{n:0,front:0,back:0};
+  const bother=new Set(S.bother||[]), hl=new Set(S.health||[]);
+  const smoker=hl.has('I smoke or chew tobacco'), diabetic=hl.has('I have diabetes'), bleed=hl.has('Bleeding or swollen gums'), loose=hl.has('A loose or shaky tooth'), pain=hl.has('Tooth pain or sensitivity')||bother.has('Pain or discomfort');
+  const ph=(S.scan && S.scan.photo) || null;
+  const A={};
+  A.gap = {one:55,few:70,many:88,dentures:92,broken:45}[sk] + Math.min(10, Math.max(0,J.n-1)*2);
+  A.shift = [30,50,70,82][di] + (bother.has('Worried my other teeth will shift')?10:0) + (['many','dentures'].includes(sk)?8:0);
+  A.bone = [25,45,68,85][di] + (['many','dentures'].includes(sk)?10:0) + (smoker?8:0) + (diabetic?6:0);
+  A.chew = ({one:35,few:55,many:85,dentures:80,broken:40}[sk]) + (J.back?15:0) - (J.n && !J.back?15:0) + (bother.has('Difficulty chewing food')?15:0) + (bother.has('Dentures that slip or hurt')?8:0);
+  A.gum = 20 + (bleed?45:0) + (smoker?10:0) + (diabetic?10:0) + (loose?10:0);
+  A.stain = 25 + (smoker?20:0);
+  const f={}, src={};
+  const blend=(k,pk,wP)=>{ if(ph && ph[pk]!=null){ f[k]=wP*ph[pk]+(1-wP)*A[k]; src[k]='photo'; } else { f[k]=A[k]; src[k]='answers'; } };
+  blend('gap','gap',0.4); blend('stain','stain',0.7); blend('gum','gum',0.3);
+  f.shift = ph ? 0.75*A.shift+0.25*ph.line : A.shift; src.shift = ph?'photo':'answers';
+  f.bone=A.bone; src.bone='answers'; f.chew=A.chew; src.chew='answers';
+  Object.keys(f).forEach(k=>f[k]=Math.round(clamp(f[k],5,98)));
+  const w={gap:.25, shift:.15, bone:.2, chew:.15, gum:.15, stain:.1};
+  let bad=0; Object.keys(w).forEach(k=>bad+=f[k]*w[k]);
+  const score=Math.round(clamp(100-bad, 20, 95));
+  const urgV = 0.5*f.bone + 0.3*f.shift + ((pain||loose)?20:0) + (sk==='broken'?10:0);
+  const urgency = urgV>=58?{t:'High planning urgency',c:'#dc5a5a'} : urgV>=38?{t:'Moderate planning urgency',c:'#e3a13b'} : {t:'Early, good time to plan',c:'#3fa56b'};
+  // implant paths
+  const recs=[]; const add=(k,why)=>{ if(!recs.some(r=>r.key===k) && recs.length<3) recs.push({key:k, ...TREATMENTS[k], why}); };
+  const n=J.n;
+  if (sk==='broken') add('save', loose ? 'You mentioned a loose or damaged tooth.' : 'You mentioned a broken or damaged tooth.');
+  if (sk==='dentures') add('full','You wear dentures. Fixed implant teeth do not slip or come out.');
+  else if (sk==='many' || n>=10) add('full', n>=10 ? `You marked ${n} teeth.` : 'You mentioned that many teeth are missing.');
+  else if (sk==='few' || n>=2) add('multiple', n>=2 ? `You marked ${n} teeth${J.zone?' in the '+J.zone:''}.` : 'You mentioned 2–3 missing teeth.');
+  else add('single', J.zone ? `You marked one tooth in the ${J.zone}.` : 'You mentioned one missing tooth.');
+  if (sk==='broken') add(n>=2?'multiple':'single','If the tooth cannot be saved, an implant replaces it permanently.');
+  if (di>=2 || ['many','dentures'].includes(sk)) add('graft', `It has been ${S.duration ? S.duration.toLowerCase() : 'a while'}. Bone often reduces after a tooth is lost.`);
+  if (bleed || (ph && ph.gum!=null && ph.gum>=60)) add('gum', bleed ? 'You mentioned bleeding or swollen gums.' : 'Your photo showed gum signs worth checking first.');
+  const LABELS={gap:'Missing-tooth gap', shift:'Risk of other teeth shifting', bone:'Bone-loss risk', chew:'Chewing strength loss', gum:'Gum health signs', stain:'Stains & dark spots'};
+  const bars=Object.keys(LABELS).map(k=>({key:k, label:LABELS[k], value:f[k], level:LEVEL(f[k]), src:src[k]}));
+  const clocks=[
+    {pos:0.12, h:'Early window', p:'This is usually the best time to plan. The bone is often still well preserved, which keeps treatment simpler.'},
+    {pos:0.37, h:'Bone changes may have started', p:'After a tooth is lost, the jaw bone below it slowly shrinks. The sooner you plan, the simpler the implant usually is.'},
+    {pos:0.63, h:'Bone may have reduced', p:'A bone graft may be needed to give the implant a firm base. Your 3D CT scan will confirm it.'},
+    {pos:0.88, h:'Bone change is likely', p:'Even with bone loss there are answers, like bone grafting or zygomatic implants. Your 3D CT scan shows what fits you.'}
+  ];
+  let clock=clocks[di];
+  if (sk==='broken') clock={pos:clocks[di].pos, h:di<2?'Good time to get it checked':'Don\'t wait longer', p:'A damaged tooth is easier to save, or to replace cleanly, when it is checked early. If it is lost, the bone below starts to shrink.'};
+  return {score, urgency, bars, recs, clock, photoBased:!!ph, f};
+}
+
+/* ---------- Photo step ---------- */
+function wirePhoto(step, scr){
+  const cam=scr.querySelector('#camInput'), gal=scr.querySelector('#galInput'), pick=scr.querySelector('#pick'), review=scr.querySelector('#review');
+  const cv=scr.querySelector('#faceCanvas'), status=scr.querySelector('#fstatus'), checks=scr.querySelector('#checks');
+  const consent=scr.querySelector('#consent'), goBtn=scr.querySelector('#scanGo');
+  let attempts=0, ready=false, token=0;
+  const upd=()=>{ goBtn.disabled=!(ready && consent.checked); };
+  consent.addEventListener('change',()=>{ upd(); setErr(scr,''); });
+  // start loading the model as soon as someone reaches this step
+  step.onEnter=()=>{ loadLandmarker().catch(()=>{}); };
+  scr.querySelector('#retake').addEventListener('click',()=>{ cam.value=''; gal.value=''; pick.hidden=false; review.hidden=true; ready=false; upd(); });
+  const onFile=inp=>{
+    const file=inp.files&&inp.files[0]; if(!file) return;
+    if(!file.type.startsWith('image/')) return setErr(scr,'Please choose an image file.');
+    const url=URL.createObjectURL(file), img=new Image();
+    img.onload=async()=>{
+      const k=Math.min(1,1400/Math.max(img.width,img.height));
+      cv.width=Math.round(img.width*k); cv.height=Math.round(img.height*k);
+      cv.getContext('2d',{willReadFrequently:true}).drawImage(img,0,0,cv.width,cv.height); URL.revokeObjectURL(url);
+      pick.hidden=true; review.hidden=false; ready=false; upd(); setErr(scr,''); attempts++;
+      S.photoCanvas=cv; S.face=null; S.scanStatus=null;
+      status.textContent='Checking your photo…'; checks.innerHTML='';
+      const my=++token;
+      try{
+        const r=await detectMouth(cv); if(my!==token) return;
+        if(!r.found){ S.scanStatus= attempts>=2 ? 'photo_only' : null;
+          if(attempts>=2){ status.textContent='We still could not read your teeth clearly. You can continue: your photo is saved for the dental team and the report will lean on your answers. For the best report, retake facing a bright light.'; ready=true; }
+          else status.textContent='We could not find your face. Retake facing a bright light, with your whole face in the frame and a big smile.';
+          upd(); return; }
+        const items=[['teeth','Teeth clearly visible'],['close','Close enough'],['straight','Facing the camera'],['light','Good lighting']];
+        checks.innerHTML=items.map(([k,l])=>`<li class="${r.checks[k]?'ok':'no'}">${l}</li>`).join('');
+        const allOk=Object.values(r.checks).every(Boolean);
+        S.face=r; S.scanStatus=allOk?'good':'low_quality';
+        if(!r.analysis){ S.scanStatus='photo_only'; }
+        if(allOk){ status.textContent='Great photo. Ready to scan.'; ready=true; }
+        else if(attempts>=2){ status.textContent='Photo is usable, but results are more accurate when your teeth show clearly in good light.'; ready=true; }
+        else status.textContent = !r.checks.teeth ? 'Please retake with a bigger smile so your teeth show clearly.' : !r.checks.light ? 'Please retake in better light: face a window or bright lamp.' : 'Please retake: fix the items marked ✕ for an accurate scan.';
+      }catch(e){
+        log('smile scan unavailable', e); if(my!==token) return;
+        S.scanStatus='photo_only'; status.textContent='Photo saved. The live scan could not load on this device, so your report will use your answers.'; ready=true;
+      }
+      upd();
+    };
+    img.onerror=()=>setErr(scr,'This photo could not be opened. Try a JPG or PNG.');
+    img.src=url;
+  };
+  cam.addEventListener('change',()=>onFile(cam)); gal.addEventListener('change',()=>onFile(gal));
+  goBtn.addEventListener('click',()=>{
+    if(!ready) return setErr(scr,'Add a clear smile photo to continue.');
+    if(!consent.checked) return setErr(scr,'Please tick the consent box to continue.');
+    const out=document.createElement('canvas'); const k=Math.min(1,900/Math.max(cv.width,cv.height));
+    out.width=Math.round(cv.width*k); out.height=Math.round(cv.height*k); out.getContext('2d').drawImage(cv,0,0,out.width,out.height);
+    const b64=out.toDataURL('image/jpeg',0.8).split(',')[1];
+    S.photoSend=send('photo', STEPS.indexOf(step), {photo_base64:b64, photo_consent:'yes', scan_status:S.scanStatus});
+    S.hasPhoto=true; dl('rt_photo_added');
+    next();
+  });
+}
+
+/* ---------- Scanning animation + analysis ---------- */
+function mouthCrop(src, lm, padK=0.45){
+  const pts=OUTER.map(i=>({x:lm[i].x*src.width, y:lm[i].y*src.height})); const xs=pts.map(p=>p.x), ys=pts.map(p=>p.y);
+  const w=Math.max(...xs)-Math.min(...xs), pad=w*padK;
+  const x0=Math.max(0,Math.min(...xs)-pad), x1=Math.min(src.width,Math.max(...xs)+pad);
+  const cyy=(Math.min(...ys)+Math.max(...ys))/2, hh=(x1-x0)*0.55;
+  const y0=Math.max(0,cyy-hh/2), y1=Math.min(src.height,cyy+hh/2);
+  return {x:x0,y:y0,w:x1-x0,h:y1-y0};
+}
+function runScan(scr){
+  const items=[...scr.querySelectorAll('#alist li')]; items.forEach(i=>i.classList.remove('done'));
+  const box=scr.querySelector('#scanBox'), ring=scr.querySelector('#scanRing');
+  S.scan = (S.face && S.face.analysis && S.scanStatus!=='photo_only') ? S.face.analysis : null;
+  if (S.hasPhoto && S.photoCanvas){
+    box.hidden=false; ring.hidden=true;
+    const sc2=scr.querySelector('#scanCanvas'), src=S.photoCanvas;
+    const crop = S.face ? mouthCrop(src,S.face.lm,0.5) : {x:0,y:0,w:src.width,h:src.height};
+    sc2.width=600; sc2.height=Math.round(600*crop.h/crop.w);
+    const g=sc2.getContext('2d'); g.drawImage(src,crop.x,crop.y,crop.w,crop.h,0,0,sc2.width,sc2.height);
+    const base=g.getImageData(0,0,sc2.width,sc2.height);
+    if (S.face){ const lm=S.face.lm, ids=[...INNER,...OUTER];
+      const pts=ids.map(i=>({x:(lm[i].x*src.width-crop.x)*sc2.width/crop.w, y:(lm[i].y*src.height-crop.y)*sc2.height/crop.h}));
+      const t0=performance.now();
+      (function frame(t){ const p=Math.min(1,(t-t0)/2600); g.putImageData(base,0,0);
+        g.fillStyle='rgba(140,198,63,.95)'; g.shadowColor='rgba(47,123,224,.9)'; g.shadowBlur=6; const n=Math.max(1,Math.floor(pts.length*p));
+        for(let i=0;i<n;i++){ g.beginPath(); g.arc(pts[i].x,pts[i].y,3.2,0,6.283); g.fill(); } g.shadowBlur=0;
+        if(p<1 && STEPS[cur].key==='scanning') requestAnimationFrame(frame);
+      })(t0);
+    }
+  } else { box.hidden=true; ring.hidden=false; }
+  items.forEach((li,i)=>setTimeout(()=>li.classList.add('done'),700*(i+1)));
+  S.result=computeResult();
+  S.report_id='RT-'+Date.now().toString(36).slice(-5).toUpperCase()+Math.random().toString(36).slice(2,4).toUpperCase();
+  const r=S.result, ph=S.scan?S.scan.photo:{}, raw=S.scan?S.scan.raw:{}; const b=Object.fromEntries(r.bars.map(x=>[x.key,x.value]));
+  send('scanning', cur, {
+    scan_status:S.scanStatus||'skipped', smile_score:r.score, urgency:r.urgency.t, report_id:S.report_id,
+    score_gap:b.gap, score_shift:b.shift, score_bone:b.bone, score_chew:b.chew, score_gum:b.gum, score_stain:b.stain,
+    photo_gap:ph.gap, photo_line:ph.line, photo_gum:ph.gum, photo_stain:ph.stain, photo_gaps_found:raw.gapsFound,
+    recommended_path:r.recs.map(x=>x.name).join(', ')
+  });
+  applyGuide();
+  Promise.all([new Promise(res=>setTimeout(res,3300))]).then(()=>{ if(STEPS[cur].key==='scanning') next(); });
+}
+
+/* ---------- Guideline notice (same wording everywhere) ---------- */
+const GUIDE_PHOTO = "These are general guidelines based on your photo and answers. Your final treatment plan will be shared by the dentist after a clinical examination and 3D scan.";
+const GUIDE_ANSWERS = "These are general guidelines based on your answers. Your final treatment plan will be shared by the dentist after a clinical examination and 3D scan.";
+function applyGuide(){
+  const photo = S.result ? S.result.photoBased : false;
+  ['scanning','result','report','thanks'].forEach(k=>{ const sc3=screens[idxOf(k)]; sc3 && sc3.querySelectorAll('[data-guide]').forEach(g=>g.textContent = photo ? GUIDE_PHOTO : GUIDE_ANSWERS); });
+}
+
+/* ---------- Result screen ---------- */
+function drawMouthView(canvas){
+  const src=S.photoCanvas, a=S.scan, lm=S.face.lm; const crop=mouthCrop(src,lm,0.35);
+  canvas.width=720; canvas.height=Math.round(720*crop.h/crop.w);
+  const g=canvas.getContext('2d'); g.drawImage(src,crop.x,crop.y,crop.w,crop.h,0,0,canvas.width,canvas.height);
+  const k=canvas.width/crop.w, m=a.map;
+  const toC=(x,y)=>({x:((m.bx0+x/m.scale)-crop.x)*k, y:((m.by0+y/m.scale)-crop.y)*k});
+  a.gaps.forEach(r=>{ const tl=toC(r.x0, r.half==='lower'? m.TH*0.5 : 0), br=toC(r.x1+1, r.half==='upper'? m.TH*0.5 : m.TH);
+    g.fillStyle='rgba(220,90,90,.28)'; g.strokeStyle='#dc5a5a'; g.lineWidth=3; g.setLineDash([8,6]);
+    g.beginPath(); g.roundRect ? g.roundRect(tl.x-4,tl.y-4,br.x-tl.x+8,br.y-tl.y+8,10) : g.rect(tl.x-4,tl.y-4,br.x-tl.x+8,br.y-tl.y+8); g.fill(); g.stroke(); g.setLineDash([]); });
+  // soft inner-lip outline
+  g.strokeStyle='rgba(140,198,63,.9)'; g.lineWidth=2; g.beginPath(); INNER.forEach((i,n)=>{ const x=(lm[i].x*src.width-crop.x)*k, y=(lm[i].y*src.height-crop.y)*k; n?g.lineTo(x,y):g.moveTo(x,y); }); g.closePath(); g.stroke();
+}
+function renderResult(scr){
+  const r=S.result;
+  scr.querySelector('#rHello').textContent=`${S.name||'Your'}'s smile scan`;
+  const num=scr.querySelector('#rScore'), arc=scr.querySelector('#rArc'), t0=performance.now();
+  arc.style.stroke = r.score>=65?'#3fa56b': r.score>=45?'#2f7be0':'#dc5a5a';
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ arc.style.strokeDashoffset = 326.7*(1-r.score/100); }));
+  (function tick(t){ const p=Math.min(1,(t-t0)/1300); num.textContent=Math.round(r.score*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(tick); })(t0);
+  const u=scr.querySelector('#rUrg'); u.textContent=r.urgency.t; u.style.background=r.urgency.c;
+  const top=r.recs[0];
+  scr.querySelector('#rNote').textContent = `Your answers${r.photoBased?' and photo':''} point to: ${top? top.name : 'an implant assessment'}. A 3D CT scan will confirm the right plan for you.`;
+  const mw=scr.querySelector('#rMouthWrap');
+  if (r.photoBased && S.face){ mw.hidden=false; drawMouthView(scr.querySelector('#rMouth'));
+    const g=S.scan.gaps, J=S.jaw||{};
+    scr.querySelector('#rMouthNote').textContent = g.length ? `We spotted ${g.length===1?'a possible gap':g.length+' possible gaps'} (marked in red). The dentist will confirm it in person.` :
+      (J.back ? 'No clear gap is visible in your smile photo. Back teeth are often hidden in a smile, so the 3D scan will check the areas you marked.' : 'No clear gap is visible in this photo. The dentist will check every tooth in person.');
+  } else mw.hidden=true;
+  scr.querySelector('#rClockTitle').textContent = S.situationKey==='broken' ? 'Your tooth-saving window' : 'Your bone-loss clock';
+  scr.querySelector('#rPin').style.left=(r.clock.pos*100)+'%';
+  scr.querySelector('#rClockH').textContent=r.clock.h; scr.querySelector('#rClockP').textContent=r.clock.p;
+  scr.querySelector('#rBars').innerHTML=r.bars.map(b=>`<div class="bar-row"><span>${b.label}<span class="src">${b.src==='photo'?'photo + answers':'from answers'}</span></span><span class="lv" style="color:${b.level.c}">${b.level.t}</span><div class="track"><i style="background:${b.level.c}" data-w="${Math.max(6,b.value)}"></i></div></div>`).join('');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>scr.querySelectorAll('.track i').forEach(i=>i.style.width=i.dataset.w+'%')));
+  scr.querySelector('#rRecs').innerHTML=r.recs.map(x=>`<div class="rec"><b>${esc(x.name)}</b><p>${esc(x.what)} <span class="why">${esc(x.why)}</span></p></div>`).join('');
+  renderBA();
+  scr.querySelector('#rBasis').textContent = r.photoBased ? 'Based on your smile photo and answers. This is a visual screening, not a medical diagnosis.' : (S.hasPhoto ? 'Based on your answers, because the photo scan could not run on this photo or device. Your photo is saved for the dental team. This is not a medical diagnosis.' : 'Based on your answers. This is not a medical diagnosis.');
+  applyGuide();
+}
+
+
+/* ---------- Before / after results (real cases only) ---------- */
+function renderBA(){
+  document.querySelectorAll('[data-ba]').forEach(box=>{
+    if(!BEFORE_AFTER.length){ box.hidden=true; return; }
+    const grid=box.querySelector('.ba-grid'); if(grid.dataset.done) { box.hidden=false; return; }
+    grid.innerHTML=BEFORE_AFTER.slice(0,4).map(c=>`<div><div class="ba"><img src="${esc(c.after)}" alt="After treatment" loading="lazy" decoding="async"><img class="bf" src="${esc(c.before)}" alt="Before treatment" loading="lazy" decoding="async"><div class="hd"></div><span class="tag l">Before</span><span class="tag r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"></div>${c.caption?`<p class="ba-cap">${esc(c.caption)}</p>`:''}</div>`).join('');
+    grid.querySelectorAll('.ba').forEach(b=>{ const r=b.querySelector('input'), bf=b.querySelector('.bf'), hd=b.querySelector('.hd');
+      r.addEventListener('input',()=>{ bf.style.clipPath=`inset(0 ${100-r.value}% 0 0)`; hd.style.left=r.value+'%'; });
+      r.addEventListener('change',()=>dl('rt_before_after_drag')); });
+    grid.dataset.done='1'; box.hidden=false;
+  });
+}
+
+/* ---------- Report image ---------- */
+function wrap(ctx,text,x,y,maxW,lh){ const ws=text.split(' '); let line=''; for(const w of ws){ const t=line?line+' '+w:w; if(ctx.measureText(t).width>maxW && line){ ctx.fillText(line,x,y); y+=lh; line=w; } else line=t; } if(line) ctx.fillText(line,x,y); return y+lh; }
+function rrect(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
+function loadImg(src){ return new Promise(res=>{ const i=new Image(); i.onload=()=>res(i); i.onerror=()=>res(null); i.src=src; }); }
+async function drawReport(){
+  const r=S.result, W=1080, B='system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif';
+  const c=document.createElement('canvas'); c.width=W; c.height=2600; const x=c.getContext('2d');
+  const logo=await loadImg(LOGO_SRC); if(logo){ const lw=300, lh=lw*logo.height/logo.width; x.drawImage(logo,(W-lw)/2,80,lw,lh); }
+  x.textAlign='center'; x.fillStyle='#14213a'; x.font=`800 60px ${B}`; x.fillText('Implant Readiness Report',W/2,262);
+  x.fillStyle='#56657b'; x.font=`500 30px ${B}`; x.fillText(`Prepared for ${S.name||''}`,W/2,314);
+  x.font=`500 22px ${B}`; x.fillStyle='#7d8aa0'; x.fillText(`${new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})}   |   Report ID ${S.report_id}`,W/2,352);
+  x.font=`700 20px ${B}`; x.fillStyle='#1c5fc0'; x.fillText('GENERAL GUIDELINES  |  FINAL PLAN BY YOUR DENTIST',W/2,386);
+  // score block
+  let y=420; rrect(x,96,y,W-192,240,26); x.fillStyle='#fff'; x.fill(); x.strokeStyle='#dbe4f0'; x.lineWidth=2; x.stroke();
+  const dcx=250, dcy=y+120; x.lineWidth=22; x.strokeStyle='#edf2f8'; x.beginPath(); x.arc(dcx,dcy,82,0,6.283); x.stroke();
+  x.strokeStyle= r.score>=65?'#3fa56b': r.score>=45?'#2f7be0':'#dc5a5a'; x.lineCap='round'; x.beginPath(); x.arc(dcx,dcy,82,-Math.PI/2,-Math.PI/2+6.283*r.score/100); x.stroke(); x.lineCap='butt';
+  x.fillStyle='#14213a'; x.font=`800 64px ${B}`; x.fillText(String(r.score),dcx,dcy+14); x.font=`600 18px ${B}`; x.fillStyle='#56657b'; x.fillText('/100',dcx,dcy+44);
+  x.textAlign='left'; x.fillStyle='#14213a'; x.font=`800 34px ${B}`; x.fillText('Smile health score',380,y+80);
+  rrect(x,380,y+104,Math.min(560,x.measureText(r.urgency.t).width*0.9+60),46,23); x.fillStyle=r.urgency.c; x.fill();
+  x.fillStyle='#fff'; x.font=`700 22px ${B}`; x.fillText(r.urgency.t,404,y+135);
+  x.fillStyle='#56657b'; x.font=`500 22px ${B}`; wrap(x, r.clock.h+'. '+(S.duration?`Time since tooth loss: ${S.duration.toLowerCase()}.`:''), 380, y+190, W-500, 30);
+  // bars
+  y+=300; x.fillStyle='#14213a'; x.font=`800 34px ${B}`; x.fillText(r.photoBased?'Smile scan results':'Smile check results',120,y); y+=46;
+  r.bars.forEach(b=>{
+    x.fillStyle='#14213a'; x.font=`500 26px ${B}`; x.fillText(b.label,120,y);
+    x.textAlign='right'; x.fillStyle=b.level.c; x.font=`700 24px ${B}`; x.fillText(b.level.t,W-120,y); x.textAlign='left';
+    rrect(x,120,y+14,W-240,14,7); x.fillStyle='#edf2f8'; x.fill();
+    rrect(x,120,y+14,Math.max(20,(W-240)*b.value/100),14,7); x.fillStyle=b.level.c; x.fill();
+    y+=74;
+  });
+  // recommendations
+  y+=16; x.fillStyle='#14213a'; x.font=`800 34px ${B}`; x.fillText('Implant options that match you',120,y); y+=22;
+  x.font=`600 21px ${B}`; const gTxt = r.photoBased ? 'Based on your photo and answers. Your final treatment plan will be shared by the dentist after a clinical examination and 3D scan.' : 'Based on your answers. Your final treatment plan will be shared by the dentist after a clinical examination and 3D scan.';
+  rrect(x,96,y,W-192,104,16); x.fillStyle='#eef6ff'; x.fill(); x.strokeStyle='#cfe1f7'; x.lineWidth=2; x.stroke();
+  x.fillStyle='#2c4263'; wrap(x,gTxt,124,y+40,W-260,32); y+=128;
+  r.recs.forEach((t,i)=>{
+    x.font=`500 23px ${B}`; const lines=Math.ceil(x.measureText(`${t.what} ${t.why}`).width/(W-330)); const h=86+lines*32;
+    rrect(x,96,y,W-192,h,20); const eg=x.createLinearGradient(96,y,W-96,y+h); eg.addColorStop(0,'#eef6ff'); eg.addColorStop(1,'#f3faea'); x.fillStyle=eg; x.fill();
+    x.beginPath(); x.arc(150,y+46,22,0,6.283); x.fillStyle='#2f7be0'; x.fill(); x.fillStyle='#fff'; x.font=`700 22px ${B}`; x.textAlign='center'; x.fillText(String(i+1),150,y+54); x.textAlign='left';
+    x.fillStyle='#14213a'; x.font=`800 29px ${B}`; x.fillText(t.name,194,y+56);
+    x.fillStyle='#56657b'; x.font=`500 23px ${B}`; const yy=wrap(x,`${t.what} ${t.why}`,194,y+92,W-330,32);
+    y=Math.max(y+h, yy-10)+14;
+  });
+  // next step
+  y+=6; rrect(x,96,y,W-192,150,20); x.fillStyle='#14213a'; x.fill();
+  x.fillStyle='#fff'; x.font=`800 28px ${B}`; x.fillText('Your next step: 3D CT implant assessment',124,y+50);
+  x.fillStyle='#d5deea'; x.font=`500 22px ${B}`; wrap(x,'An in-house 3D CT scan checks your bone, gums and nerve position. You get a written treatment plan before anything begins.',124,y+88,W-260,30); y+=176;
+  // trust strip
+  const tr=[['10,000+','implants placed'],['4.9★','Google rating'],['5','clinics in Lucknow']]; const tw=(W-192-24)/3;
+  tr.forEach((t,i)=>{ const tx=96+i*(tw+12); rrect(x,tx,y,tw,100,16); x.fillStyle='#fff'; x.fill(); x.strokeStyle='#dbe4f0'; x.lineWidth=2; x.stroke(); x.textAlign='center'; x.fillStyle='#1c5fc0'; x.font=`800 34px ${B}`; x.fillText(t[0],tx+tw/2,y+48); x.fillStyle='#56657b'; x.font=`500 20px ${B}`; x.fillText(t[1],tx+tw/2,y+80); x.textAlign='left'; });
+  y+=120;
+  // final canvas
+  const H=Math.max(1500,Math.round(y+190)); const f=document.createElement('canvas'); f.width=W; f.height=H; const z=f.getContext('2d');
+  z.fillStyle='#f4f8fd'; z.fillRect(0,0,W,H);
+  const gr=z.createRadialGradient(W*0.85,120,20,W*0.85,120,560); gr.addColorStop(0,'rgba(140,198,63,.22)'); gr.addColorStop(1,'rgba(140,198,63,0)'); z.fillStyle=gr; z.fillRect(0,0,W,H);
+  z.drawImage(c,0,0);
+  z.strokeStyle='#2f7be0'; z.lineWidth=6; z.strokeRect(34,34,W-68,H-68); z.strokeStyle='#8cc63f'; z.lineWidth=1.5; z.strokeRect(52,52,W-104,H-104);
+  z.strokeStyle='#dbe4f0'; z.lineWidth=2; z.beginPath(); z.moveTo(120,H-170); z.lineTo(W-120,H-170); z.stroke();
+  z.textAlign='center'; z.fillStyle='#7d8aa0'; z.font=`400 20px ${B}`;
+  z.fillText(r.photoBased?'General guidelines based on your photo and answers. Not a medical diagnosis.':'General guidelines based on your answers. Not a medical diagnosis.',W/2,H-128);
+  z.font=`400 18px ${B}`; z.fillText('Your final treatment plan will be shared by the dentist after a clinical examination and 3D scan.',W/2,H-100); z.font=`400 20px ${B}`;
+  z.fillText(`Realtooth · ${S.branch && S.branch!=='Nearest clinic' ? S.branch+', ' : ''}Lucknow · +91 88819 00300`,W/2,H-72);
+  return f;
+}
+function wireReport(step, scr){
+  let blob=null;
+  step.onEnter=async()=>{ applyGuide(); const c=await drawReport(); scr.querySelector('#reportImg').src=c.toDataURL('image/jpeg',0.9); c.toBlob(b=>{blob=b;},'image/jpeg',0.92); send('report', STEPS.indexOf(step), {report_viewed:'yes'}); dl('rt_funnel_complete'); };
+  const fname=()=>`Realtooth-Implant-Report-${(S.name||'').replace(/\W+/g,'-')}.jpg`;
+  scr.querySelector('#saveReport').addEventListener('click',()=>{ const a=document.createElement('a'); a.href=scr.querySelector('#reportImg').src; a.download=fname(); document.body.appendChild(a); a.click(); a.remove(); dl('rt_report_saved'); });
+  scr.querySelector('#shareReport').addEventListener('click',async()=>{
+    dl('rt_report_shared');
+    try{ if(blob && navigator.canShare){ const file=new File([blob],fname(),{type:'image/jpeg'}); if(navigator.canShare({files:[file]})){ await navigator.share({files:[file],title:'My Realtooth implant report'}); return; } } }catch(e){ if(e&&e.name==='AbortError') return; }
+    const txt=encodeURIComponent(`Hi Realtooth, I just got my implant report (report ID ${S.report_id}). I'd like to book my implant assessment.`);
+    window.open(`https://wa.me/${CONFIG.WHATSAPP}?text=${txt}`,'_blank');
+  });
+}
+function renderThanks(scr){
+  applyGuide(); renderBA();
+  const first=(S.name||'').split(' ')[0];
+  scr.querySelector('#tyTitle').textContent=`You're all set${first?', '+first:''}`;
+  const where = S.outside ? 'at the Realtooth clinic that suits you best' : (S.branch && S.branch!=='Nearest clinic' ? `at Realtooth ${S.branch}` : 'at your nearest Realtooth clinic');
+  scr.querySelector('#tySub').textContent=`Our implant team will call you on +91 ${S.phone||''} to fix your implant assessment ${where}. Keep your report handy.`;
+  const txt=encodeURIComponent(`Hi Realtooth, I'm ${S.name||''}. I got my implant report (ID ${S.report_id}) and want to book my implant assessment${S.branch && S.branch!=='Nearest clinic' ? ' at '+S.branch : ''}.`);
+  const wa=scr.querySelector('#waBtn'), call=scr.querySelector('#callBtn');
+  wa.href=`https://wa.me/${CONFIG.WHATSAPP}?text=${txt}`; call.href=`tel:${CONFIG.CALL}`;
+  wa.onclick=()=>dl('rt_whatsapp_click'); call.onclick=()=>dl('rt_call_click');
+}
+if (TEST) window.__rtTest={detectMouth,S,computeResult}; // test hook, only on localhost / ?test
+go(0);
+</script>
+
+</body>
+</html>

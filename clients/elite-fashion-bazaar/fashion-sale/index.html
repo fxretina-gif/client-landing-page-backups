@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta content="default-src 'self'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; worker-src 'self' blob:" http-equiv="Content-Security-Policy"/><meta content="noindex, nofollow" name="robots"/><script src="../../../preview-form-test.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Elite Fashion Bazaar | Mega Fashion Sale - Up to 90% Off Top Brands</title>
+<meta content="Elite Fashion Bazaar - India's biggest fashion exhibition with up to 90% off on top brands. Free entry, 10 Million+ happy shoppers." name="description"/>
+
+<link href="../../../assets/fonts.googleapis.com/981c0bb0f20aa2-css2.css" rel="stylesheet"/>
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --black: #111111;
+            --dark: #222222;
+            --text: #333333;
+            --text-light: #666666;
+            --border: #E5E5E5;
+            --bg: #FFFFFF;
+            --bg-light: #F4F7FA;
+            --gold: #C8A951;
+            --red: #D32F2F;
+            --brand: #024985;
+            --brand-light: #0367B5;
+            --brand-bg: #E8F1F8;
+            --pink: #DC7E8A;
+            --green-wa: #25D366;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            background: var(--bg);
+            padding: 16px 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Inter', sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--black);
+            text-decoration: none;
+            line-height: 1.2;
+        }
+
+        .logo-img {
+            height: 52px;
+            width: auto;
+        }
+
+        .nav-cta {
+            background: var(--brand);
+            color: var(--bg);
+            padding: 10px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            transition: all 0.3s;
+        }
+
+        .nav-cta:hover { background: #013A6A; }
+
+        /* ===== TAGLINE TICKER ===== */
+        .tagline-ticker {
+            background: var(--brand);
+            padding: 10px 0;
+            overflow: hidden;
+        }
+
+        .ticker-track {
+            display: flex;
+            animation: ticker 30s linear infinite;
+            white-space: nowrap;
+        }
+
+        .ticker-track span {
+            color: rgba(255,255,255,0.85);
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin: 0 25px;
+        }
+
+        .ticker-track span::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 4px;
+            background: var(--pink);
+            border-radius: 50%;
+            margin-right: 12px;
+            vertical-align: middle;
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* ===== HERO / VENUE ===== */
+        .hero {
+            padding: 40px 6% 120px;
+            background: linear-gradient(135deg, #E8F1F8 0%, #D6E8F5 40%, #EDF4FA 100%);
+        }
+
+        .hero-inner {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            max-width: 1100px;
+            margin: 0 auto;
+            flex-wrap: nowrap;
+        }
+
+        .hero-image {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .venue-image {
+            width: 100%;
+            border-radius: 16px;
+            overflow: hidden;
+            background: var(--bg-light);
+            border: 1px solid var(--border);
+            aspect-ratio: 4/3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #bbb;
+            font-size: 14px;
+        }
+
+        .venue-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .hero-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--brand);
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-family: 'Inter', sans-serif;
+            font-size: clamp(28px, 4vw, 44px);
+            font-weight: 800;
+            color: var(--black);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-line1 {
+            display: block;
+        }
+
+        .hero-line2 {
+            display: block;
+            white-space: nowrap;
+        }
+
+        .hero-sub {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+
+        .venue-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .venue-tag {
+            background: var(--bg-light);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 12px 18px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .venue-tag strong {
+            display: block;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--brand);
+            margin-bottom: 2px;
+            font-weight: 700;
+        }
+
+        .free-entry {
+            background: var(--brand);
+            color: var(--bg);
+            border-color: var(--brand);
+        }
+
+        .free-entry strong { color: rgba(255,255,255,0.7); }
+
+        .hero-cta {
+            display: inline-block;
+            background: var(--brand);
+            color: var(--bg);
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .hero-cta:hover { background: #013A6A; }
+
+        /* ===== DISCOUNT / FORM ===== */
+        .discount-section {
+            padding: 60px 6%;
+            background: var(--bg-light);
+            text-align: center;
+            position: relative;
+            margin-top: -100px;
+            padding-top: 40px;
+        }
+
+        .discount-section h2 {
+            font-family: 'Inter', sans-serif;
+            font-size: clamp(24px, 4vw, 36px);
+            font-weight: 700;
+            color: var(--black);
+            margin-bottom: 6px;
+        }
+
+        .discount-section .highlight { color: var(--brand); }
+
+        .discount-section .sub {
+            color: var(--text-light);
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .form-card {
+            max-width: 440px;
+            margin: 0 auto;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        }
+
+        .form-card .form-group {
+            margin-bottom: 12px;
+            text-align: left;
+        }
+
+        .form-card label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--brand);
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-card input,
+        .form-card select {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 8px;
+            border: 2px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            font-size: 14px;
+            font-family: 'Inter', sans-serif;
+            outline: none;
+            transition: all 0.2s;
+            -webkit-appearance: none;
+        }
+
+        .form-card select {
+            cursor: pointer;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23777' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 14px center;
+            padding-right: 36px;
+        }
+
+        .form-card input::placeholder { color: #bbb; }
+        .form-card input:focus,
+        .form-card select:focus { border-color: var(--brand); background: var(--brand-bg); }
+
+        .form-card button {
+            width: 100%;
+            margin-top: 6px;
+            background: var(--brand);
+            color: var(--bg);
+            padding: 14px;
+            border-radius: 8px;
+            border: none;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            transition: all 0.2s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-card button:hover { opacity: 0.9; }
+
+        /* ===== PARTNERS ===== */
+        .partners {
+            padding: 60px 6%;
+            text-align: center;
+            background: var(--bg);
+        }
+
+        .section-label {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--brand);
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-family: 'Inter', sans-serif;
+            font-size: clamp(22px, 3.5vw, 32px);
+            font-weight: 700;
+            color: var(--black);
+            margin-bottom: 6px;
+        }
+
+        .section-sub {
+            color: var(--text-light);
+            font-size: 13px;
+            margin-bottom: 35px;
+        }
+
+        .partners-rows {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .partners-carousel {
+            overflow: hidden;
+        }
+
+        .partners-track {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .partners-track--ltr {
+            animation: scrollLTR 25s linear infinite;
+        }
+
+        .partners-track--rtl {
+            animation: scrollRTL 25s linear infinite;
+        }
+
+        .partner-logo {
+            flex-shrink: 0;
+            height: 45px;
+            opacity: 0.65;
+            transition: opacity 0.3s;
+            filter: grayscale(30%);
+        }
+
+        .partner-logo:hover {
+            opacity: 1;
+            filter: grayscale(0%);
+        }
+
+        @keyframes scrollLTR {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-25%); }
+        }
+
+        @keyframes scrollRTL {
+            0% { transform: translateX(-25%); }
+            100% { transform: translateX(0); }
+        }
+
+        /* ===== SOCIAL PROOF / NUMBERS ===== */
+        .social-proof {
+            padding: 50px 6%;
+            text-align: center;
+            background: linear-gradient(135deg, #021E35 0%, #024985 50%, #021E35 100%);
+            color: var(--bg);
+        }
+
+        .social-proof .section-label { color: rgba(255,255,255,0.5); }
+        .social-proof .section-title { color: var(--bg); }
+
+        .proof-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-top: 30px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .proof-stat {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 14px;
+            padding: 24px 16px;
+            transition: all 0.3s;
+        }
+
+        .proof-stat:hover {
+            background: rgba(2,73,133,0.25);
+            border-color: var(--brand);
+            transform: translateY(-3px);
+        }
+
+        .proof-stat h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--pink);
+            margin-bottom: 4px;
+        }
+
+        .proof-stat p {
+            font-size: 11px;
+            color: rgba(255,255,255,0.55);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ===== VIDEO SECTION ===== */
+        .video-section {
+            padding: 60px 6%;
+            text-align: center;
+            background: var(--bg-light);
+        }
+
+        .video-grid {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .video-item {
+            background: var(--black);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            aspect-ratio: 9/16;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .video-item video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            cursor: pointer;
+        }
+
+        .video-play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 48px;
+            height: 48px;
+            background: rgba(0,0,0,0.6);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2;
+            pointer-events: none;
+            transition: opacity 0.3s;
+        }
+
+        .video-play-btn svg {
+            width: 18px;
+            height: 18px;
+            fill: white;
+            margin-left: 3px;
+        }
+
+        .video-item.playing .video-play-btn {
+            opacity: 0;
+        }
+
+        /* ===== GALLERY ===== */
+        .gallery {
+            padding: 60px 6%;
+            text-align: center;
+            background: var(--bg);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 1/1;
+            background: var(--bg-light);
+            border: 1px solid var(--border);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonials {
+            padding: 60px 6%;
+            text-align: center;
+            background: linear-gradient(135deg, #021E35 0%, #024985 50%, #021E35 100%);
+            overflow: hidden;
+        }
+
+        .testimonials .section-label { color: rgba(255,255,255,0.5); }
+        .testimonials .section-title { color: var(--bg); }
+        .testimonials .section-sub { color: rgba(255,255,255,0.4); }
+
+        .test-carousel-wrap {
+            position: relative;
+            max-width: 1100px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+
+        .test-carousel {
+            display: flex;
+            gap: 20px;
+            animation: testimonialScroll 20s linear infinite;
+            width: max-content;
+        }
+
+        .test-card {
+            background: var(--bg);
+            border-radius: 14px;
+            padding: 28px 24px;
+            text-align: left;
+            flex: 0 0 270px;
+            min-width: 0;
+        }
+
+        .test-stars {
+            color: var(--brand);
+            font-size: 14px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .test-card p {
+            font-size: 13px;
+            line-height: 1.7;
+            color: var(--text-light);
+            margin-bottom: 14px;
+        }
+
+        .test-card .name {
+            font-weight: 700;
+            color: var(--black);
+            font-size: 13px;
+        }
+
+        @keyframes testimonialScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .test-carousel-wrap:hover .test-carousel {
+            animation-play-state: paused;
+        }
+
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--bg);
+            border-top: 1px solid var(--border);
+            padding: 40px 6% 100px;
+            text-align: center;
+        }
+
+        .footer .logo {
+            font-size: 20px;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        .footer p {
+            color: var(--text-light);
+            font-size: 12px;
+        }
+
+        /* ===== STICKY BOTTOM BAR ===== */
+        .sticky-bottom {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 999;
+            background: var(--brand);
+            padding: 0;
+        }
+
+        .sticky-bottom a {
+            display: block;
+            color: var(--bg);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            padding: 16px;
+            text-align: center;
+            letter-spacing: 0.5px;
+            transition: background 0.2s;
+        }
+
+        .sticky-bottom a:hover { background: #013A6A; }
+
+
+        /* ===== FORM POPUP ===== */
+        .form-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.45);
+            z-index: 1001;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(4px);
+        }
+
+        .form-overlay.active { display: flex; }
+
+        .form-popup-card {
+            background: var(--bg);
+            border-radius: 18px;
+            padding: 35px 30px;
+            max-width: 440px;
+            width: 90%;
+            position: relative;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+
+        .form-popup-close {
+            position: absolute;
+            top: 12px;
+            right: 16px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #bbb;
+            transition: color 0.2s;
+        }
+
+        .form-popup-close:hover { color: var(--text); }
+
+        .form-popup-card h2 {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--black);
+            margin-bottom: 4px;
+            text-align: center;
+        }
+
+        .form-popup-card h2 .highlight { color: var(--brand); }
+
+        .form-popup-sub {
+            color: var(--text-light);
+            font-size: 13px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .form-popup-card .form-group {
+            margin-bottom: 12px;
+            text-align: left;
+        }
+
+        .form-popup-card label {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--brand);
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-popup-card input,
+        .form-popup-card select {
+            width: 100%;
+            padding: 11px 14px;
+            border-radius: 8px;
+            border: 2px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            font-size: 14px;
+            font-family: 'Inter', sans-serif;
+            outline: none;
+            transition: all 0.2s;
+            -webkit-appearance: none;
+        }
+
+        .form-popup-card select {
+            cursor: pointer;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23777' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 14px center;
+            padding-right: 36px;
+        }
+
+        .form-popup-card input::placeholder { color: #bbb; }
+        .form-popup-card input:focus,
+        .form-popup-card select:focus { border-color: var(--brand); background: var(--brand-bg); }
+
+        .form-popup-card button[type="submit"] {
+            width: 100%;
+            margin-top: 6px;
+            background: var(--brand);
+            color: var(--bg);
+            padding: 13px;
+            border-radius: 8px;
+            border: none;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            transition: all 0.2s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-popup-card button[type="submit"]:hover { opacity: 0.9; }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .navbar { padding: 12px 4%; }
+            .logo-img { height: 42px; }
+            .nav-cta { padding: 8px 16px; font-size: 12px; }
+
+            .hero { padding: 20px 4% 130px; }
+            .hero-inner { gap: 14px; align-items: stretch; flex-wrap: nowrap; }
+            .hero-image { flex: 0 0 50%; }
+            .hero-content { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; }
+            .venue-image { aspect-ratio: auto; height: 100%; border-radius: 12px; }
+            .hero h1 { margin-bottom: 6px; line-height: 1; }
+            .hero-line1 { font-size: 5.2vw; line-height: 1.1; }
+            .hero-line2 { font-size: 3.6vw; line-height: 1.2; }
+            .hero-sub { display: none; }
+            .hero-label { font-size: 9px; letter-spacing: 2px; margin-bottom: 6px; }
+            .venue-details { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+            .venue-tag { padding: 5px 8px; font-size: 8px; border-radius: 5px; text-align: left; white-space: nowrap; display: flex; flex-direction: row; align-items: center; gap: 6px; width: 100%; }
+            .venue-tag strong { font-size: 6px; letter-spacing: 1px; margin-bottom: 0; min-width: 45px; }
+
+            .proof-stats { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+            .proof-stat { padding: 18px 12px; }
+            .proof-stat h3 { font-size: 24px; }
+            .video-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+            .section-title { font-size: 22px; }
+            .discount-section h2 { font-size: 22px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero { padding: 16px 3% 120px; }
+            .hero-image { flex: 0 0 48%; }
+            .hero h1 { margin-bottom: 5px; }
+            .hero-line1 { font-size: 5.5vw; }
+            .hero-line2 { font-size: 3.8vw; }
+            .hero-label { font-size: 8px; margin-bottom: 4px; }
+            .venue-details { gap: 3px; }
+            .venue-tag { padding: 4px 6px; font-size: 7px; border-radius: 4px; gap: 4px; }
+            .venue-tag strong { font-size: 5px; min-width: 38px; }
+
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .proof-stats { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+            .proof-stat { padding: 14px 10px; }
+            .proof-stat h3 { font-size: 20px; }
+            .test-card { flex: 0 0 220px; }
+            .section-title { font-size: 18px; }
+            .section-label { font-size: 9px; }
+            .discount-section h2 { font-size: 20px; }
+        }
+
+
+        .modal-tnc {
+            border-top: 1px solid var(--border);
+            padding-top: 16px;
+            text-align: left;
+        }
+
+        .modal-tnc h4 {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+
+        .modal-tnc p {
+            font-size: 11px;
+            color: #aaa;
+            line-height: 1.8;
+        }
+    </style>
+<!-- Additional Meta Pixel -->
+
+<!-- End Additional Meta Pixel -->
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<a class="logo" href="#">
+<img alt="Elite Fashion Bazaar" class="logo-img" src="../../../assets/sales.elitefashionbazaar.com/9b1473e35e037a-EFB-Logo.webp"/>
+</a>
+<a class="nav-cta" href="#" onclick="openForm(); return false;">Get Shopping Coupon</a>
+</nav>
+<!-- HERO / VENUE -->
+<section class="hero">
+<div class="hero-inner">
+<div class="hero-image">
+<div class="venue-image">
+<img alt="Elite Fashion Bazaar Venue" src="../../../assets/sales.elitefashionbazaar.com/3ad1d0a670f7ac-venue-hero.jpg"/>
+</div>
+</div>
+<div class="hero-content">
+<h1><span class="hero-line1">Delhi Dwarka's Biggest</span><span class="hero-line2">Elite Fashion Bazaar Sale</span></h1>
+<p class="hero-sub">India's biggest fashion exhibition with 100+ top brands at up to 90% off. Premium brands, unbeatable prices, all under one roof.</p>
+<div class="venue-details">
+<div class="venue-tag">
+<strong>Venue</strong>
+                        Vivanta New Delhi, Dwarka
+                    </div>
+<div class="venue-tag">
+<strong>Location</strong>
+                        Sector 21, Dwarka, New Delhi
+                    </div>
+<div class="venue-tag">
+<strong>Date</strong>
+                        3rd, 4th &amp; 5th July
+                    </div>
+<div class="venue-tag">
+<strong>Timing</strong>
+                        10:00 AM - 9:00 PM
+                    </div>
+<div class="venue-tag free-entry">
+<strong>Entry</strong>
+                        FREE
+                    </div>
+</div>
+</div>
+</div>
+</section>
+<!-- DISCOUNT / FORM -->
+<section class="discount-section" id="register">
+<h2>Extra Flat <span class="highlight">₹500 Discount</span></h2>
+<p class="sub">Submit your details and get your discount coupon</p>
+<div class="form-card">
+<form action="#" id="couponForm">
+<div class="form-group">
+<label>Full Name</label>
+<input name="name" placeholder="Enter your full name" required="" type="text"/>
+</div>
+<div class="form-group">
+<label>Phone Number</label>
+<input name="phone" placeholder="Enter your phone number" required="" type="tel"/>
+</div>
+<div class="form-group">
+<label>Email Address</label>
+<input name="email" placeholder="Enter your email" required="" type="email"/>
+</div>
+<div class="form-group">
+<label>When are you planning to visit?</label>
+<select name="visit" required="">
+<option disabled="" selected="" value="">Select your preferred day</option>
+<option value="3rd July (Friday)">3rd July (Friday)</option>
+<option value="4th July (Saturday)">4th July (Saturday)</option>
+<option value="5th July (Sunday)">5th July (Sunday)</option>
+<option value="All Days">All Days</option>
+<option value="Not Sure Yet">Not Sure Yet</option>
+</select>
+</div>
+<button type="submit">Get My Shopping Coupon</button>
+</form>
+</div>
+</section>
+<!-- TRUSTED PARTNERS -->
+<section class="partners">
+<p class="section-label">Our Trusted Partners</p>
+<h2 class="section-title">Exhibitions Hosted at India's Finest Hotels</h2>
+<p class="section-sub">Partnered with premium venues across the country</p>
+<div class="partners-rows">
+<!-- Row 1: Left to Right -->
+<div class="partners-carousel">
+<div class="partners-track partners-track--ltr">
+<img alt="Taj Hotels" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/7b1e48a27c5a99-partner-taj.webp"/>
+<img alt="Sarovar Hotels" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/b92630948f2581-partner-sarovar.webp"/>
+<img alt="Radisson Group" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/525fe51fa19cd1-partner-radisson-group.webp"/>
+<img alt="Radisson" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/bdb75baafaa757-partner-radisson.webp"/>
+<img alt="Hyatt Regency" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/e282ee42bceca3-partner-hyatt.webp"/>
+<img alt="Taj Hotels" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/7b1e48a27c5a99-partner-taj.webp"/>
+<img alt="Sarovar Hotels" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/b92630948f2581-partner-sarovar.webp"/>
+<img alt="Radisson Group" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/525fe51fa19cd1-partner-radisson-group.webp"/>
+<img alt="Radisson" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/bdb75baafaa757-partner-radisson.webp"/>
+<img alt="Hyatt Regency" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/e282ee42bceca3-partner-hyatt.webp"/>
+<img alt="Taj Hotels" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/7b1e48a27c5a99-partner-taj.webp"/>
+<img alt="Sarovar Hotels" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/b92630948f2581-partner-sarovar.webp"/>
+<img alt="Radisson Group" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/525fe51fa19cd1-partner-radisson-group.webp"/>
+<img alt="Radisson" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/bdb75baafaa757-partner-radisson.webp"/>
+<img alt="Hyatt Regency" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/e282ee42bceca3-partner-hyatt.webp"/>
+<img alt="Taj Hotels" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/7b1e48a27c5a99-partner-taj.webp"/>
+<img alt="Sarovar Hotels" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/b92630948f2581-partner-sarovar.webp"/>
+<img alt="Radisson Group" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/525fe51fa19cd1-partner-radisson-group.webp"/>
+<img alt="Radisson" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/bdb75baafaa757-partner-radisson.webp"/>
+<img alt="Hyatt Regency" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/e282ee42bceca3-partner-hyatt.webp"/>
+</div>
+</div>
+<!-- Row 2: Right to Left -->
+<div class="partners-carousel">
+<div class="partners-track partners-track--rtl">
+<img alt="Crowne Plaza" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/a1884c64a7f0ac-partner-crowne-plaza.webp"/>
+<img alt="Holiday Inn" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/c5707fa7de3635-partner-holiday-inn.webp"/>
+<img alt="Park Plaza" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/fbdcbe529378a0-partner-park-plaza.webp"/>
+<img alt="Ramada" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/2e8db3b283e109-partner-ramada.webp"/>
+<img alt="AEPC" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/46357f32846313-partner-aepc.webp"/>
+<img alt="Crowne Plaza" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/a1884c64a7f0ac-partner-crowne-plaza.webp"/>
+<img alt="Holiday Inn" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/c5707fa7de3635-partner-holiday-inn.webp"/>
+<img alt="Park Plaza" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/fbdcbe529378a0-partner-park-plaza.webp"/>
+<img alt="Ramada" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/2e8db3b283e109-partner-ramada.webp"/>
+<img alt="AEPC" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/46357f32846313-partner-aepc.webp"/>
+<img alt="Crowne Plaza" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/a1884c64a7f0ac-partner-crowne-plaza.webp"/>
+<img alt="Holiday Inn" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/c5707fa7de3635-partner-holiday-inn.webp"/>
+<img alt="Park Plaza" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/fbdcbe529378a0-partner-park-plaza.webp"/>
+<img alt="Ramada" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/2e8db3b283e109-partner-ramada.webp"/>
+<img alt="AEPC" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/46357f32846313-partner-aepc.webp"/>
+<img alt="Crowne Plaza" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/a1884c64a7f0ac-partner-crowne-plaza.webp"/>
+<img alt="Holiday Inn" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/c5707fa7de3635-partner-holiday-inn.webp"/>
+<img alt="Park Plaza" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/fbdcbe529378a0-partner-park-plaza.webp"/>
+<img alt="Ramada" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/2e8db3b283e109-partner-ramada.webp"/>
+<img alt="AEPC" class="partner-logo" src="../../../assets/sales.elitefashionbazaar.com/46357f32846313-partner-aepc.webp"/>
+</div>
+</div>
+</div>
+</section>
+<!-- SOCIAL PROOF -->
+<section class="social-proof">
+<p class="section-label">Loved by Families Across India</p>
+<h2 class="section-title">10 Million+ Happy Shoppers</h2>
+<div class="proof-stats">
+<div class="proof-stat">
+<h3>90%</h3>
+<p>Max Discount</p>
+</div>
+<div class="proof-stat">
+<h3>100+</h3>
+<p>Top Brands</p>
+</div>
+<div class="proof-stat">
+<h3>10M+</h3>
+<p>Happy Shoppers</p>
+</div>
+<div class="proof-stat">
+<h3>10+</h3>
+<p>Years of Trust</p>
+</div>
+</div>
+</section>
+<!-- VIDEO SECTION -->
+<section class="video-section">
+<p class="section-label">See It In Action</p>
+<h2 class="section-title">Exhibition Highlights</h2>
+<p class="section-sub">A glimpse into the shopping experience</p>
+<div class="video-grid">
+<div class="video-item" onclick="toggleVideo(this)">
+<video loop="" muted="" playsinline="" src="../../../assets/sales.elitefashionbazaar.com/d500256a434167-video1.mp4"></video>
+<div class="video-play-btn"><svg viewbox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg></div>
+</div>
+<div class="video-item" onclick="toggleVideo(this)">
+<video loop="" muted="" playsinline="" src="../../../assets/sales.elitefashionbazaar.com/b07111e35ee9c1-video2.mp4"></video>
+<div class="video-play-btn"><svg viewbox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg></div>
+</div>
+<div class="video-item" onclick="toggleVideo(this)">
+<video loop="" muted="" playsinline="" src="../../../assets/sales.elitefashionbazaar.com/6ff86725d6cce3-video3.mp4"></video>
+<div class="video-play-btn"><svg viewbox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg></div>
+</div>
+<div class="video-item" onclick="toggleVideo(this)">
+<video loop="" muted="" playsinline="" src="../../../assets/sales.elitefashionbazaar.com/3abb31269f6ab1-video4.mp4"></video>
+<div class="video-play-btn"><svg viewbox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg></div>
+</div>
+</div>
+</section>
+<!-- GALLERY -->
+<section class="gallery">
+<p class="section-label">Inside Elite Fashion Bazaar</p>
+<h2 class="section-title">Real Families. Real Brands. Real Savings.</h2>
+<p class="section-sub">Glimpses from our previous exhibitions</p>
+<div class="gallery-grid">
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/4ab6db3cb56925-Image-1-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/4b82b5c5dbfeee-Image-2-1-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/7faabe408dd0f8-Image-4-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/b6a234b26a1aa8-Image-5-1-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/0576bb14c75ae2-Image-7-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/39c0fdca44f2cb-Image-8-1-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/c2718319a771a1-Image-9-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/e43b2b7e5c40aa-Image10-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/10c2f0df1ed045-Image-11-1-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/3bb16d697b26cf-Image-12-1-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/dd70474b62373d-Image-13-1-1.webp"/></div>
+<div class="gallery-item"><img alt="Exhibition" src="../../../assets/sales.elitefashionbazaar.com/4ab6db3cb56925-Image-1-1.webp"/></div>
+</div>
+</section>
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+<p class="section-label">What Our Happy Customers Say</p>
+<h2 class="section-title">Real Experiences from Families Who Trust Us</h2>
+<p class="section-sub">Hear from our shoppers</p>
+<div class="test-carousel-wrap">
+<div class="test-carousel">
+<div class="test-card">
+<div class="test-stars">★★★★★</div>
+<p>"Absolutely love the variety and discounts! Found premium brands at unbelievable prices. Best shopping experience ever."</p>
+<div class="name">Priya</div>
+</div>
+<div class="test-card">
+<div class="test-stars">★★★★★</div>
+<p>"Good collection, this is my second time visiting here and I love to do shopping. The brands are genuine and discounts are real."</p>
+<div class="name">Neha &amp; Rahul</div>
+</div>
+<div class="test-card">
+<div class="test-stars">★★★★★</div>
+<p>"A fashion paradise! I got stylish outfits at up to 90% off. The collection changes every day so there's always something new."</p>
+<div class="name">Ananya</div>
+</div>
+<div class="test-card">
+<div class="test-stars">★★★★★</div>
+<p>"The best shopping experience! From trendy outfits to accessories, everything was available under one roof at amazing prices."</p>
+<div class="name">Vikram &amp; Sneha</div>
+</div>
+<!-- Duplicate for seamless loop -->
+<div class="test-card">
+<div class="test-stars">★★★★★</div>
+<p>"Absolutely love the variety and discounts! Found premium brands at unbelievable prices. Best shopping experience ever."</p>
+<div class="name">Priya</div>
+</div>
+<div class="test-card">
+<div class="test-stars">★★★★★</div>
+<p>"Good collection, this is my second time visiting here and I love to do shopping. The brands are genuine and discounts are real."</p>
+<div class="name">Neha &amp; Rahul</div>
+</div>
+<div class="test-card">
+<div class="test-stars">★★★★★</div>
+<p>"A fashion paradise! I got stylish outfits at up to 90% off. The collection changes every day so there's always something new."</p>
+<div class="name">Ananya</div>
+</div>
+<div class="test-card">
+<div class="test-stars">★★★★★</div>
+<p>"The best shopping experience! From trendy outfits to accessories, everything was available under one roof at amazing prices."</p>
+<div class="name">Vikram &amp; Sneha</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+<a class="logo" href="#"><img alt="Elite Fashion Bazaar" class="logo-img" src="../../../assets/sales.elitefashionbazaar.com/9b1473e35e037a-EFB-Logo.webp"/></a>
+<p>© 2026 Elite Fashion Bazaar. All rights reserved.</p>
+<div class="efb-entity-footer" style="max-width:1100px;margin:0 auto;padding:24px 20px;text-align:center;font-size:13px;line-height:1.8;overflow-wrap:anywhere"><p style="margin:0 0 6px">elitefashionbazaar.com is owned and operated by SHIVA EXPORTS HOUSE (Proprietorship).</p>
+<p style="margin:0 0 6px">GSTIN: 06ABAPA7904N2ZQ</p>
+<p style="margin:0 0 6px">Registered address: Veer Nagar, Sanoli Road, Ward No. 12, Veer Nagar, Bapoli, Panipat, Haryana 132104, India</p>
+<p style="margin:0 0 6px">Email: hritik@elitefashionbazaar.com | WhatsApp: +91 6006810125</p>
+<nav aria-label="Legal and business information"><a href="https://elitefashionbazaar.com/privacy-policy/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:5px 2px">Privacy Policy</a> | <a href="https://elitefashionbazaar.com/disclaimer/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:5px 2px">Disclaimer</a> | <a href="https://elitefashionbazaar.com/about/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:5px 2px">About</a> | <a href="https://elitefashionbazaar.com/contact/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:5px 2px">Contact</a></nav>
+<p style="margin:0 0 6px">© 2026 SHIVA EXPORTS HOUSE. All rights reserved. "Elite Fashion Bazaar" is a brand of SHIVA EXPORTS HOUSE.</p></div>
+</footer>
+<!-- STICKY BOTTOM BAR -->
+<div class="sticky-bottom">
+<a href="#" onclick="openForm(); return false;">Get Shopping Coupon</a>
+</div>
+<!-- FORM POPUP -->
+<div class="form-overlay" id="formPopup">
+<div class="form-popup-card">
+<button class="form-popup-close" onclick="closeForm()">×</button>
+<h2>Extra Flat <span class="highlight">₹500 Discount</span></h2>
+<p class="form-popup-sub">Submit your details and get your discount coupon</p>
+<form action="#" id="popupForm">
+<div class="form-group">
+<label>Full Name</label>
+<input name="name" placeholder="Enter your full name" required="" type="text"/>
+</div>
+<div class="form-group">
+<label>Phone Number</label>
+<input name="phone" placeholder="Enter your phone number" required="" type="tel"/>
+</div>
+<div class="form-group">
+<label>Email Address</label>
+<input name="email" placeholder="Enter your email" required="" type="email"/>
+</div>
+<div class="form-group">
+<label>When are you planning to visit?</label>
+<select name="visit" required="">
+<option disabled="" selected="" value="">Select your preferred day</option>
+<option value="3rd July (Friday)">3rd July (Friday)</option>
+<option value="4th July (Saturday)">4th July (Saturday)</option>
+<option value="5th July (Sunday)">5th July (Sunday)</option>
+<option value="All Days">All Days</option>
+<option value="Not Sure Yet">Not Sure Yet</option>
+</select>
+</div>
+<button type="submit">Get My Shopping Coupon</button>
+</form>
+</div>
+</div>
+<!-- WHATSAPP FLOAT -->
+<script>
+        function openForm() {
+            document.getElementById('formPopup').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeForm() {
+            document.getElementById('formPopup').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('formPopup').addEventListener('click', function(e) {
+            if (e.target === this) closeForm();
+        });
+
+        document.getElementById('couponForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var code = 'ELITE' + Math.random().toString(36).substring(2, 8).toUpperCase();
+            window.location.href = 'thank-you.html?coupon=' + code;
+        });
+
+        document.getElementById('popupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var code = 'ELITE' + Math.random().toString(36).substring(2, 8).toUpperCase();
+            window.location.href = 'thank-you.html?coupon=' + code;
+        });
+
+        // Video toggle play/pause
+        function toggleVideo(item) {
+            var video = item.querySelector('video');
+            if (video.paused) {
+                video.play();
+                item.classList.add('playing');
+            } else {
+                video.pause();
+                item.classList.remove('playing');
+            }
+        }
+
+    </script>
+</body>
+</html>
