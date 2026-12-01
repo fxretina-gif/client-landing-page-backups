@@ -2,7 +2,7 @@
   "snapshot_date": "2026-12-01",
   "page_count": 204,
   "client_count": 39,
-  "asset_count": 3574,
+  "asset_count": 3738,
   "pages": [
     {
       "client": "age-minus",
@@ -834,7 +834,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 5,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 0,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "fx-retina",
@@ -1008,7 +1018,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 7,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 8,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 4,
+        "popup_triggers": 33,
+        "popup_templates": 3,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "genesis",
@@ -1020,7 +1040,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0,
-      "provider": "Client hosting"
+      "provider": "Client hosting",
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 14,
+        "counters": 3,
+        "popup_triggers": 1,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "genesis",
@@ -1056,7 +1086,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 3,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 1,
+        "counters": 4,
+        "popup_triggers": 29,
+        "popup_templates": 3,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "genesis",
@@ -1101,7 +1141,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 3,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 27,
+        "popup_templates": 2,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "genesis",
@@ -1260,7 +1310,19 @@
       "original": "https://appointment.maxillofacialsurgeryindia.com/",
       "source": "live",
       "state": "active",
-      "external_asset_count": 2
+      "external_asset_count": 2,
+      "wordpress_preview": {
+        "lazy_images": 31,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 3,
+        "popup_triggers": 24,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [
+          "54"
+        ],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "naturals-salon",
@@ -1601,7 +1663,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 2,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 32,
+        "styles": 34,
+        "revealed": 3,
+        "counters": 8,
+        "popup_triggers": 10,
+        "popup_templates": 2,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "realtooth",
@@ -1613,7 +1685,19 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 3,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 38,
+        "styles": 30,
+        "revealed": 0,
+        "counters": 8,
+        "popup_triggers": 16,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [
+          "1582"
+        ],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "realtooth",
@@ -1625,7 +1709,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 3,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 24,
+        "styles": 35,
+        "revealed": 2,
+        "counters": 4,
+        "popup_triggers": 22,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "realtooth",
@@ -1637,7 +1731,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 1,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 22,
+        "styles": 38,
+        "revealed": 9,
+        "counters": 4,
+        "popup_triggers": 21,
+        "popup_templates": 2,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "realtooth",
@@ -1660,7 +1764,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 1,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 31,
+        "styles": 32,
+        "revealed": 0,
+        "counters": 8,
+        "popup_triggers": 25,
+        "popup_templates": 2,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "realtooth",
@@ -1672,7 +1786,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 2,
-      "provider": "Hostinger"
+      "provider": "Hostinger",
+      "wordpress_preview": {
+        "lazy_images": 33,
+        "styles": 28,
+        "revealed": 12,
+        "counters": 0,
+        "popup_triggers": 5,
+        "popup_templates": 2,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "realtooth",
@@ -1951,7 +2075,17 @@
       "original": "https://valentia.in/",
       "source": "live",
       "state": "active",
-      "external_asset_count": 4
+      "external_asset_count": 4,
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 160,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "vedasmantra",
@@ -2052,7 +2186,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 2,
-      "provider": "Client hosting"
+      "provider": "Client hosting",
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 15,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "visual-grammar",
@@ -2064,7 +2208,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0,
-      "provider": "Client hosting"
+      "provider": "Client hosting",
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 0,
+        "popup_templates": 0,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "visual-grammar",
@@ -2076,7 +2230,17 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0,
-      "provider": "Client hosting"
+      "provider": "Client hosting",
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 0,
+        "popup_templates": 0,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "wappie",
@@ -2111,7 +2275,17 @@
       "original": "https://contact.wappie.in/bulk-sms-platform-businesses/",
       "source": "live",
       "state": "active",
-      "external_asset_count": 3
+      "external_asset_count": 3,
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 3,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "wappie",
@@ -2146,7 +2320,17 @@
       "original": "https://contact.wappie.in/otp-sms-api/",
       "source": "live",
       "state": "active",
-      "external_asset_count": 0
+      "external_asset_count": 0,
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 6,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "wappie",
@@ -2157,7 +2341,17 @@
       "original": "https://contact.wappie.in/rcs-service/",
       "source": "live",
       "state": "active",
-      "external_asset_count": 0
+      "external_asset_count": 0,
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 4,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "wappie",
@@ -2270,7 +2464,17 @@
       "original": "https://contact.wappie.in/whatsapp-business-api-old/",
       "source": "live",
       "state": "active",
-      "external_asset_count": 0
+      "external_asset_count": 0,
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 2,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "wappie",
@@ -2281,7 +2485,17 @@
       "original": "https://contact.wappie.in/whatsapp-businesses-api/",
       "source": "live",
       "state": "active",
-      "external_asset_count": 0
+      "external_asset_count": 0,
+      "wordpress_preview": {
+        "lazy_images": 0,
+        "styles": 0,
+        "revealed": 0,
+        "counters": 0,
+        "popup_triggers": 14,
+        "popup_templates": 1,
+        "unsupported_popup_ids": [],
+        "unavailable_media": 0
+      }
     },
     {
       "client": "white-coat-atelier",

@@ -2,6 +2,8 @@
     "use strict";
 
     function showTestResult() {
+        const host = document.querySelector("dialog[open]") || document.body;
+        if (!host) return;
         let status = document.getElementById("backup-form-test-result");
         if (!status) {
             status = document.createElement("div");
@@ -21,8 +23,8 @@
                 font: "15px/1.45 system-ui, sans-serif",
                 boxShadow: "0 4px 18px rgba(0, 0, 0, .25)"
             });
-            document.body.append(status);
         }
+        if (status.parentNode !== host) host.append(status);
         status.textContent = "Form test passed. No data was sent.";
     }
 

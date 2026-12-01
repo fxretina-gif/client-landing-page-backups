@@ -18,3 +18,7 @@ Client and page names use lowercase words separated by hyphens. The directory la
 ## Restoring or editing
 
 These are static frontend snapshots. Form previews check the fields and simulate a successful submission in the browser. They do not send or store entries. For an end-to-end test of the original integration, use the intended host and its test endpoint. The snapshots omit credentials, lead records, databases, and backend handlers. Restore any required production integrations through the original hosting account. A page with a nonzero external asset count still references media or styles at its original public host. The public project path uses relative file links; preserve the referenced assets when moving a page.
+
+### WordPress previews
+
+The WordPress copies include their captured styling, images, and Elementor popup markup. Where the original HTML contains a popup, the preview opens the same form in a browser dialog and the test still does not send any lead data. A popup that was absent from the original HTML links back to the original page. PHP, WordPress database content, and plugin features that call the WordPress server require the original hosting environment.
