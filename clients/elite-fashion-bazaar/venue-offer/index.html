@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta content="default-src 'self'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; worker-src 'self' blob:" http-equiv="Content-Security-Policy"/><meta content="noindex, nofollow" name="robots"/><script src="../../../preview-form-test.js"></script>
+<meta charset="utf-8"/>
+<title>Elite Fashion Bazaar</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../../../assets/fonts.googleapis.com/542c204e0c4bad-css2.css" rel="stylesheet"/>
+<link href="../../../assets/cdn.jsdelivr.net/39bc4941d9618a-swiper-bundle.min.css" rel="stylesheet"/>
+<link href="../../../assets/cdnjs.cloudflare.com/d51a5571b98606-all.min.css" rel="stylesheet"/>
+<!-- oogle Tag Manager -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'about:blank'+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KNW6B8J6');
+</script>
+<!-- End Google Tag Manager -->
+<style>
+/* ========== MAIN STYLES ========== */
+body { margin:0; font-family:'Roboto', sans-serif; background:#fff; color:#111; line-height:1.6; padding-bottom:90px; }
+h1,h2,h3 { text-align:center; margin:15px 0; font-weight:700; }
+
+/* HERO */
+.hero { text-align:center; padding:20px 10px 25px; }
+.hero img.logo { height:80px; margin-bottom:8px; }
+
+/* EXTRA OFFER */
+.extra-offer {
+  font-size:50px;
+  font-weight:700;
+  font-family:'Fraunces', serif;
+  text-align:center;
+  color:#111;
+}
+@media(max-width:600px){
+  .extra-offer {
+    font-size:45px;
+    font-weight:600;
+    line-height:1.3;
+  }
+}
+
+/* SUB OFFER */
+.sub-offer {
+  font-size:40px;
+  line-height:1.2em;
+  font-family:'Roboto', sans-serif;
+  text-align:center;
+  margin:15px 0;
+  font-weight:400;
+  color:#DC1A1A;
+}
+.sub-offer i {
+  display:block;
+  margin-bottom:8px;
+  color:#DC1A1A;
+  font-size:30px;
+  animation:bounce 1.5s infinite;
+}
+@keyframes bounce {
+0%,100% { transform:translateY(0); }
+  50% { transform:translateY(-8px); }
+}
+@media(max-width:600px){
+  .sub-offer {
+    font-size:32px !important;
+    font-weight:700 !important;
+    letter-spacing:0.5px;
+    line-height:1.3;
+  }
+}
+
+@keyframes pulseFTS {
+  0% { transform:scale(1); }
+  50% { transform:scale(1.08); }
+  100% { transform:scale(1); }
+}
+
+/* VENUE SECTION */
+.venue { margin-top:25px; text-align:center; }
+.venue h2 {
+  font-size:32px; font-weight:700; color:#000;
+  display:flex; align-items:center; justify-content:center; gap:8px;
+}
+.venue h2::before { content:"📍"; font-size:28px; }
+.venue img.event-image {
+  width:100%; max-width:450px; height:auto; margin:10px auto 0;
+  display:block; border-radius:8px;
+}
+.venue p { font-size:20px; font-weight:600; line-height:1.4em; margin:12px 0 0; }
+
+/* EVENT DATETIME */
+.event-datetime { text-align:center; margin-top:20px; }
+.event-datetime .calendar-icon { font-size:38px; color:#e63900; margin-bottom:10px; }
+.event-datetime .date-text, .event-datetime .time-text {
+  font-size:22px; font-weight:700; color:#000;
+}
+.event-datetime .time-text i { color:#e63900; margin:0 6px; }
+/* Venue name — must stay on ONE line on mobile */
+.event-datetime .venue-name {
+  font-size:26px;
+  white-space:nowrap;
+  display:inline-block;
+}
+@media(max-width:600px){
+  .event-datetime .venue-name { font-size:min(26px, 5.8vw); }
+}
+
+/* FORM SECTION */
+.form-section { background:#000000; padding:15px 15px; text-align:center; }
+.form-heading { font-size:2.2rem; line-height:1.2; padding-bottom:20px; font-weight:700; color:#fff; margin-bottom:0; }
+.form-sub {
+  font-size:2.2rem; font-weight:700; color:#fff; animation:pulseText 1.5s infinite; margin-bottom:20px;
+}
+@keyframes pulseText { 0%{transform:scale(1);}50%{transform:scale(1.1);}100%{transform:scale(1);} }
+form { max-width:450px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+form input { padding:14px; font-size:16px; border:1px solid #ccc; border-radius:6px; width:92%; }
+form button {
+  background:#de1a1a; color:#fff; padding:16px; font-size:18px; font-weight:bold;
+  border:none; border-radius:6px; cursor:pointer; width:100%;
+}
+form button:hover { background:#256428; }
+
+/* GALLERY */
+.container { margin:0 auto; background:#fff; overflow:hidden; }
+.swiper { width:100%; max-width:1100px; margin:0 auto; background:transparent; }
+.swiper-slide img { width:100%; object-fit:cover; border:1px solid #FF9000; border-radius:6px; }
+
+/* VIDEO GRID */
+.videos { display:grid; gap:10px; padding:15px; margin:0 150px; }
+.video-wrapper { position:relative; width:100%; aspect-ratio:9/16; }
+.video-wrapper iframe { width:100%; height:100%; border:0; border-radius:8px; position:absolute; }
+@media(min-width:992px){ .videos{grid-template-columns:repeat(4,1fr);} }
+@media(max-width:991px){ .videos{grid-template-columns:repeat(2,1fr); margin:0 50px;} }
+@media(max-width:600px){ .videos{grid-template-columns:repeat(2,1fr); margin:0;} }
+
+/* T&C */
+.tc { padding:25px 15px; background:#fafafa; }
+.tc-grid { display:grid; grid-template-columns:1fr 1fr; gap:25px; max-width:1100px; margin:auto; }
+.tc-item { font-size:1rem; border-bottom:1px solid #ccc; padding-bottom:10px; }
+.tc-item strong { display:block; margin-bottom:5px; font-weight:700; }
+@media(max-width:768px){ .tc-grid{grid-template-columns:1fr;} }
+
+/* STICKY CTA */
+.sticky-cta {
+  display:none; position:fixed; bottom:15px; left:50%; transform:translateX(-50%);
+  background:linear-gradient(45deg,#2ecc71,#27ae60); color:#fff; padding:14px 22px;
+  border-radius:40px; font-size:17px; font-weight:bold; text-decoration:none;
+  box-shadow:0 4px 12px rgba(0,0,0,0.3); animation:pulse 1.5s infinite;
+  z-index:1000;
+}
+.sticky-cta i { margin-right:8px; }
+@media(max-width:768px){ .sticky-cta{display:block;} }
+</style>
+<!-- Additional Meta Pixel -->
+
+<!-- End Additional Meta Pixel -->
+</head>
+<body>
+
+<!-- Google Tag Manager (noscript) -->
+
+<!-- HERO -->
+<div class="hero">
+<img alt="Logo" class="logo" src="../../../assets/sales.elitefashionbazaar.com/2e20c33189bcfc-Elite-Fashion-logo.webp"/>
+<div class="extra-offer">EXTRA FLAT ₹500* OFF</div>
+<div class="sub-offer">
+<i class="fa-solid fa-gift"></i>
+     Gurgaon's Biggest <br/> Monsoon Sale
+  </div>
+<div class="event-datetime">
+<div class="date-text"><strong>Date:</strong> 18th, 19th, and 20th September <br/> (Friday, Saturday, and Sunday)</div><br/>
+<div class="date-text" style="font-weight: 400; font-size: 23px;"><strong>Venue:</strong><br/><span class="venue-name"><b style="color:red;"> The Bristol Hotel, Gurgaon </b></span><br/>
+<div class="date-text" style="font-weight: 400; font-size: 19px;"><b style="color:#27ae60;"> Entry Is Absolutely Free </b></div>
+</div>
+</div>
+</div>
+<!-- FORM -->
+<div class="form-section" id="coupon-form">
+<div class="form-heading">Get a coupon Code of ₹500 On Pre Register</div>
+<form action="#" method="POST">
+<input name="name" placeholder="Enter Your Name" required="" type="text"/>
+<input name="phone" placeholder="Enter WhatsApp Number" required="" type="tel"/>
+<input name="email" placeholder="Enter Your Email ID" required="" type="email"/>
+<button type="submit">Get My Coupon</button>
+</form>
+</div>
+<!-- GALLERY -->
+<div class="container">
+<h2 class="section-heading">Unfiltered Photos From Real Shoppers</h2>
+<div class="swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/e5cbf0c832fe4e-Image-1-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/6c58310abfccdd-Image-2-1-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/02c7073a625084-Image-4-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/5aefbabbf37998-Image-5-1-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/987593d5172f4a-Image-7-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/37a2cfa987a0b6-Image-8-1-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/8be98eb2aedde3-Image-9-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/2ee16d3e1831b7-Image10-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/65d81949b972c0-Image-11-1-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/ccb15ee6b88061-Image-13-1-1.webp"/></div>
+<div class="swiper-slide"><img alt="" src="../../../assets/sales.elitefashionbazaar.com/8be29b37d36754-Image-12-1-1.webp"/></div>
+</div>
+<div class="swiper-pagination"></div>
+</div>
+</div>
+<!-- VIDEOS -->
+<div class="container">
+<h2 class="section-heading">Hear Directly From Our Happy Shoppers</h2>
+<div class="videos">
+<div class="video-wrapper"></div>
+<div class="video-wrapper"></div>
+<div class="video-wrapper"></div>
+<div class="video-wrapper"></div>
+</div>
+</div>
+<!-- T&C -->
+<div class="tc">
+<h2 class="section-heading">T&amp;C (Terms and Conditions)*</h2>
+<div class="tc-grid">
+<div class="tc-item"><strong>Discount Distribution:</strong> You will receive a discount coupon via your registered email or phone number upon successful registration.</div>
+<div class="tc-item"><strong>Organization's Right:</strong> The company reserves the right to modify or discontinue the discount coupon scheme at any time without prior notice.</div>
+<div class="tc-item"><strong>Provide Correct Information:</strong> You must provide accurate information during registration. Duplicate or incorrect details will void the discount.</div>
+<div class="tc-item"><strong>Using Your Coupon:</strong> You must present the coupon to our representative at the payment counter between 10:00 AM to 09:00 PM on event days during your final billing.</div>
+<div class="tc-item"><strong>Minimum Purchase Requirement:</strong> The discount applies only to purchases exceeding ₹10,000. This coupon is valid for one-time use only.</div>
+<div class="tc-item"><strong>Product Applicability:</strong> Valid on all Elite Fashion Bazaar products during exhibition hours (10:00 AM – 09:00 PM).</div>
+<div class="tc-item"><strong>Non-Combinality:</strong> The coupon cannot be combined with any other promotions or offers.</div>
+<div class="tc-item"><strong>Bill Payment:</strong> Discount applies only to the final bill amount before taxes.</div>
+<div class="tc-item"><strong>Customer Service:</strong> For any inquiries regarding the discount coupon, contact customer service through Instagram.</div>
+<div class="tc-item"><strong>Validity:</strong> Coupon valid only for the specific exhibition dates mentioned.</div>
+</div>
+</div>
+<!-- STICKY CTA -->
+<a class="sticky-cta" href="#coupon-form"><i class="fa-solid fa-ticket"></i> Get My Coupon</a>
+<!-- JS -->
+<script src="../../../assets/cdn.jsdelivr.net/13cf11a4182d0b-swiper-bundle.min.js"></script>
+<script>
+const swiper = new Swiper('.swiper', {
+  slidesPerView: 3,
+  spaceBetween: 15,
+  loop: true,
+  autoplay: { delay: 2500, disableOnInteraction: false },
+  pagination: { el: '.swiper-pagination', clickable: true },
+  breakpoints: { 0:{slidesPerView:1}, 600:{slidesPerView:2}, 992:{slidesPerView:4} }
+});
+</script>
+<footer style="background:#17211b;color:#fbf9f0"><div class="efb-entity-footer" style="max-width:1100px;margin:0 auto;padding:24px 20px;text-align:center;font-size:13px;line-height:1.8;overflow-wrap:anywhere"><p style="margin:0 0 6px">elitefashionbazaar.com is owned and operated by SHIVA EXPORTS HOUSE (Proprietorship).</p>
+<p style="margin:0 0 6px">GSTIN: 06ABAPA7904N2ZQ</p>
+<p style="margin:0 0 6px">Registered address: Veer Nagar, Sanoli Road, Ward No. 12, Veer Nagar, Bapoli, Panipat, Haryana 132104, India</p>
+<p style="margin:0 0 6px">Email: hritik@elitefashionbazaar.com | WhatsApp: +91 6006810125</p>
+<nav aria-label="Legal and business information"><a href="https://elitefashionbazaar.com/privacy-policy/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:5px 2px">Privacy Policy</a> | <a href="https://elitefashionbazaar.com/disclaimer/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:5px 2px">Disclaimer</a> | <a href="https://elitefashionbazaar.com/about/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:5px 2px">About</a> | <a href="https://elitefashionbazaar.com/contact/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:5px 2px">Contact</a></nav>
+<p style="margin:0 0 6px">© 2026 SHIVA EXPORTS HOUSE. All rights reserved. "Elite Fashion Bazaar" is a brand of SHIVA EXPORTS HOUSE.</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta content="default-src 'self'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; worker-src 'self' blob:" http-equiv="Content-Security-Policy"/><meta content="noindex, nofollow" name="robots"/><script src="../../../preview-form-test.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>O3 Physio Clinic | Dr. Amit Jangir — Physiotherapy &amp; Chiropractic, Dadar West Mumbai</title>
+<meta content="Personalised physiotherapy &amp; chiropractic care by Dr. Amit Jangir, BPT. 5000+ patients treated, 8+ years experience, 4.9★ Google rating. Book your consultation in Dadar West, Mumbai." name="description"/>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'about:blank'+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WR3F9MFL');</script>
+<!-- End Google Tag Manager -->
+<style>
+/* =====================================================
+   PASTE OF assets/design-system.css — theme tokens set
+   to O3 Physio Clinic brand colours (green + blue)
+===================================================== */
+/* ============================================================
+   FX LANDING — LOCKED DESIGN SYSTEM (house style)
+   Reuse this VERBATIM in every landing page (inline it inside <style>).
+   Do NOT re-author layout, components, spacing, shadows or type.
+
+   The ONLY things you may change per client are the THEME tokens in
+   :root marked below (brand colours). Everything else stays fixed so
+   every page comes out as the same studio quality.
+   ============================================================ */
+
+/* ===================== RESET & TOKENS ===================== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  /* ===== THEME — CHANGE THESE PER CLIENT (values only, keep the names) ===== */
+  --deep:#053349;     /* primary dark (headers, hero bg, footer) — deep O3 blue */
+  --deep2:#036899;    /* primary mid */
+  --teal:#00AAE7;     /* primary brand accent (eyebrows, icons, links) — O3 blue */
+  --aqua:#5BC8F2;     /* light brand accent */
+  --gold:#72D03E;     /* main CTA button — O3 green */
+  --gold-d:#57AC2C;   /* main CTA button (gradient end) */
+  --coral:#ff5a5f;    /* sale / ribbon accent */
+  --sand:#F0FAEB;     /* warm section tint — soft green */
+  --mist:#EAF8FD;     /* cool section tint — soft blue */
+  /* ===== LOCKED — do NOT change (house style: keeps every page consistent) ===== */
+  --ink:#0c2a33; --ink-soft:#3a5860; --line:#e3eef0; --white:#fff;
+  --green:#1aa979; --green-d:#138a62;          /* WhatsApp/success — keep green */
+  --r:16px; --r-lg:24px;
+  --shadow:0 10px 30px -12px rgba(10,61,77,.25);
+  --shadow-lg:0 24px 60px -20px rgba(10,61,77,.35);
+  --wrap:1140px;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);color:var(--ink);background:var(--white);line-height:1.6;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;font-weight:800}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+section{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--aqua);border-radius:2px}
+.h-sec{font-size:clamp(1.7rem,4.4vw,2.7rem);color:var(--deep)}
+.sub-sec{color:var(--ink-soft);font-size:1.05rem;max-width:620px;margin:14px auto 0}
+.center{text-align:center}
+.pad{padding:clamp(56px,8vw,96px) 0}
+
+/* ===================== BUTTONS ===================== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:1rem;
+  padding:15px 26px;border-radius:999px;transition:transform .15s ease,box-shadow .2s ease,background .2s;white-space:nowrap}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#3a2200;box-shadow:0 12px 26px -10px rgba(240,135,18,.7)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 18px 32px -10px rgba(240,135,18,.75)}
+.btn-green{background:linear-gradient(135deg,#26c281,var(--green-d));color:#fff;box-shadow:0 12px 26px -10px rgba(19,138,98,.6)}
+.btn-green:hover{transform:translateY(-2px)}
+.btn-white{background:#fff;color:var(--deep);box-shadow:var(--shadow)}
+.btn-white:hover{transform:translateY(-2px)}
+.btn-block{width:100%}
+.btn-lg{padding:18px 30px;font-size:1.08rem}
+.pulse{animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,158,44,.55)}70%{box-shadow:0 0 0 16px rgba(255,158,44,0)}100%{box-shadow:0 0 0 0 rgba(255,158,44,0)}}
+
+/* ===================== TOP UTILITY BAR ===================== */
+.topbar{background:var(--deep);color:#cdeef2;font-size:.82rem;font-weight:600}
+.topbar .wrap{display:flex;align-items:center;justify-content:center;gap:8px;padding:7px 20px;text-align:center}
+.topbar b{color:#fff}
+.topbar .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(255,158,44,.25);flex:none}
+
+/* ===================== HEADER ===================== */
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--deep);font-size:1.05rem;letter-spacing:-.02em}
+.brand .logo{width:42px;height:42px;flex:none}
+.brand .logo-img{height:38px;width:auto;flex:none;display:block}
+footer .brand .logo-img{height:34px}
+.brand small{display:block;font-size:.62rem;font-weight:700;letter-spacing:.14em;color:var(--teal);text-transform:uppercase}
+.nav-cta{display:flex;align-items:center;gap:10px}
+.icon-btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.92rem;padding:10px 16px;border-radius:999px}
+.icon-btn svg{width:18px;height:18px}
+.call-btn{color:var(--deep);border:1.5px solid var(--line);background:#fff}
+.call-btn:hover{border-color:var(--teal)}
+.wa-btn{background:linear-gradient(135deg,#26c281,var(--green-d));color:#fff}
+.nav .call-txt{display:none}
+@media(min-width:560px){.nav .call-txt{display:inline}}
+
+/* ===================== HERO ===================== */
+.hero{position:relative;background:linear-gradient(160deg,#0a3d4d 0%,#0e5566 45%,#0e7c86 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(1200px 500px at 80% -10%,rgba(31,182,201,.35),transparent 60%),
+  radial-gradient(900px 500px at -10% 110%,rgba(26,169,121,.3),transparent 55%);pointer-events:none}
+.rain{position:absolute;inset:0;overflow:hidden;opacity:.5;pointer-events:none;z-index:0}
+.rain i{position:absolute;top:-20%;width:1.5px;height:90px;background:linear-gradient(transparent,rgba(190,235,242,.65));animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(140vh)}}
+.hero-grid{position:relative;z-index:2;display:grid;gap:36px;padding:clamp(38px,6vw,64px) 0 clamp(48px,7vw,80px);grid-template-columns:1fr}
+@media(max-width:680px){.hero-grid{padding-top:36px !important;padding-bottom:40px !important}}
+@media(min-width:940px){.hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}}
+.offer-badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,158,44,.16);border:1px solid rgba(255,158,44,.5);color:#ffd9a3;font-weight:800;font-size:.8rem;letter-spacing:.06em;padding:8px 15px;border-radius:999px;text-transform:uppercase}
+.offer-badge .b{background:var(--gold);color:#3a2200;padding:2px 8px;border-radius:999px;font-size:.74rem}
+.hero h1{font-size:clamp(2.1rem,5.6vw,3.5rem);margin:18px 0 0;color:#fff}
+.hero h1 .hl{position:relative;white-space:nowrap;color:#ffd9a3}
+.hero .lede{font-size:clamp(1.02rem,2.4vw,1.2rem);color:#d4eef2;margin-top:16px;max-width:560px}
+.hero-points{list-style:none;display:grid;gap:11px;margin-top:22px;max-width:540px}
+.hero-points li{display:flex;align-items:center;gap:11px;font-weight:600;color:#eafaff;font-size:.98rem}
+.hero-points .tick{width:24px;height:24px;flex:none;border-radius:50%;background:rgba(38,194,129,.25);display:grid;place-items:center}
+.hero-points .tick svg{width:13px;height:13px}
+.hero-trust{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:26px}
+.stars{display:inline-flex;gap:2px}
+.stars svg{width:17px;height:17px}
+.hero-trust .ti{display:flex;flex-direction:column;font-size:.82rem;color:#bfe6ec}
+.hero-trust .ti b{color:#fff;font-size:1.05rem;font-weight:800;letter-spacing:-.01em}
+.hero-trust .vl{width:1px;height:34px;background:rgba(255,255,255,.2)}
+
+/* ===================== LEAD FORM CARD ===================== */
+.lead-card{background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:24px 22px 22px;box-shadow:var(--shadow-lg);position:relative}
+.lead-card .ribbon{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--coral),#e0353a);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.05em;padding:6px 14px;border-radius:999px;text-transform:uppercase;box-shadow:0 8px 18px -8px rgba(224,53,58,.7)}
+.lead-card h3{font-size:1.32rem;color:var(--deep);margin-top:6px}
+.lead-card .lc-sub{font-size:.9rem;color:var(--ink-soft);margin:5px 0 16px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:.78rem;font-weight:700;color:var(--ink-soft);margin-bottom:5px}
+.field .req{color:var(--coral)}
+.input{width:100%;padding:13px 14px;border:1.5px solid var(--teal);border-radius:12px;font-size:1rem;font-family:inherit;color:var(--ink);background:#fff;box-shadow:0 0 8px rgba(0,170,231,.2);transition:border .15s,box-shadow .15s}
+.input::placeholder{color:#9fb3b8}
+.input:focus{outline:0;border-color:var(--aqua);box-shadow:0 0 12px rgba(0,170,231,.4);background:#fff}
+input[type=date].input{cursor:pointer;position:relative}
+input[type=date].input::-webkit-calendar-picker-indicator{cursor:pointer;opacity:.6}
+textarea.input{resize:vertical;min-height:62px}
+.phone-wrap{display:flex;align-items:stretch;border:1.5px solid var(--teal);border-radius:12px;box-shadow:0 0 8px rgba(0,170,231,.2);background:#fff;transition:border .15s,box-shadow .15s}
+.phone-wrap:focus-within{border-color:var(--aqua);box-shadow:0 0 12px rgba(0,170,231,.4)}
+.phone-wrap .cc{display:flex;align-items:center;padding:0 10px;background:#eef6f7;border-right:1px solid var(--line);border-radius:10px 0 0 10px;font-weight:700;color:var(--ink-soft);font-size:.9rem;white-space:nowrap;gap:4px}
+.phone-wrap .input{border:none;box-shadow:none;border-radius:0 10px 10px 0}
+.phone-wrap .input:focus{box-shadow:none}
+.lc-note{font-size:.74rem;color:var(--ink-soft);text-align:center;margin-top:11px;display:flex;align-items:center;justify-content:center;gap:6px}
+.lc-note svg{width:13px;height:13px;flex:none;color:var(--green)}
+.err{display:none;color:var(--coral);font-size:.74rem;margin-top:4px;font-weight:600}
+.field.invalid .input{border-color:var(--coral);background:#fff6f6}
+.field.invalid .err{display:block}
+
+/* ===================== TRUST STRIP ===================== */
+.trust-strip{background:var(--sand);border-bottom:1px solid #f0e6d6}
+.trust-strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 10px;padding:26px 20px}
+@media(min-width:760px){.trust-strip .wrap{grid-template-columns:repeat(4,1fr)}}
+.tstat{text-align:center;padding:6px}
+.tstat .n{font-size:clamp(1.5rem,4vw,2rem);font-weight:800;color:var(--deep);letter-spacing:-.02em;line-height:1}
+.tstat .l{font-size:.82rem;color:var(--ink-soft);font-weight:600;margin-top:5px}
+.tstat .n span{color:var(--gold-d)}
+/* google rating badge (just below hero, right-aligned) */
+.grat-strip{background:#fff}
+.grat-strip .wrap{display:flex;justify-content:flex-end;padding:14px 20px}
+.grat{display:inline-flex;align-items:center;gap:11px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 16px;box-shadow:var(--shadow)}
+.grat .glg{width:24px;height:24px;flex:none}
+.grat .gnum{font-size:1.2rem;font-weight:800;color:var(--deep);line-height:1}
+.grat .gstars{color:#fbbc05;font-size:.92rem;letter-spacing:1px;line-height:1}
+.grat .gtxt{font-size:.74rem;color:var(--ink-soft);font-weight:600}
+@media(max-width:520px){.grat-strip .wrap{justify-content:center;padding:14px 20px 4px}}
+
+/* ===================== OFFERS ===================== */
+.offers{background:linear-gradient(180deg,#fff,var(--mist))}
+.offer-grid{display:grid;gap:18px;margin-top:36px;grid-template-columns:1fr}
+@media(min-width:680px){.offer-grid{grid-template-columns:repeat(3,1fr)}}
+.offer{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;box-shadow:var(--shadow);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.offer:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.offer .tag{position:absolute;top:14px;right:14px;font-size:.68rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:rgba(26,169,121,.12);color:var(--green-d);padding:5px 10px;border-radius:999px}
+.offer .em{font-size:2rem;margin-bottom:10px}
+.offer h3{font-size:1.2rem;color:var(--deep)}
+.offer .big{font-size:2.1rem;font-weight:800;color:var(--coral);margin:8px 0 2px;letter-spacing:-.02em}
+.offer p{font-size:.9rem;color:var(--ink-soft)}
+.offer.featured{border:2px solid var(--gold);background:linear-gradient(180deg,#fffaf2,#fff)}
+
+/* ===================== USP PILLS ===================== */
+.usp-grid{display:grid;gap:14px;margin-top:36px;grid-template-columns:1fr}
+@media(min-width:620px){.usp-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.usp-grid{grid-template-columns:repeat(3,1fr)}}
+.usp{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 20px;text-align:center;box-shadow:var(--shadow)}
+.usp .ic{width:54px;height:54px;margin:0 auto 14px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#e7f7f9,#d4eef2);color:var(--teal)}
+.usp .ic svg{width:26px;height:26px}
+.usp h3{font-size:1.05rem;color:var(--deep)}
+.usp p{font-size:.86rem;color:var(--ink-soft);margin-top:6px}
+
+/* ===================== PACKAGES ===================== */
+.packages{background:var(--mist)}
+.pkg-grid{display:grid;gap:20px;margin-top:38px;grid-template-columns:1fr}
+@media(min-width:720px){.pkg-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.pkg-grid{grid-template-columns:repeat(3,1fr)}}
+.pkg{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.pkg:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.pkg-img{position:relative;height:170px;overflow:hidden;background:#0a3d4d}
+.pkg-img svg,.pkg-img img{position:absolute;inset:0;width:100%;height:100%}
+.pkg-img img{object-fit:cover}
+.pkg-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.04) 35%,rgba(8,40,50,.72));z-index:1}
+.pkg-img .lab{position:absolute;left:14px;bottom:12px;z-index:2;color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.04em;text-shadow:0 1px 8px rgba(0,0,0,.4);text-transform:uppercase}
+.pkg-img .dur{position:absolute;right:12px;top:12px;z-index:2;background:rgba(10,61,77,.78);color:#fff;font-size:.72rem;font-weight:700;padding:5px 11px;border-radius:999px;backdrop-filter:blur(4px)}
+.pkg-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.pkg-body h3{font-size:1.18rem;color:var(--deep)}
+.pkg-tagline{font-size:.86rem;color:var(--ink-soft);margin-top:4px}
+.pkg-price{display:flex;align-items:baseline;gap:7px;margin:13px 0 4px}
+.pkg-price .from{font-size:.74rem;color:var(--ink-soft);font-weight:600}
+.pkg-price .amt{font-size:1.6rem;font-weight:800;color:var(--deep);letter-spacing:-.02em}
+.pkg-price .per{font-size:.78rem;color:var(--ink-soft)}
+.pkg-price .cut{font-size:.92rem;color:#9aa;text-decoration:line-through}
+.tc{font-size:.7rem;color:var(--ink-soft);font-weight:600}
+.pkg-quote{display:flex;align-items:center;gap:11px;margin:13px 0 4px;padding:11px 13px;border-radius:12px;background:linear-gradient(135deg,#eafaf3,#e7f6f8);border:1px dashed #bfe3da}
+.pkg-quote .pq-ic{font-size:1.4rem;line-height:1;flex:none}
+.pkg-quote b{display:block;color:var(--deep);font-size:1rem;letter-spacing:-.01em}
+.pkg-quote small{color:var(--ink-soft);font-size:.78rem;font-weight:600}
+.pkg-chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chip{font-size:.72rem;font-weight:700;color:var(--teal);background:#e9f6f8;border-radius:999px;padding:5px 10px}
+/* accordion */
+.pkg details{margin-top:4px;border-top:1px dashed var(--line);padding-top:10px}
+.pkg summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;color:var(--teal);font-size:.88rem;cursor:pointer;padding:4px 0}
+.pkg summary::-webkit-details-marker{display:none}
+.pkg summary .ch{transition:transform .2s;flex:none}
+.pkg details[open] summary .ch{transform:rotate(180deg)}
+.pkg details ul{list-style:none;margin:10px 0 4px;display:grid;gap:8px}
+.pkg details li{display:flex;gap:9px;font-size:.85rem;color:var(--ink-soft)}
+.pkg details li svg{width:15px;height:15px;color:var(--green);flex:none;margin-top:3px}
+.pkg .pkg-cta{margin-top:auto;padding-top:14px;display:grid;gap:8px}
+@media(min-width:420px){.pkg .pkg-cta{grid-template-columns:1fr 1fr}}
+.btn-sm{padding:12px 14px;font-size:.9rem;border-radius:12px}
+.pkg-note{text-align:center;margin-top:26px;font-size:.86rem;color:var(--ink-soft)}
+
+/* ===================== COMPARISON / WHY US ===================== */
+.why{background:linear-gradient(180deg,var(--deep) 0%,#0e5566 100%);color:#fff}
+.why .h-sec{color:#fff}
+.why .sub-sec{color:#c9e9ee}
+.cmp{margin-top:38px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r-lg);overflow:hidden;backdrop-filter:blur(4px)}
+.cmp-row{display:grid;grid-template-columns:1.4fr 1fr 1fr;align-items:center}
+.cmp-row+.cmp-row{border-top:1px solid rgba(255,255,255,.1)}
+.cmp-row>div{padding:15px 14px;font-size:.9rem}
+.cmp-head>div{font-weight:800;font-size:.84rem;text-transform:uppercase;letter-spacing:.04em}
+.cmp-head{background:rgba(0,0,0,.18)}
+.cmp-head .us{color:#ffd9a3}
+.cmp .feat{font-weight:700;color:#eafaff}
+.cmp .us{text-align:center;background:rgba(255,158,44,.1);color:#fff;font-weight:700}
+.cmp .them{text-align:center;color:#a9cfd6}
+.cmp .yes{color:#39e0a0}.cmp .no{color:#ff8a8e}
+.cmp svg{width:18px;height:18px;display:inline-block;vertical-align:middle}
+@media(max-width:560px){.cmp-row>div{padding:12px 8px;font-size:.82rem}.cmp-head>div{font-size:.72rem}}
+
+/* ===================== HOW IT WORKS ===================== */
+.steps{display:grid;gap:18px;margin-top:38px;grid-template-columns:1fr;counter-reset:s}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 22px 24px;box-shadow:var(--shadow);text-align:center}
+.step .num{counter-increment:s;position:absolute;top:-18px;left:50%;transform:translateX(-50%);width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#3a2200;font-weight:800;display:grid;place-items:center;font-size:1.15rem;box-shadow:0 8px 18px -8px rgba(240,135,18,.7)}
+.step .num::after{content:counter(s)}
+.step h3{font-size:1.1rem;color:var(--deep);margin-top:10px}
+.step p{font-size:.88rem;color:var(--ink-soft);margin-top:7px}
+
+/* ===================== EXPERIENCES ===================== */
+.exp-grid{display:grid;gap:14px;margin-top:36px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.exp-grid{grid-template-columns:repeat(4,1fr)}}
+.exp{position:relative;border-radius:var(--r);overflow:hidden;min-height:190px;box-shadow:var(--shadow);color:#fff;display:flex;align-items:flex-end}
+.exp svg.bg,.exp img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.exp .ov{position:relative;z-index:2;padding:16px;width:100%;background:linear-gradient(transparent,rgba(8,40,50,.8))}
+.exp h3{font-size:1.02rem}
+.exp p{font-size:.78rem;opacity:.92;margin-top:2px}
+
+/* ===================== VIDEO TESTIMONIALS ===================== */
+.vid-grid{display:grid;gap:18px;margin-top:38px;grid-template-columns:1fr}
+@media(min-width:680px){.vid-grid{grid-template-columns:repeat(2,1fr)}}
+.vfacade{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;cursor:pointer;box-shadow:var(--shadow);background:#0a3d4d}
+.vfacade .vbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vfacade::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(8,40,50,.45));z-index:1}
+.vfacade.is-playing::after{display:none}
+.vfacade .play{position:absolute;inset:0;display:grid;place-items:center;z-index:3}
+.vfacade .play span{width:66px;height:66px;border-radius:50%;background:rgba(255,90,95,.95);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.5);transition:transform .2s}
+.vfacade:hover .play span{transform:scale(1.08)}
+.vfacade .play svg{width:24px;height:24px;color:#fff;margin-left:3px}
+.vfacade .vlabel{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:14px 16px;color:#fff;font-weight:700;font-size:.92rem;background:linear-gradient(transparent,rgba(8,40,50,.85))}
+.vfacade .vlabel small{display:block;font-weight:600;opacity:.85;font-size:.76rem}
+.vfacade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:4}
+
+/* ===================== GOOGLE REVIEWS ===================== */
+.greviews{background:var(--mist)}
+.gbadge{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 20px;box-shadow:var(--shadow);margin-top:8px}
+.gbadge .glogo{width:34px;height:34px;flex:none}
+.gbadge .grate{font-size:1.6rem;font-weight:800;color:var(--deep);line-height:1}
+.gbadge .gsub{font-size:.78rem;color:var(--ink-soft)}
+.rev-grid{display:grid;gap:16px;margin-top:34px;grid-template-columns:1fr}
+@media(min-width:640px){.rev-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 20px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.rev-top{display:flex;align-items:center;gap:12px}
+.avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:1.05rem;flex:none}
+.rev-top .who{font-weight:800;color:var(--ink);font-size:.95rem}
+.rev-top .when{font-size:.74rem;color:var(--ink-soft)}
+.rev-top .g{margin-left:auto;width:20px;height:20px;flex:none}
+.review .stars{margin:12px 0 8px}
+.review p{font-size:.9rem;color:var(--ink-soft)}
+.review .verified{margin-top:12px;font-size:.72rem;color:var(--green-d);font-weight:700;display:flex;align-items:center;gap:5px}
+.review .verified svg{width:13px;height:13px}
+
+/* ===================== FAQ ===================== */
+.faq-list{max-width:780px;margin:36px auto 0;display:grid;gap:12px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;font-weight:700;color:var(--deep);cursor:pointer;font-size:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{width:24px;height:24px;flex:none;border-radius:50%;background:#e9f6f8;color:var(--teal);display:grid;place-items:center;transition:transform .2s}
+.faq[open] summary .pm{transform:rotate(45deg);background:var(--teal);color:#fff}
+.faq .ans{padding:0 20px 18px;color:var(--ink-soft);font-size:.92rem}
+
+/* ===================== FINAL CTA ===================== */
+.final{background:linear-gradient(135deg,#0a3d4d,#0e7c86);color:#fff;text-align:center;overflow:hidden;position:relative}
+.final::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 300px at 50% -10%,rgba(255,158,44,.25),transparent 60%);pointer-events:none}
+.final .h-sec{color:#fff;position:relative}
+.final p{color:#d4eef2;max-width:560px;margin:14px auto 0;position:relative;font-size:1.06rem}
+.final-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px;position:relative}
+.final .mini{margin-top:18px;font-size:.84rem;color:#bfe6ec;position:relative}
+
+/* ===================== FOOTER ===================== */
+footer{background:#072e3a;color:#9fc3cb;font-size:.9rem}
+.foot-grid{display:grid;gap:30px;padding:50px 0 30px;grid-template-columns:1fr}
+@media(min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+footer .brand{color:#fff}
+footer .brand small{color:var(--aqua)}
+.foot-about{color:#a9cfd6;margin-top:14px;max-width:340px;font-size:.88rem}
+.foot-contact{display:grid;gap:10px;margin-top:16px}
+.foot-contact a{display:flex;align-items:center;gap:10px;color:#cfe9ee;font-weight:600}
+.foot-contact a svg{width:17px;height:17px;color:var(--aqua);flex:none}
+.foot-col h4{color:#fff;font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px}
+.foot-col a{display:block;color:#9fc3cb;padding:5px 0}
+.foot-col a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding:18px 0;text-align:center;color:#7ea7b0;font-size:.8rem}
+.foot-bottom .disc{max-width:760px;margin:0 auto 8px;font-size:.74rem;line-height:1.5}
+
+/* ===================== FLOATING BUTTONS ===================== */
+.floats{position:fixed;right:16px;bottom:16px;z-index:70;display:flex;flex-direction:column;gap:12px}
+.fab{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.45);color:#fff}
+.fab svg{width:28px;height:28px}
+.fab-wa{background:linear-gradient(135deg,#25d366,#128c47);animation:pulse-wa 2.4s infinite}
+.fab-call{background:linear-gradient(135deg,#0e7c86,#0a3d4d)}
+@keyframes pulse-wa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+/* sticky mobile cta bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:65;display:none;grid-template-columns:1fr 1fr;gap:0;background:#fff;box-shadow:0 -8px 24px -10px rgba(10,61,77,.3);border-top:1px solid var(--line)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;font-weight:800;font-size:.95rem}
+.mbar svg{width:18px;height:18px}
+.mbar .m-wa{background:linear-gradient(135deg,#25d366,#128c47);color:#fff}
+.mbar .m-quote{color:var(--deep)}
+@media(max-width:680px){.mbar{display:grid}.floats{bottom:74px}body{padding-bottom:54px}}
+
+/* ===================== MODAL ===================== */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:flex-start;justify-content:center;padding:18px;overflow-y:auto;background:rgba(8,32,40,.62);backdrop-filter:blur(3px)}
+.modal.open{display:flex}
+.modal-card{background:#fff;border-radius:var(--r-lg);max-width:440px;width:100%;margin:auto;box-shadow:var(--shadow-lg);position:relative;animation:pop .25s ease}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-head{background:linear-gradient(135deg,#0a3d4d,#0e7c86);color:#fff;padding:22px 24px;border-radius:var(--r-lg) var(--r-lg) 0 0;position:relative}
+.modal-head .offer-badge{margin-bottom:10px}
+.modal-head h3{font-size:1.32rem}
+.modal-head p{font-size:.86rem;color:#cdeef2;margin-top:4px}
+.modal-close{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;display:grid;place-items:center;font-size:1.2rem}
+.modal-close:hover{background:rgba(255,255,255,.3)}
+.modal-body{padding:22px 24px 24px}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* ===================== MOBILE RESPONSIVE ===================== */
+@media(max-width:680px){
+  /* prevent any horizontal overflow */
+  html,body{overflow-x:hidden;max-width:100vw}
+  .wrap{padding:0 16px}
+  section,.hero,.trust-strip,.grat-strip,.packages,.greviews,.why,.final,footer{overflow-x:hidden}
+
+  /* topbar */
+  .topbar .wrap{font-size:.6rem;white-space:nowrap;padding:7px 16px;overflow:hidden;text-overflow:ellipsis}
+
+  /* header */
+  .brand .logo-img{height:54px}
+  .nav{padding:11px 16px}
+
+  /* hero text */
+  .hero-grid{padding-left:16px;padding-right:16px}
+  .hero-grid>div:first-child{text-align:center}
+  .hero h1{font-size:1.7rem;word-wrap:break-word}
+  .hero h1 .hl{white-space:normal}
+  .hero .lede{font-size:.92rem;margin-left:auto;margin-right:auto}
+  .hero-points{justify-items:center;max-width:100%}
+  .hero-points li{font-size:.65rem;justify-content:center;white-space:nowrap;text-align:center}
+  .hero-trust{justify-content:center;gap:10px;flex-wrap:wrap}
+  .hero-trust .ti b{font-size:.9rem}
+  .hero-trust .ti{font-size:.76rem;align-items:center}
+  .offer-badge.loc-badge{margin-left:auto;margin-right:auto}
+
+  /* lead form */
+  .lead-card{text-align:center;padding:20px 16px 18px}
+  .lead-card h3{font-size:1.15rem}
+  .lead-card .lc-sub{font-size:.78rem}
+  .lead-card .lc-addr{justify-content:center;font-size:.75rem}
+  .lead-card .field,.lead-card .field label{text-align:left}
+  .lead-card .lc-note{font-size:.7rem}
+  .btn-lg{padding:15px 20px;font-size:.98rem}
+
+  /* "Is This You?" cards */
+  .usp-grid{grid-template-columns:repeat(2,1fr) !important;gap:10px}
+  .usp{padding:14px 10px}
+  .usp h3{font-size:.88rem}
+  .usp p{font-size:.76rem}
+  .usp .ic{width:40px;height:40px}
+
+  /* comparison table */
+  .cmp-row{grid-template-columns:1.2fr 1fr 1fr}
+  .cmp-row>div{padding:10px 6px;font-size:.76rem}
+
+  /* packages */
+  .pkg-body{padding:14px 14px 16px}
+
+  /* experience grid */
+  .exp-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+
+  /* reviews */
+  .review{padding:18px 14px}
+
+  /* faq */
+  .faq summary{padding:14px 16px;font-size:.92rem}
+  .faq .ans{padding:0 16px 14px;font-size:.86rem}
+
+  /* final CTA */
+  .final-cta{flex-direction:column;align-items:center;gap:10px}
+  .final .h-sec{font-size:1.5rem}
+
+  /* footer */
+  .foot-grid{padding:36px 16px 24px}
+  .foot-bottom{padding:16px 16px}
+  .foot-about{font-size:.84rem}
+  .foot-contact a{font-size:.84rem}
+  .foot-col h4{font-size:.78rem}
+  .foot-col a,.foot-col span{font-size:.84rem !important}
+
+  /* modal */
+  .modal-card{max-width:calc(100vw - 32px)}
+  .modal-body{padding:18px 16px 20px}
+  .modal-head{padding:18px 16px;text-align:center}
+  .modal-head .offer-badge{margin-left:auto;margin-right:auto}
+  .modal-head h3{font-size:1.1rem;white-space:nowrap}
+  .modal-head p{font-size:.72rem;white-space:nowrap}
+  .modal-body .lc-note{justify-content:center}
+  .modal-body .lc-addr{justify-content:center;color:#1a1a1a}
+  .modal-body .field,.modal-body .field label{text-align:left}
+}
+@media(max-width:420px){
+  .wrap{padding:0 12px}
+  .hero-grid{padding-left:12px;padding-right:12px}
+  .hero h1{font-size:1.45rem}
+  .hero .lede{font-size:.88rem}
+  .offer-badge{font-size:.68rem;padding:5px 10px}
+  .lead-card{padding:16px 12px 14px}
+  .lead-card .lc-addr{font-size:.7rem}
+  .phone-wrap .cc{padding:0 8px;font-size:.82rem}
+  .usp-grid{gap:8px}
+  .usp{padding:12px 8px}
+  .usp h3{font-size:.82rem}
+  .usp p{font-size:.72rem}
+  .usp .ic{width:36px;height:36px}
+  .foot-grid{padding:28px 12px 18px}
+  .foot-bottom{padding:12px 12px;font-size:.74rem}
+  .foot-bottom .disc{font-size:.68rem}
+  .mbar a{font-size:.85rem;padding:11px}
+}
+
+.loc-badge{background:rgba(255,90,95,.16);border-color:rgba(255,90,95,.5);color:#ffd0d2}
+.loc-badge .b{background:var(--coral);color:#fff}
+.lc-addr{display:flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;background:var(--sand);color:#1a1a1a;border-radius:10px;padding:8px 12px;margin:2px 0 14px}
+@media(max-width:520px){.hero-orbs .orb{filter:blur(40px)}}
+@media(prefers-reduced-motion:reduce){.hero-orbs .orb{animation:none!important}}
+
+/* ---- doctor profile card (niche addition, see components.md) ---- */
+.profiles{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:680px){.profiles{grid-template-columns:1fr}}
+.prof{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.prof h3{color:var(--deep)}
+.prof-q{font-size:.85rem;color:var(--teal);font-weight:700}
+.prof-s{color:var(--ink-soft)}
+@media(max-width:680px){
+  .prof{grid-template-columns:1fr !important;text-align:center !important}
+  .prof img{margin:0 auto}
+}
+
+</style>
+</head>
+<body>
+<!-- GTM (noscript) — replace GTM-WR3F9MFL -->
+
+<!-- ===== TOP BAR ===== -->
+<div class="topbar"><div class="wrap"><span class="dot"></span><span>🩺 <b>BOOK CONSULTATION</b> — Limited Slots This Week at O3 Physio Clinic, Dadar</span></div></div>
+<!-- ===== HEADER ===== -->
+<header>
+<div class="nav">
+<a aria-label="O3 Physio Clinic home" class="brand" href="#">
+<img alt="O3 Physio Clinic" class="logo-img" height="60" src="../../../assets/consult.dramitjangir.com/8a0815e436d44d-logo.webp" width="150"/>
+</a>
+<div class="nav-cta">
+<a aria-label="Call now" class="icon-btn call-btn" href="tel:+919892161568">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+<span class="call-txt">Call</span>
+</a>
+<a aria-label="WhatsApp now" class="icon-btn wa-btn" href="https://wa.me/919892161568?text=Hi%20Dr.%20Amit%2C%20I%27d%20like%20to%20book%20a%20consultation" rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.16c-.24.68-1.42 1.32-1.95 1.37-.5.05-1.13.07-1.83-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.2-4.97-4.4-.15-.2-1.2-1.59-1.2-3.03 0-1.44.76-2.15 1.03-2.44.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.45.29.15.46.12.63-.07.17-.2.73-.85.93-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.12.07.68-.17 1.36z"></path></svg>
+        WhatsApp
+      </a>
+</div>
+</div>
+</header>
+<!-- ===== HERO ===== -->
+<section class="hero" style="background:linear-gradient(160deg,var(--deep),var(--deep2))">
+<div class="wrap hero-grid">
+<div>
+<span class="offer-badge loc-badge">📍 Dadar West, Mumbai</span>
+<h1>Personalised <span class="hl">Physiotherapy</span> Treatment for Pain, Injury &amp; Rehabilitation.</h1>
+<p class="lede">At O3, we assess your pain, movement and strength to understand what's limiting your recovery, then create a personalised treatment plan to help you move better and regain confidence.</p>
+<ul class="hero-points">
+<li><span class="tick"><svg fill="none" stroke="#26c281" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></span> Expert assessment — know exactly what's wrong before you commit</li>
+<li><span class="tick"><svg fill="none" stroke="#26c281" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></span> BPT-qualified, IAP &amp; international-certified chiropractic specialist</li>
+</ul>
+<div class="hero-trust">
+<div class="ti"><span aria-label="4.9 out of 5 stars" class="stars">★★★★★</span><b style="margin-top:2px">4.9/5 Google</b></div>
+<span class="vl"></span>
+<div class="ti"><b>5000+</b><span>Happy Patients</span></div>
+<span class="vl"></span>
+<div class="ti"><b>8+ Yrs</b><span>Experience</span></div>
+</div>
+</div>
+<!-- LEAD FORM -->
+<div class="lead-card" id="heroForm">
+<span class="ribbon">🩺 Book Consultation</span>
+<h3>Book Your Consultation Now</h3>
+<p class="lc-sub">Fill in your details and our team will reach out within 24 hours.</p>
+<p class="lc-addr">📍 Opp. Shiv Sena Bhavan, Dadar West, Mumbai</p>
+<form action="#" class="lead-form" novalidate="">
+<div class="field" data-field="name">
+<label>Full Name <span class="req">*</span></label>
+<input autocomplete="name" class="input" name="name" placeholder="Your name" required="" type="text"/>
+<div class="err">Please enter your name</div>
+</div>
+<div class="field" data-field="phone">
+<label>Mobile Number <span class="req">*</span></label>
+<div class="phone-wrap">
+<span class="cc">🇮🇳 +91</span>
+<input autocomplete="tel-national" class="input" inputmode="numeric" maxlength="10" name="phone" placeholder="10-digit mobile" required="" type="tel"/>
+</div>
+<div class="err">Enter a valid 10-digit number</div>
+</div>
+<div class="field" data-field="concern">
+<label>What Are You Experiencing? <span class="req">*</span></label>
+<select class="input" name="concern" required="">
+<option value="">Select your concern…</option>
+<option>Back Pain</option><option>Knee Pain</option><option>Shoulder Pain</option>
+<option>Neck Pain</option><option>Sports Injury</option><option>Post-Surgery Rehab</option>
+<option>Muscle Stiffness</option><option>Joint Pain</option><option>Mobility Issue</option><option>Other</option>
+</select>
+<div class="err">Please select your concern</div>
+</div>
+<div class="field">
+<label>Message <span style="font-weight:600;color:#9fb3b8">(optional)</span></label>
+<textarea class="input" name="message" placeholder="Anything else you'd like us to know…"></textarea>
+</div>
+<button class="btn btn-gold btn-block btn-lg pulse" type="submit">Book My Consultation →</button>
+<p class="lc-note"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24"><rect height="11" rx="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg> 100% safe &amp; private. No spam, ever.</p>
+</form>
+</div>
+</div>
+</section>
+<!-- ===== GOOGLE RATING BADGE ===== -->
+<div class="grat-strip">
+<div class="wrap">
+<div class="grat">
+<svg aria-hidden="true" class="glg" viewbox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z" fill="#4285F4"></path><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z" fill="#34A853"></path><path d="M5.84 14.09a6.6 6.6 0 0 1 0-4.18V7.07H2.18a11 11 0 0 0 0 9.86l3.66-2.84z" fill="#FBBC05"></path><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path></svg>
+<div style="text-align:left">
+<div style="display:flex;align-items:center;gap:7px"><span class="gnum">4.9</span><span class="gstars">★★★★★</span></div>
+<div class="gtxt">Rated by patients across Mumbai on Google</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ===== TRUST STRIP ===== -->
+<div class="trust-strip">
+<div class="wrap">
+<div class="tstat"><div class="n">5000<span>+</span></div><div class="l">Happy Patients</div></div>
+<div class="tstat"><div class="n">8<span>+ Yrs</span></div><div class="l">Clinical Experience</div></div>
+<div class="tstat"><div class="n">18<span>+</span></div><div class="l">Treatment Types</div></div>
+<div class="tstat"><div class="n">4.9</div><div class="l">Google Rating</div></div>
+</div>
+</div>
+<!-- ===== WHAT WE TREAT ===== -->
+<section class="pad" id="treatments" style="background:#fff">
+<div class="wrap center">
+<span class="eyebrow">Is This You?</span>
+<h2 class="h-sec">Where Physiotherapy Can Help</h2>
+<p class="sub-sec">Personalised rehabilitation programmes for injuries, joint conditions and everyday mobility problems — tap any concern to book.</p>
+<div class="usp-grid" id="whatwetreat">
+<div class="usp"><div class="ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 3v18M5 8h14M5 16h14"></path></svg></div><h3>Back Pain</h3><p>Muscle strain, poor posture or everyday activity pain — reduced fast.</p></div>
+<div class="usp"><div class="ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="6" r="3"></circle><path d="M12 9v13M8 15h8"></path></svg></div><h3>Neck Pain</h3><p>Work, posture or injury-related tightness and restricted movement.</p></div>
+<div class="usp"><div class="ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 2v6M8 22l4-8 4 8M9 10h6"></path></svg></div><h3>Knee Pain</h3><p>Arthritis, injury, ligament problems or overuse — treated at the root.</p></div>
+<div class="usp"><div class="ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="5" r="3"></circle><path d="M5 22c0-5 3-9 7-9s7 4 7 9"></path></svg></div><h3>Shoulder Pain</h3><p>Stiffness, injury or rotator cuff conditions — improve movement.</p></div>
+<div class="usp"><div class="ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 11-13h-7z"></path></svg></div><h3>Sports Injuries</h3><p>Recover safely and return to your sport with confidence.</p></div>
+<div class="usp"><div class="ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></div><h3>Post-Surgery Rehab</h3><p>Restore strength, mobility &amp; function after orthopaedic surgery.</p></div>
+<div class="usp"><div class="ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 12h16M4 6h16M4 18h16"></path></svg></div><h3>Muscle Stiffness</h3><p>Relieve tightness, improve flexibility &amp; restore comfortable movement.</p></div>
+<div class="usp"><div class="ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3"></circle></svg></div><h3>Joint Pain</h3><p>Injury, arthritis or reduced mobility — treated with targeted therapy.</p></div>
+<div class="usp"><div class="ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.6-8 10-4.5-1.4-8-5-8-10V6z"></path><polyline points="9 12 11 14 15 9.5"></polyline></svg></div><h3>Balance &amp; Mobility</h3><p>Improve balance, walking ability and overall day-to-day mobility.</p></div>
+</div>
+<div style="margin-top:26px"><button class="btn btn-gold btn-lg js-open">Book My Assessment →</button></div>
+</div>
+</section>
+<!-- ===== DOCTOR PROFILE ===== -->
+<section class="pad" id="about" style="background:linear-gradient(180deg,#fff,var(--mist))">
+<div class="wrap center">
+<span class="eyebrow">Meet Your Expert</span>
+<h2 class="h-sec">Dr. Amit Jangir</h2>
+<p class="sub-sec">A highly skilled physiotherapist &amp; chiropractor based in Mumbai, delivering personalised treatment for every patient.</p>
+<div class="profiles" style="max-width:900px;margin:0 auto">
+<div class="prof" style="grid-column:1/-1;display:grid;grid-template-columns:160px 1fr;gap:24px;text-align:left;align-items:center;padding:28px">
+<img alt="Dr. Amit Jangir, Physiotherapist &amp; Chiropractor" height="160" loading="lazy" src="../../../assets/consult.dramitjangir.com/ffa20aabf93ee0-dr-amit.webp" style="border-radius:50%;object-fit:cover" width="160"/>
+<div>
+<h3 style="font-size:1.3rem">Dr. Amit Jangir</h3>
+<p class="prof-q">BPT &amp; International Certifications · 8+ Years Clinical Experience</p>
+<p class="prof-s" style="margin-top:8px;font-size:.95rem;line-height:1.6">Physiotherapist and chiropractic specialist with advanced international certifications, focused on spine and joint problems. Every treatment plan is personalised — no generic routines.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ===== GALLERY ===== -->
+<section class="pad" id="gallery" style="background:#fff">
+<div class="wrap center">
+<span class="eyebrow">Our Clinic</span>
+<h2 class="h-sec">A Look Inside O3 Physio Clinic</h2>
+<div class="exp-grid">
+<div class="exp"><img alt="O3 Physio Clinic therapy session" class="bg" decoding="async" height="675" loading="lazy" src="../../../assets/consult.dramitjangir.com/35b2ba1cbad890-IMG_9538.webp" width="900"/><div class="ov"><h3>Therapy Session</h3><p>Hands-on, personalised care</p></div></div>
+<div class="exp"><img alt="O3 Physio Clinic interior" class="bg" decoding="async" height="1200" loading="lazy" src="../../../assets/consult.dramitjangir.com/2403ff26c20491-IMG_9842.webp" width="900"/><div class="ov"><h3>Clinic Interior</h3><p>Modern, calming space</p></div></div>
+<div class="exp"><img alt="O3 Physio Clinic facility" class="bg" decoding="async" height="1200" loading="lazy" src="../../../assets/consult.dramitjangir.com/d050dba68a9cca-IMG_9205.webp" width="900"/><div class="ov"><h3>Treatment Room</h3><p>Fully equipped facility</p></div></div>
+<div class="exp"><img alt="Patient care at O3 Physio Clinic" class="bg" decoding="async" height="1200" loading="lazy" src="../../../assets/consult.dramitjangir.com/0611746042eb41-IMG_9654.webp" width="900"/><div class="ov"><h3>Patient Care</h3><p>Individual attention, every visit</p></div></div>
+</div>
+</div>
+</section>
+<!-- ===== FAQ ===== -->
+<section class="pad" id="faq" style="background:var(--mist)">
+<div class="wrap center">
+<span class="eyebrow">Good to Know</span>
+<h2 class="h-sec">Frequently Asked Questions</h2>
+<div class="faq-list" style="text-align:left">
+<details class="faq"><summary>When should I see a physiotherapist?<span class="pm">+</span></summary><div class="ans">If you've been experiencing pain for more than a few days, have restricted movement, or discomfort affects your daily routine — it's time to see a physiotherapist. Early intervention prevents long-term issues and speeds up recovery.</div></details>
+<details class="faq"><summary>Can physiotherapy treat chronic back and neck pain?<span class="pm">+</span></summary><div class="ans">Absolutely. Physiotherapy focuses on improving posture, strengthening supporting muscles, and treating the root cause of pain — not just masking symptoms. Most patients experience significant relief without surgery or painkillers.</div></details>
+<details class="faq"><summary>What conditions does physiotherapy treat?<span class="pm">+</span></summary><div class="ans">Back pain, neck pain, joint pain, sciatica, sports injuries, knee pain, posture problems and post-surgery rehabilitation. Dr. Amit Jangir creates personalised treatment plans for your specific condition.</div></details>
+<details class="faq"><summary>How many sessions will I need?<span class="pm">+</span></summary><div class="ans">Depends on severity — mild pain or acute injuries may resolve in 4–6 visits, chronic conditions may need a structured plan over several weeks. Your consultation includes a clear timeline.</div></details>
+<details class="faq"><summary>What happens during a session?<span class="pm">+</span></summary><div class="ans">A brief progress assessment, followed by hands-on manual therapy, targeted exercises and pain-relief techniques like dry needling, cupping and joint mobilisation — customised to your needs.</div></details>
+<details class="faq"><summary>Can physiotherapy help me avoid surgery?<span class="pm">+</span></summary><div class="ans">In many cases, yes. Structured physiotherapy often resolves pain and restores full function, addressing the root cause. Many of our 5000+ patients have avoided surgery through dedicated rehabilitation.</div></details>
+<details class="faq"><summary>Do you offer home visits?<span class="pm">+</span></summary><div class="ans">Yes — home visits supervised by Dr. Amit Jangir are available across Dadar, Mahim, Matunga, Prabhadevi and Bandra. Clinic hours: Monday–Saturday, 11:30 AM–8:30 PM.</div></details>
+</div>
+</div>
+</section>
+<!-- ===== FINAL CTA ===== -->
+<section class="final pad">
+<div class="wrap">
+<span class="offer-badge" style="margin-bottom:14px"><span class="b">Limited</span> Slots Available</span>
+<h2 class="h-sec">Ready to Live Pain-Free?</h2>
+<p>Book your consultation today and take the first step towards a healthier, pain-free life with Dr. Amit Jangir.</p>
+<div class="final-cta">
+<button class="btn btn-gold btn-lg js-open">Book Consultation →</button>
+<a class="btn btn-green btn-lg" href="https://wa.me/919892161568?text=Hi%20Dr.%20Amit%2C%20I%20would%20like%20to%20book%20a%20consultation." rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"></path></svg>WhatsApp Now
+      </a>
+</div>
+<p class="mini">📞 Prefer to talk? Call us at <a href="tel:+919892161568" style="color:#fff;font-weight:800;text-decoration:underline">+91 98921 61568</a></p>
+</div>
+</section>
+<!-- ===== FOOTER ===== -->
+<footer>
+<div class="wrap foot-grid">
+<div>
+<a class="brand" href="#"><img alt="O3 Physio Clinic" class="logo-img" height="56" src="../../../assets/consult.dramitjangir.com/8a0815e436d44d-logo.webp" width="140"/></a>
+<p class="foot-about">Personalised physiotherapy &amp; chiropractic care in Dadar West, Mumbai. 5000+ patients, 8+ years of trusted, individual attention. 🩺</p>
+<div class="foot-contact">
+<a href="tel:+919892161568"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>+91 98921 61568</a>
+<a href="https://wa.me/919892161568" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"></path></svg>WhatsApp: +91 98921 61568</a>
+</div>
+</div>
+<div class="foot-col">
+<h4>Explore</h4>
+<a href="#treatments">What We Treat</a>
+<a href="#about">About Dr. Amit</a>
+<a href="#gallery">Gallery</a>
+<a href="#faq">FAQs</a>
+</div>
+<div class="foot-col">
+<h4>Clinic Info</h4>
+<span style="color:#bcd6dc;font-size:.9rem;display:block;margin-bottom:8px">Opp. Shiv Sena Bhavan, Dadar West, Mumbai</span>
+<span style="color:#bcd6dc;font-size:.9rem;display:block">Mon–Sat, 11:30 AM–8:30 PM</span>
+</div>
+</div>
+</footer>
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floats">
+<a aria-label="WhatsApp us" class="fab fab-wa" href="https://wa.me/919892161568?text=Hi%20Dr.%20Amit%2C%20I%20would%20like%20to%20book%20a%20consultation." rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.16c-.24.68-1.42 1.32-1.95 1.37-.5.05-1.13.07-1.83-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.2-4.97-4.4-.15-.2-1.2-1.59-1.2-3.03 0-1.44.76-2.15 1.03-2.44.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.45.29.15.46.12.63-.07.17-.2.73-.85.93-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.55.34.07.12.07.68-.17 1.36z"></path></svg>
+</a>
+<a aria-label="Call us" class="fab fab-call" href="tel:+919892161568">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+</a>
+</div>
+<!-- ===== MOBILE STICKY BAR ===== -->
+<div class="mbar">
+<a class="m-quote js-open" role="button">🩺 Book Consultation</a>
+<a class="m-wa" href="https://wa.me/919892161568?text=Hi%20Dr.%20Amit%2C%20I%20would%20like%20to%20book%20a%20consultation." rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"></path></svg>WhatsApp Now</a>
+</div>
+<!-- ===== MODAL ===== -->
+<div aria-hidden="true" aria-labelledby="mTitle" aria-modal="true" class="modal" id="modal" role="dialog">
+<div class="modal-card">
+<div class="modal-head">
+<button aria-label="Close" class="modal-close" id="modalClose">✕</button>
+<span class="offer-badge"><span class="b">Book</span> Consultation</span>
+<h3 id="mTitle">Book Your Consultation Now</h3>
+<p id="mSub">Fill in your details and our team will reach out within 24 hours.</p>
+<p class="lc-addr" style="color:#1a1a1a">📍 Opp. Shiv Sena Bhavan, Dadar West, Mumbai</p>
+</div>
+<div class="modal-body">
+<form action="#" class="lead-form" novalidate="">
+<input name="package" type="hidden" value=""/>
+<div class="field" data-field="name">
+<label>Full Name <span class="req">*</span></label>
+<input autocomplete="name" class="input" name="name" placeholder="Your name" required="" type="text"/>
+<div class="err">Please enter your name</div>
+</div>
+<div class="field" data-field="phone">
+<label>Mobile Number <span class="req">*</span></label>
+<div class="phone-wrap"><span class="cc">🇮🇳 +91</span><input autocomplete="tel-national" class="input" inputmode="numeric" maxlength="10" name="phone" placeholder="10-digit mobile" required="" type="tel"/></div>
+<div class="err">Enter a valid 10-digit number</div>
+</div>
+<div class="field" data-field="concern">
+<label>What Are You Experiencing? <span class="req">*</span></label>
+<select class="input" name="concern" required="">
+<option value="">Select your concern…</option>
+<option>Back Pain</option><option>Knee Pain</option><option>Shoulder Pain</option>
+<option>Neck Pain</option><option>Sports Injury</option><option>Post-Surgery Rehab</option>
+<option>Muscle Stiffness</option><option>Joint Pain</option><option>Mobility Issue</option><option>Other</option>
+</select>
+<div class="err">Please select your concern</div>
+</div>
+<div class="field">
+<label>Message <span style="font-weight:600;color:#9fb3b8">(optional)</span></label>
+<textarea class="input" name="message" placeholder="Anything else you'd like us to know…"></textarea>
+</div>
+<button class="btn btn-gold btn-block btn-lg" type="submit">Book My Consultation →</button>
+<p class="lc-note"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24"><rect height="11" rx="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg> 100% safe &amp; private. No spam, ever.</p>
+</form>
+</div>
+</div>
+</div>
+<script>
+/* ============================================================
+   CONFIG — set your webhook URL here (Google Sheet / Zapier / Make)
+   Lead data is POSTed as form-urlencoded. Leave "" to skip and just redirect.
+============================================================ */
+var WEBHOOK_URL = "about:blank";
+var THANK_YOU   = "thank-you.html";
+
+(function(){
+  "use strict";
+  var d=document;
+
+  var yr=d.getElementById("yr"); if(yr) yr.textContent=new Date().getFullYear();
+
+  var CLIENT_IP="";
+  try{ fetch("https://api.ipify.org?format=json",{cache:"no-store"})
+        .then(function(r){return r.json();})
+        .then(function(j){ CLIENT_IP=(j&&j.ip)||""; })
+        .catch(function(){}); }catch(e){}
+  function urlParam(n){ try{ return new URLSearchParams(location.search).get(n)||""; }catch(e){ return ""; } }
+  var AD={ gclid:urlParam("gclid"), gbraid:urlParam("gbraid"), wbraid:urlParam("wbraid"),
+    utm_source:urlParam("utm_source"), utm_medium:urlParam("utm_medium"), utm_campaign:urlParam("utm_campaign"),
+    utm_term:urlParam("utm_term"), utm_content:urlParam("utm_content") };
+
+  d.querySelectorAll('input[name=phone]').forEach(function(inp){
+    inp.addEventListener("input",function(){ inp.value=inp.value.replace(/\D/g,"").slice(0,10); });
+  });
+
+  /* ---- MODAL ---- */
+  var modal=d.getElementById("modal"), lastFocus=null;
+  function openModal(){
+    lastFocus=d.activeElement;
+    modal.classList.add("open"); modal.setAttribute("aria-hidden","false");
+    d.body.style.overflow="hidden";
+    var f=modal.querySelector('input[name=name]'); if(f) setTimeout(function(){f.focus();},80);
+    if(window.dataLayer) window.dataLayer.push({event:"lead_modal_open"});
+  }
+  function closeModal(){
+    modal.classList.remove("open"); modal.setAttribute("aria-hidden","true");
+    d.body.style.overflow=""; if(lastFocus) lastFocus.focus();
+  }
+  d.querySelectorAll(".js-open").forEach(function(b){ b.addEventListener("click",openModal); });
+  d.getElementById("modalClose").addEventListener("click",closeModal);
+  modal.addEventListener("click",function(e){ if(e.target===modal) closeModal(); });
+  d.addEventListener("keydown",function(e){ if(e.key==="Escape"&&modal.classList.contains("open")) closeModal(); });
+
+  /* ---- FORM validation + submit ---- */
+  function validate(form){
+    var ok=true;
+    form.querySelectorAll(".field[data-field]").forEach(function(f){
+      var input=f.querySelector(".input"), type=f.getAttribute("data-field"), bad=false;
+      var v=(input.value||"").trim();
+      if(type==="name") bad=v.length<2;
+      else if(type==="phone") bad=!/^[6-9]\d{9}$/.test(v);
+      else if(type==="concern") bad=v==="";
+      f.classList.toggle("invalid",bad); if(bad) ok=false;
+    });
+    return ok;
+  }
+  d.querySelectorAll(".lead-form").forEach(function(form){
+    form.addEventListener("submit",function(e){
+      e.preventDefault();
+      if(!validate(form)){ var bad=form.querySelector(".field.invalid .input"); if(bad) bad.focus(); return; }
+      var btn=form.querySelector('button[type=submit]'); var orig=btn.innerHTML;
+      btn.innerHTML="Sending…"; btn.disabled=true;
+
+      var now=new Date(), istDate="", istTime="";
+      try{
+        istDate=now.toLocaleDateString("en-IN",{timeZone:"Asia/Kolkata",day:"2-digit",month:"2-digit",year:"numeric"});
+        istTime=now.toLocaleTimeString("en-IN",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit",second:"2-digit"});
+      }catch(e){}
+      var isModal=!!(form.closest&&form.closest("#modal"));
+      var data={
+        Name:form.name.value.trim(),
+        Phone:"+91"+form.phone.value.trim(),
+        "What Are You Experiencing?":(form.concern&&form.concern.value)||"",
+        Message:(form.message&&form.message.value.trim())||"",
+        Page_URL:location.href
+      };
+      if(window.dataLayer) window.dataLayer.push({event:"generate_lead",lead_concern:data["What Are You Experiencing?"],form_location:isModal?"popup":"hero"});
+
+      var go=function(){ location.href=THANK_YOU; };
+      if(WEBHOOK_URL){
+        try{
+          var enc=new URLSearchParams();
+          Object.keys(data).forEach(function(k){ enc.append(k, data[k]==null?"":String(data[k])); });
+          fetch(WEBHOOK_URL,{method:"POST",mode:"no-cors",keepalive:true,body:enc})
+            .then(go).catch(go);
+        }catch(e){ go(); }
+        setTimeout(go,2000);
+      } else { go(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

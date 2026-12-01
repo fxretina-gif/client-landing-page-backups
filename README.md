@@ -2,14 +2,16 @@
 
 [Open the GitHub Pages directory](https://fxretina-gif.github.io/client-landing-page-backups/)
 
-Snapshot from **1 December 2026**. Browse 134 landing pages across 37 clients and brands through the directory.
+Snapshot from **1 December 2026**. Browse 204 landing pages across 39 clients and brands through the directory.
 
 ## Naming
 
 - `clients/<client-slug>/index.html` lists that client's pages.
 - `clients/<client-slug>/<page-slug>/index.html` is the editable page and its direct preview.
 - `assets/<source-host>/<hash>-<filename>` contains referenced frontend assets.
-- `manifest.json` records the original URLs, snapshot source, external asset counts, and any unavailable pages.
+- `manifest.json` records the original URLs, snapshot source, external asset counts, verified aliases, and unavailable routes.
+
+The coverage audit compared eight Hostinger accounts, the FX Retina Vercel workspace and GitHub repositories, and the local deployment records. See the coverage, aliases, and unavailable sections in the manifest for details.
 
 Client and page names use lowercase words separated by hyphens. The directory labels older saved copies where a live page was unavailable.
 

@@ -1,0 +1,277 @@
+@media(max-width:1400px) {}
+
+@media(max-width:1200px) {
+    html {
+        font-size: 60%;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 5%;
+    }
+
+    .popupvideo .instagram-media {
+        width: 40% !important;
+        max-width: 40% !important;
+        min-width: 40% !important;
+        aspect-ratio: 9/16 !important;
+        height: 500px !important;
+    }
+}
+
+@media(max-width:992px) {
+    html {
+        font-size: 58%;
+    }
+
+    .fullwidth {
+        margin-bottom: 3rem;
+    }
+
+    .formcontainer {
+        height: auto;
+        gap: 1rem;
+        padding: 2rem 2rem;
+    }
+
+    .formcontainer .form-group {
+        width: 100%;
+        height: auto;
+    }
+
+
+    .service-card {
+        flex: 0 0 calc(32.333% - 1rem);
+    }
+
+    .card-text-content p {
+        font-size: 1.8rem;
+    }
+
+    .aboutcontent {
+        width: 90%;
+    }
+
+    .aboutcontent {
+        margin-top: auto;
+    }
+
+    .aboutdr-content {
+        width: 100%;
+        box-shadow: none;
+        padding: 2rem;
+    }
+
+    .drvideo {
+        width: 100%;
+        padding: 2rem;
+        height: auto;
+    }
+
+    .video-container {
+        width: 32%;
+    }
+
+}
+
+
+@media(max-width:768px) {
+    html {
+        font-size: 58%;
+    }
+
+    .service-card {
+        flex: 0 0 calc(50% - 1rem);
+    }
+
+    .youtuve-video {
+        width: 47%;
+    }
+
+    .reviewmaincontainer {
+        width: 90%;
+    }
+
+
+
+    .copy-right {
+        margin-bottom: 50px;
+    }
+
+
+
+    .footer-mobile {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        display: block;
+        right: 0;
+        background: #fff;
+        z-index: 998;
+        width: 100%;
+        height: 48px;
+        z-index: 99999999999999999;
+    }
+
+    .footer-mobile a {
+        display: inline-block;
+        padding: 12px 9px;
+        color: #000;
+        text-decoration: none;
+        width: 50%;
+        font-weight: 60;
+        border-radius: 4px;
+        font-size: 14px;
+        text-transform: uppercase;
+        margin: 1px 0 0 0;
+        text-align: center;
+        float: left;
+        font-weight: 500;
+    }
+
+    .footer-mobile a svg {
+        font-size: 18px;
+        padding-right: 4px;
+        position: relative;
+        top: 2px;
+        color: #383838;
+    }
+
+    .footer-mobile a:after {
+        position: absolute;
+        content: "";
+        right: 0;
+        left: 0;
+        margin: 0 auto;
+        height: 90%;
+        width: 1px;
+        bottom: 4%;
+        background: #d3d3d3;
+    }
+
+
+    .whatsapp-widget {
+        display: none;
+    }
+
+
+    .video-container {
+        width: 48%;
+    }
+
+
+}
+
+@media(max-width:576px) {
+    html {
+        font-size: 56%;
+    }
+
+    .card-text-content p {
+        font-size: 1.5rem;
+    }
+
+    .card-text-content button {
+        font-size: 1rem;
+    }
+
+    .about-doctor-flex {
+        width: 95%;
+    }
+
+    .gallery-position {
+        position: relative;
+        margin-bottom: 3rem;
+    }
+
+    .gallery-container,
+    .flex-gallery {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        margin-bottom: 10px;
+
+    }
+
+    .gallery-img,
+    .video-container {
+        flex: 1 0 85%;
+        width: 85%;
+        margin-bottom: 3rem;
+    }
+
+    .btn-flex {
+        position: absolute;
+        display: flex;
+        justify-content: flex-end;
+        text-align: right;
+        align-items: center;
+        width: auto;
+        bottom: -12px;
+        gap: 10px;
+        right: 0;
+        cursor: pointer;
+    }
+
+
+
+
+    .youtuve-video {
+        aspect-ratio: 16/9;
+        width: 100%;
+    }
+
+    .popupvideo .instagram-media {
+        width: 90% !important;
+        min-width: 90% !important;
+        max-width: 90% !important;
+        height: 400px !important;
+    }
+
+    .popupvideo .close-button {
+        top: 20%;
+        right: 5%;
+    }
+
+
+    .aboutdr img {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+
+    .mobile-banner1 {
+        display: block;
+    }
+
+    .window-banner {
+        display: none;
+    }
+
+    .flex-card {
+        gap: 0px;
+    }
+
+    .comparison-card {
+        width: 95%;
+    }
+
+    .contact-box,
+    .inner-doctor img,
+    .dr-card-c {
+        flex-basis: 100%;
+    }
+
+
+}
+
+
+@media(max-width:400px) {
+
+    h5.heading {
+        font-size: 2.5rem;
+    }
+
+    .card-text-content p {
+        font-size: 1.3rem;
+    }
+}

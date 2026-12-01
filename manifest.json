@@ -1,8 +1,8 @@
 {
   "snapshot_date": "2026-12-01",
-  "page_count": 134,
-  "client_count": 37,
-  "asset_count": 2226,
+  "page_count": 204,
+  "client_count": 39,
+  "asset_count": 3574,
   "pages": [
     {
       "client": "age-minus",
@@ -183,6 +183,18 @@
     {
       "client": "dermaroots",
       "brand": "DermaRoots",
+      "page": "hair-treatment",
+      "path": "clients/dermaroots/hair-treatment/",
+      "title": "Dermaroots Clinic: Hair Treatment",
+      "original": "https://dermaroots.com/lp/hair-treatment/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 6,
+      "provider": "Client hosting"
+    },
+    {
+      "client": "dermaroots",
+      "brand": "DermaRoots",
       "page": "hair-treatment-gzb",
       "path": "clients/dermaroots/hair-treatment-gzb/",
       "title": "Dermaroots Clinic: Hair Treatment",
@@ -216,6 +228,18 @@
     {
       "client": "dermaroots",
       "brand": "DermaRoots",
+      "page": "lhr-treatment",
+      "path": "clients/dermaroots/lhr-treatment/",
+      "title": "Dermaroots Clinic: LHR Treatment",
+      "original": "https://dermaroots.com/lp/lhr-treatment/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 1,
+      "provider": "Client hosting"
+    },
+    {
+      "client": "dermaroots",
+      "brand": "DermaRoots",
       "page": "melasma-treatment-gzb",
       "path": "clients/dermaroots/melasma-treatment-gzb/",
       "title": "Melasma Treatment in Indirapuram, Ghaziabad | DermaRoots",
@@ -223,6 +247,30 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "dermaroots",
+      "brand": "DermaRoots",
+      "page": "pre-bridal",
+      "path": "clients/dermaroots/pre-bridal/",
+      "title": "Dermaroots Clinic: Pre Bridal Treatment",
+      "original": "https://dermaroots.com/lp/pre-bridal/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 6,
+      "provider": "Client hosting"
+    },
+    {
+      "client": "dermaroots",
+      "brand": "DermaRoots",
+      "page": "skin-treatment",
+      "path": "clients/dermaroots/skin-treatment/",
+      "title": "Dermaroots Clinic: SKin Treatment",
+      "original": "https://dermaroots.com/lp/skin-treatment/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 6,
+      "provider": "Client hosting"
     },
     {
       "client": "dermaroots",
@@ -271,6 +319,18 @@
     {
       "client": "dr-enhance",
       "brand": "Dr. Enhance",
+      "page": "hair-transplant",
+      "path": "clients/dr-enhance/hair-transplant/",
+      "title": "Hair Transplant in Ranchi at ₹11,999* | Dr. Enhance Wellness, Morabadi",
+      "original": "https://appointment.drenhance.com/hair-transplant/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "dr-enhance",
+      "brand": "Dr. Enhance",
       "page": "hair-treatment",
       "path": "clients/dr-enhance/hair-treatment/",
       "title": "Best Hair Fall & Hair Transplant Clinic in Morabadi, Ranchi | Dr. Enhance Wellness",
@@ -289,6 +349,30 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "dr-enhance",
+      "brand": "Dr. Enhance",
+      "page": "skin",
+      "path": "clients/dr-enhance/skin/",
+      "title": "Best Skin Clinic in Morabadi, Ranchi | Dr. Enhance Wellness",
+      "original": "https://appointment.drenhance.com/skin/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "dr-enhance",
+      "brand": "Dr. Enhance",
+      "page": "treatment-offers",
+      "path": "clients/dr-enhance/treatment-offers/",
+      "title": "Hair Transplant in Morabadi, Ranchi | Dr. Enhance Wellness",
+      "original": "https://drenhance.com/offers/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
     },
     {
       "client": "dr-paul-s-durgapur",
@@ -348,6 +432,18 @@
     {
       "client": "elite-fashion-bazaar",
       "brand": "Elite Fashion Bazaar",
+      "page": "efb-stall",
+      "path": "clients/elite-fashion-bazaar/efb-stall/",
+      "title": "Book a Stall at Elite Fashion Bazaar Gurugram | 20–22 Nov 2026 | Apparel House",
+      "original": "https://sales.elitefashionbazaar.com/efb-stall/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "elite-fashion-bazaar",
+      "brand": "Elite Fashion Bazaar",
       "page": "elite-choose-deal",
       "path": "clients/elite-fashion-bazaar/elite-choose-deal/",
       "title": "Chandigarh’s First Winter Sale | Elite Fashion Bazaar | Get the Coupon Code of Rs.500 Now",
@@ -355,6 +451,18 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "elite-fashion-bazaar",
+      "brand": "Elite Fashion Bazaar",
+      "page": "elite-choose-deal-2",
+      "path": "clients/elite-fashion-bazaar/elite-choose-deal-2/",
+      "title": "Bathinda’s Biggest Festive Sale | Elite Fashion Bazaar | Get the Coupon Code of Rs.500 Now",
+      "original": "https://sales.elitefashionbazaar.com/elite-choose-deal-2/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
     },
     {
       "client": "elite-fashion-bazaar",
@@ -443,6 +551,18 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "elite-fashion-bazaar",
+      "brand": "Elite Fashion Bazaar",
+      "page": "venue-offer",
+      "path": "clients/elite-fashion-bazaar/venue-offer/",
+      "title": "Elite Fashion Bazaar",
+      "original": "https://sales.elitefashionbazaar.com/offer/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
     },
     {
       "client": "envi",
@@ -544,6 +664,18 @@
       "external_asset_count": 0
     },
     {
+      "client": "envi",
+      "brand": "Envi",
+      "page": "skin-treatments",
+      "path": "clients/envi/skin-treatments/",
+      "title": "Skin Treatment Clinic in Juhu, Mumbai — Envi Aesthetics | Acne, Scars, Pigmentation",
+      "original": "https://clinic.envi.in/skin-treatments",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
+    },
+    {
       "client": "fx-retina",
       "brand": "FX Retina",
       "page": "academy",
@@ -564,6 +696,18 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "fx-retina",
+      "brand": "FX Retina",
+      "page": "book-a-call",
+      "path": "clients/fx-retina/book-a-call/",
+      "title": "Book your strategy call · FX Retina",
+      "original": "https://fxretina.agency/book-a-call.html",
+      "source": "saved copy",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "GitHub and public website"
     },
     {
       "client": "fx-retina",
@@ -612,6 +756,66 @@
     {
       "client": "fx-retina",
       "brand": "FX Retina",
+      "page": "contact",
+      "path": "clients/fx-retina/contact/",
+      "title": "Contact FxRetina | Book a Free Healthcare Marketing Strategy Call",
+      "original": "https://fxretinahealtcare.com/contact/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "fx-retina",
+      "brand": "FX Retina",
+      "page": "healthcare-digital-marketing-services-in-australia",
+      "path": "clients/fx-retina/healthcare-digital-marketing-services-in-australia/",
+      "title": "Healthcare Digital Marketing Services in Australia | FxRetina",
+      "original": "https://fxretinahealtcare.com/healthcare-digital-marketing-services-in-australia/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "fx-retina",
+      "brand": "FX Retina",
+      "page": "healthcare-digital-marketing-services-in-canada",
+      "path": "clients/fx-retina/healthcare-digital-marketing-services-in-canada/",
+      "title": "Healthcare Digital Marketing Services in Canada | FxRetina",
+      "original": "https://fxretinahealtcare.com/healthcare-digital-marketing-services-in-canada/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "fx-retina",
+      "brand": "FX Retina",
+      "page": "healthcare-digital-marketing-services-in-uk",
+      "path": "clients/fx-retina/healthcare-digital-marketing-services-in-uk/",
+      "title": "Healthcare Digital Marketing Agency in the UK | FxRetina",
+      "original": "https://fxretinahealtcare.com/healthcare-digital-marketing-services-in-uk/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "fx-retina",
+      "brand": "FX Retina",
+      "page": "healthcare-digital-marketing-services-in-usa",
+      "path": "clients/fx-retina/healthcare-digital-marketing-services-in-usa/",
+      "title": "Healthcare Digital Marketing Services in USA | FxRetina",
+      "original": "https://fxretinahealtcare.com/healthcare-digital-marketing-services-in-usa/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "fx-retina",
+      "brand": "FX Retina",
       "page": "healthcare-website",
       "path": "clients/fx-retina/healthcare-website/",
       "title": "Digital Marketing Agency for Healthcare | FxRetina Healthcare",
@@ -619,6 +823,18 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "fx-retina",
+      "brand": "FX Retina",
+      "page": "know-more",
+      "path": "clients/fx-retina/know-more/",
+      "title": "Know More - Fx Retina Agency",
+      "original": "https://fxretina.agency/know-more/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 5,
+      "provider": "Hostinger"
     },
     {
       "client": "fx-retina",
@@ -665,6 +881,54 @@
       "external_asset_count": 0
     },
     {
+      "client": "fx-retina",
+      "brand": "FX Retina",
+      "page": "ppc-in-healthcare",
+      "path": "clients/fx-retina/ppc-in-healthcare/",
+      "title": "Best PPC Agency for Healthcare | FxRetina Healthcare",
+      "original": "https://fxretinahealtcare.com/ppc-in-healthcare/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "fx-retina",
+      "brand": "FX Retina",
+      "page": "seo-in-healthcare",
+      "path": "clients/fx-retina/seo-in-healthcare/",
+      "title": "Best SEO Agency for Healthcare | FxRetina Healthcare",
+      "original": "https://fxretinahealtcare.com/seo-in-healthcare/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "fx-retina",
+      "brand": "FX Retina",
+      "page": "website-development-in-healthcare",
+      "path": "clients/fx-retina/website-development-in-healthcare/",
+      "title": "Website Development Services for Healthcare | FxRetina Healthcare",
+      "original": "https://fxretinahealtcare.com/website-development-in-healthcare/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "aesthetics-ashok-nagar",
+      "path": "clients/genesis/aesthetics-ashok-nagar/",
+      "title": "Skin, Hair and Laser Clinic in Ashok Nagar, Chennai. | Genesis Dermatology",
+      "original": "https://appointments.genesis-skin-hair.com/Best-skin-clinic-in-ashok-nagar/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
       "client": "genesis",
       "brand": "Genesis",
       "page": "aesthetics-coimbatore",
@@ -678,6 +942,42 @@
     {
       "client": "genesis",
       "brand": "Genesis",
+      "page": "aesthetics-omr-road",
+      "path": "clients/genesis/aesthetics-omr-road/",
+      "title": "Skin, Hair and Laser Clinic in OMR Road, Chennai. | Genesis Dermatology",
+      "original": "https://appointments.genesis-skin-hair.com/Best-skin-clinic-in-omr-road/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "aesthetics-porur",
+      "path": "clients/genesis/aesthetics-porur/",
+      "title": "Skin, Hair and Laser Clinic in Porur, Chennai. | Genesis Dermatology",
+      "original": "https://appointments.genesis-skin-hair.com/Best-skin-clinic-in-porur/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "chemical-peel-treatment-in-chennai",
+      "path": "clients/genesis/chemical-peel-treatment-in-chennai/",
+      "title": "Chemical Peel Treatment in Chennai | Peels for Acne Marks & Pigmentation | Genesis Dermatology",
+      "original": "https://genesis-skin-hair.com/chemical-peel-treatment-in-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
       "page": "circumcision",
       "path": "clients/genesis/circumcision/",
       "title": "Circumcision Surgery in Chennai | Laser & Stapler | Genesis Hospital, Porur",
@@ -685,6 +985,78 @@
       "source": "saved copy",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "earlobe-repair-in-chennai",
+      "path": "clients/genesis/earlobe-repair-in-chennai/",
+      "title": "Earlobe Repair in Chennai | Split & Torn Earlobe Surgery | Genesis Dermatology",
+      "original": "https://genesis-skin-hair.com/earlobe-repair-in-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "facial-treatment-offers",
+      "path": "clients/genesis/facial-treatment-offers/",
+      "title": "Facial Treatments in Chennai & Coimbatore – Genesis Skin Hair",
+      "original": "https://appointments.genesis-skin-hair.com/facial-treatment-offers/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 7,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "gynecomastia",
+      "path": "clients/genesis/gynecomastia/",
+      "title": "Gynecomastia – Appointments Genesis Hospital",
+      "original": "https://appointments.genesis-hospital.in/gynecomastia/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Client hosting"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "hair-clinic-in-chennai",
+      "path": "clients/genesis/hair-clinic-in-chennai/",
+      "title": "Hair Clinic in Chennai | Hair Loss Treatment & Hair Specialist | Genesis Dermatology",
+      "original": "https://genesis-skin-hair.com/hair-clinic-in-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "hair-transplant-in-chennai",
+      "path": "clients/genesis/hair-transplant-in-chennai/",
+      "title": "Hair Transplant in Chennai | FUE & FUT Surgeon Consultation | Genesis Dermatology",
+      "original": "https://genesis-skin-hair.com/hair-transplant-in-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "hair-treatment-offers",
+      "path": "clients/genesis/hair-treatment-offers/",
+      "title": "Hair Treatment in Chennai & Coimbatore – Genesis Skin Hair",
+      "original": "https://appointments.genesis-skin-hair.com/hair-treatment-offers/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 3,
+      "provider": "Hostinger"
     },
     {
       "client": "genesis",
@@ -722,6 +1094,30 @@
     {
       "client": "genesis",
       "brand": "Genesis",
+      "page": "laser-hair-reduction-offers",
+      "path": "clients/genesis/laser-hair-reduction-offers/",
+      "title": "Laser Hair Reduction in Chennai – Genesis Skin Hair",
+      "original": "https://appointments.genesis-skin-hair.com/laser-hair-reduction-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 3,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "mole-removal-in-chennai",
+      "path": "clients/genesis/mole-removal-in-chennai/",
+      "title": "Mole Removal in Chennai | Dermatologist Mole Treatment | Genesis Dermatology",
+      "original": "https://genesis-skin-hair.com/mole-removal-in-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
       "page": "omr-clinic",
       "path": "clients/genesis/omr-clinic/",
       "title": "Skin Clinic in Kottivakkam, OMR, Chennai | Genesis Dermatology",
@@ -755,6 +1151,42 @@
     {
       "client": "genesis",
       "brand": "Genesis",
+      "page": "pigmentation-treatment-in-chennai",
+      "path": "clients/genesis/pigmentation-treatment-in-chennai/",
+      "title": "Pigmentation Treatment in Chennai | Melasma & Dark Spot Specialist | Genesis Dermatology",
+      "original": "https://genesis-skin-hair.com/pigmentation-treatment-in-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "skin-doctor-in-chennai",
+      "path": "clients/genesis/skin-doctor-in-chennai/",
+      "title": "Skin Doctor in Chennai | Dermatologist & Skin Specialist | Genesis Dermatology",
+      "original": "https://genesis-skin-hair.com/skin-doctor-in-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "skin-tag-removal-in-chennai",
+      "path": "clients/genesis/skin-tag-removal-in-chennai/",
+      "title": "Skin Tag Removal in Chennai | Dermatologist Skin Tag Treatment | Genesis Dermatology",
+      "original": "https://genesis-skin-hair.com/skin-tag-removal-in-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
       "page": "varicose-veins",
       "path": "clients/genesis/varicose-veins/",
       "title": "Varicose Veins Laser Treatment in Chennai | Genesis Hospital, Porur",
@@ -773,6 +1205,18 @@
       "source": "saved copy",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "genesis",
+      "brand": "Genesis",
+      "page": "wart-removal-in-chennai",
+      "path": "clients/genesis/wart-removal-in-chennai/",
+      "title": "Wart Removal in Chennai | Dermatologist Wart Treatment | Genesis Dermatology",
+      "original": "https://genesis-skin-hair.com/wart-removal-in-chennai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
     },
     {
       "client": "levelupdaily",
@@ -841,6 +1285,18 @@
       "external_asset_count": 0
     },
     {
+      "client": "nutriderma",
+      "brand": "Nutriderma",
+      "page": "landing-page",
+      "path": "clients/nutriderma/landing-page/",
+      "title": "Best HydraFacial Treatment in Bengaluru – NutriDerma Skin & Hair Clinic",
+      "original": "https://nutriderma.vercel.app/",
+      "source": "saved copy",
+      "state": "archive",
+      "external_asset_count": 1,
+      "provider": "GitHub production source"
+    },
+    {
       "client": "o3-physio",
       "brand": "O3 Physio",
       "page": "chiro",
@@ -850,6 +1306,30 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 5
+    },
+    {
+      "client": "o3-physio",
+      "brand": "O3 Physio",
+      "page": "consultation",
+      "path": "clients/o3-physio/consultation/",
+      "title": "O3 Physio Clinic | Dr. Amit Jangir - Physiotherapy & Chiropractic Expert",
+      "original": "https://consult.dramitjangir.com/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 7,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "o3-physio",
+      "brand": "O3 Physio",
+      "page": "personalised-physiotherapy-mumbai",
+      "path": "clients/o3-physio/personalised-physiotherapy-mumbai/",
+      "title": "O3 Physio Clinic | Dr. Amit Jangir — Physiotherapy & Chiropractic, Dadar West Mumbai",
+      "original": "https://consult.dramitjangir.com/Personalised-Physiotherapy-in-mumbai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
     },
     {
       "client": "o3-physio",
@@ -872,6 +1352,54 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "pdm-homeopathy",
+      "brand": "PDM Homeopathy",
+      "page": "breathe-better",
+      "path": "clients/pdm-homeopathy/breathe-better/",
+      "title": "Allergy & Asthma Consultation | PDM Homeopathy",
+      "original": "https://pdmhomeopathy.online/breathe-better/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "pdm-homeopathy",
+      "brand": "PDM Homeopathy",
+      "page": "breathe-better-hostinger",
+      "path": "clients/pdm-homeopathy/breathe-better-hostinger/",
+      "title": "Allergy & Asthma Consultation | PDM Homeopathy",
+      "original": "https://pdmhomeopathy.online/breathe-better/PDM_Hostinger_Landing_Page/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "pdm-homeopathy",
+      "brand": "PDM Homeopathy",
+      "page": "breathe-program",
+      "path": "clients/pdm-homeopathy/breathe-program/",
+      "title": "₹48 Doctor Consultation Offer | PDM Homeopathy",
+      "original": "https://pdmhomeopathy.co.in/breathe-p/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 1,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "pdm-homeopathy",
+      "brand": "PDM Homeopathy",
+      "page": "consultation",
+      "path": "clients/pdm-homeopathy/consultation/",
+      "title": "Consultation | PDM Homeopathy",
+      "original": "https://consult.pdmhomeopathy.online/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
     },
     {
       "client": "pdm-homeopathy",
@@ -927,6 +1455,18 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "pdm-homeopathy",
+      "brand": "PDM Homeopathy",
+      "page": "meta-overview",
+      "path": "clients/pdm-homeopathy/meta-overview/",
+      "title": "PDM Meta Consultation Pages",
+      "original": "https://consult.pdmhomeopathy.online/Meta/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
     },
     {
       "client": "pdm-homeopathy",
@@ -1008,6 +1548,18 @@
     {
       "client": "pdm-homeopathy",
       "brand": "PDM Homeopathy",
+      "page": "typeform-overview",
+      "path": "clients/pdm-homeopathy/typeform-overview/",
+      "title": "PDM · Doctor Consultation Forms",
+      "original": "https://consult.pdmhomeopathy.online/Typeform/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "pdm-homeopathy",
+      "brand": "PDM Homeopathy",
       "page": "typeform-psoriasis",
       "path": "clients/pdm-homeopathy/typeform-psoriasis/",
       "title": "PDM Psoriasis · Doctor Consultation",
@@ -1030,6 +1582,66 @@
     {
       "client": "realtooth",
       "brand": "Realtooth",
+      "page": "aligners-landing",
+      "path": "clients/realtooth/aligners-landing/",
+      "title": "Smile Alignment Check | Realtooth Lucknow",
+      "original": "https://realtooth.co.in/aligners/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "realtooth",
+      "brand": "Realtooth",
+      "page": "best-dental-new-page",
+      "path": "clients/realtooth/best-dental-new-page/",
+      "title": "Best Dental new page – Realtooth",
+      "original": "https://realtooth.co.in/best-dental-new-page/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 2,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "realtooth",
+      "brand": "Realtooth",
+      "page": "best-dental-solutions",
+      "path": "clients/realtooth/best-dental-solutions/",
+      "title": "Best Dental Solutions – Realtooth",
+      "original": "https://realtooth.co.in/best-dental-solutions/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 3,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "realtooth",
+      "brand": "Realtooth",
+      "page": "best-generic-dentist",
+      "path": "clients/realtooth/best-generic-dentist/",
+      "title": "Best Generic Dentist – Realtooth",
+      "original": "https://realtooth.co.in/best-generic-dentist/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 3,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "realtooth",
+      "brand": "Realtooth",
+      "page": "best-veneers-treatment",
+      "path": "clients/realtooth/best-veneers-treatment/",
+      "title": "Best veneer treatment – Realtooth",
+      "original": "https://realtooth.co.in/best-veneers-treatment/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 1,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "realtooth",
+      "brand": "Realtooth",
       "page": "braces-aligners",
       "path": "clients/realtooth/braces-aligners/",
       "title": "Best Braces & Aligners in Lucknow | Invisible Aligners — RealTooth",
@@ -1037,6 +1649,30 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "realtooth",
+      "brand": "Realtooth",
+      "page": "braces-and-aligners-new-offers",
+      "path": "clients/realtooth/braces-and-aligners-new-offers/",
+      "title": "Braces and Aligners New Offers – Realtooth",
+      "original": "https://realtooth.co.in/braces-and-aligners-new-offers/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 1,
+      "provider": "Hostinger"
+    },
+    {
+      "client": "realtooth",
+      "brand": "Realtooth",
+      "page": "dental-clinic-in-lucknow",
+      "path": "clients/realtooth/dental-clinic-in-lucknow/",
+      "title": "Dental-clinic-in-lucknow – Realtooth",
+      "original": "https://realtooth.co.in/dental-clinic-in-lucknow/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 2,
+      "provider": "Hostinger"
     },
     {
       "client": "realtooth",
@@ -1070,6 +1706,18 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "realtooth",
+      "brand": "Realtooth",
+      "page": "implants-landing",
+      "path": "clients/realtooth/implants-landing/",
+      "title": "Dental Implant Check | Realtooth Lucknow",
+      "original": "https://realtooth.co.in/implants/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
     },
     {
       "client": "realtooth",
@@ -1147,6 +1795,18 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "skulpted-by-kan",
+      "brand": "Skulpted by Kan",
+      "page": "acne-and-acne-scar",
+      "path": "clients/skulpted-by-kan/acne-and-acne-scar/",
+      "title": "Best Skin Clinic in Subhash Nagar, Delhi | Skulpted by Kan",
+      "original": "https://skulpted-by-kan.vercel.app/acne-and-acne-scar/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
     },
     {
       "client": "skulpted-by-kan",
@@ -1250,6 +1910,30 @@
     {
       "client": "truglow",
       "brand": "Truglow",
+      "page": "hair-transplant-cost-hyderabad",
+      "path": "clients/truglow/hair-transplant-cost-hyderabad/",
+      "title": "Hair Transplant Cost in Hyderabad — Why 51+ Clinics Quote 51+ Different Prices | Tru Glow",
+      "original": "https://truglow-hair-transplant-hyderabad.vercel.app/hair-transplant-cost-hyderabad.html",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
+    },
+    {
+      "client": "truglow",
+      "brand": "Truglow",
+      "page": "hitec-city",
+      "path": "clients/truglow/hitec-city/",
+      "title": "Best Hair Transplant Clinic in HITEC City, Hyderabad | Tru Glow — Free Consultation",
+      "original": "https://truglow-hair-transplant-hyderabad.vercel.app/hitec-city.html",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
+    },
+    {
+      "client": "truglow",
+      "brand": "Truglow",
       "page": "truglow-hair-transplant-hyderabad",
       "path": "clients/truglow/truglow-hair-transplant-hyderabad/",
       "title": "Best Hair Transplant Clinic in Manikonda, Hyderabad | Tru Glow — Free Consultation",
@@ -1268,6 +1952,18 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 4
+    },
+    {
+      "client": "vedasmantra",
+      "brand": "Vedasmantra",
+      "page": "contact-consultation",
+      "path": "clients/vedasmantra/contact-consultation/",
+      "title": "Vedas Mantra — Ayurvedic Wellness",
+      "original": "https://contact.vedasmantra.com/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Hostinger"
     },
     {
       "client": "vedasmantra",
@@ -1347,6 +2043,66 @@
       "external_asset_count": 0
     },
     {
+      "client": "visual-grammar",
+      "brand": "Visual Grammar",
+      "page": "appointment",
+      "path": "clients/visual-grammar/appointment/",
+      "title": "Visual Grammar Appointment",
+      "original": "https://appointment.visualgrammar.in/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 2,
+      "provider": "Client hosting"
+    },
+    {
+      "client": "visual-grammar",
+      "brand": "Visual Grammar",
+      "page": "madurai",
+      "path": "clients/visual-grammar/madurai/",
+      "title": "Visual Grammar Salon & Experiences, Anna Nagar, Madurai | Hair, Colour, Nails & Beauty – Visual Grammar Appointment",
+      "original": "https://appointment.visualgrammar.in/madurai/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Client hosting"
+    },
+    {
+      "client": "visual-grammar",
+      "brand": "Visual Grammar",
+      "page": "nungambakkam",
+      "path": "clients/visual-grammar/nungambakkam/",
+      "title": "Visual Grammar Salon & Experiences, Nungambakkam, Chennai | Hair, Colour, Nails & Beauty – Visual Grammar Appointment",
+      "original": "https://appointment.visualgrammar.in/nungambakkam/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Client hosting"
+    },
+    {
+      "client": "wappie",
+      "brand": "Wappie",
+      "page": "blue-tick-verification-details",
+      "path": "clients/wappie/blue-tick-verification-details/",
+      "title": "Blue Tick eligibility check | Wappie",
+      "original": "https://wappie-blue-tick-verification.vercel.app/details/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
+    },
+    {
+      "client": "wappie",
+      "brand": "Wappie",
+      "page": "booking",
+      "path": "clients/wappie/booking/",
+      "title": "Why Enterprises Are Moving Off WhatsApp to SMS/RCS | Wappie",
+      "original": "https://wappie-leads.vercel.app/booking",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
+    },
+    {
       "client": "wappie",
       "brand": "Wappie",
       "page": "bulk-sms-platform-businesses",
@@ -1356,6 +2112,30 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 3
+    },
+    {
+      "client": "wappie",
+      "brand": "Wappie",
+      "page": "consult",
+      "path": "clients/wappie/consult/",
+      "title": "Bulk SMS for Businesses Sending 50K+ Messages a Month | Wappie",
+      "original": "https://wappie-leads.vercel.app/consult",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
+    },
+    {
+      "client": "wappie",
+      "brand": "Wappie",
+      "page": "demo",
+      "path": "clients/wappie/demo/",
+      "title": "Bulk SMS for Businesses Sending 50K+ Messages a Month | Wappie",
+      "original": "https://wappie-leads.vercel.app/demo",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
     },
     {
       "client": "wappie",
@@ -1378,6 +2158,18 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "wappie",
+      "brand": "Wappie",
+      "page": "sms-api",
+      "path": "clients/wappie/sms-api/",
+      "title": "SMS API for OTPs & Transactional Messages | Wappie",
+      "original": "https://wappie-leads.vercel.app/sms-api",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
     },
     {
       "client": "wappie",
@@ -1426,6 +2218,30 @@
     {
       "client": "wappie",
       "brand": "Wappie",
+      "page": "whatsapp-api",
+      "path": "clients/wappie/whatsapp-api/",
+      "title": "Official WhatsApp Business API for Scale | Wappie",
+      "original": "https://wappie-leads.vercel.app/whatsapp-api",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
+    },
+    {
+      "client": "wappie",
+      "brand": "Wappie",
+      "page": "whatsapp-api-growth-details",
+      "path": "clients/wappie/whatsapp-api-growth-details/",
+      "title": "Set up your WhatsApp API plan | Wappie",
+      "original": "https://wappie-whatsapp-api-growth.vercel.app/details/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
+    },
+    {
+      "client": "wappie",
+      "brand": "Wappie",
       "page": "whatsapp-api-pricing",
       "path": "clients/wappie/whatsapp-api-pricing/",
       "title": "WhatsApp API at ₹0.25 per Marketing Message | Wappie",
@@ -1470,6 +2286,18 @@
     {
       "client": "white-coat-atelier",
       "brand": "White Coat Atelier",
+      "page": "aesthetics",
+      "path": "clients/white-coat-atelier/aesthetics/",
+      "title": "Facials, Laser Hair Reduction & Skin Aesthetics in Dadar | White Coat Atelier",
+      "original": "https://white-coat-atelier.vercel.app/aesthetics/",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 0,
+      "provider": "Vercel"
+    },
+    {
+      "client": "white-coat-atelier",
+      "brand": "White Coat Atelier",
       "page": "iv-therapy",
       "path": "clients/white-coat-atelier/iv-therapy/",
       "title": "Doctor-Led IV Drip Treatment in Mumbai | White Coat Atelier",
@@ -1477,7 +2305,159 @@
       "source": "live",
       "state": "active",
       "external_asset_count": 0
+    },
+    {
+      "client": "white-coat-atelier",
+      "brand": "White Coat Atelier",
+      "page": "iv-wellness-concierge",
+      "path": "clients/white-coat-atelier/iv-wellness-concierge/",
+      "title": "White Coat Atelier IV Wellness Concierge",
+      "original": "https://whitecoatatelier.com/drips.html",
+      "source": "live",
+      "state": "active",
+      "external_asset_count": 1,
+      "provider": "Client website"
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    {
+      "brand": "Genesis",
+      "page": "hospital-circumcision-subdomain",
+      "original": "https://circumcision.genesis-hospital.in/",
+      "checks": [
+        "https://circumcision.genesis-hospital.in/: ReadTimeout"
+      ]
+    },
+    {
+      "brand": "Genesis",
+      "page": "hospital-gynecomastia-subdomain",
+      "original": "https://gynecomastia.genesis-hospital.in/",
+      "checks": [
+        "https://gynecomastia.genesis-hospital.in/: ReadTimeout"
+      ]
+    },
+    {
+      "brand": "Genesis",
+      "page": "hospital-piles-surgery",
+      "original": "https://piles-surgery.genesis-hospital.in/",
+      "checks": [
+        "https://piles-surgery.genesis-hospital.in/: ReadTimeout"
+      ]
+    },
+    {
+      "brand": "Genesis",
+      "page": "hospital-varicose-subdomain",
+      "original": "https://varicose-veins.genesis-hospital.in/",
+      "checks": [
+        "https://varicose-veins.genesis-hospital.in/: ReadTimeout"
+      ]
+    },
+    {
+      "brand": "Genesis",
+      "page": "plastic-surgery-liposuction",
+      "original": "https://liposuction.genesisplasticsurgery.in/",
+      "checks": [
+        "https://liposuction.genesisplasticsurgery.in/: ConnectionError"
+      ]
+    },
+    {
+      "brand": "Genesis",
+      "page": "plastic-surgery-gynecomastia",
+      "original": "https://gynecomastia.genesisplasticsurgery.in/",
+      "checks": [
+        "https://gynecomastia.genesisplasticsurgery.in/: ConnectionError"
+      ]
+    },
+    {
+      "brand": "Bioinus",
+      "page": "hair-transplant",
+      "original": "https://bioinus.com/hair-transplant/",
+      "checks": [
+        "https://bioinus.com/hair-transplant/: HTTP 404"
+      ]
+    },
+    {
+      "brand": "Bioinus",
+      "page": "hair-clinic-in-siliguri",
+      "original": "https://bioinus.com/hair-clinic-in-siliguri/",
+      "checks": [
+        "https://bioinus.com/hair-clinic-in-siliguri/: HTTP 404"
+      ]
+    },
+    {
+      "brand": "Bioinus",
+      "page": "dermatologist-in-siliguri-west-bengal",
+      "original": "https://bioinus.com/dermatologist-in-siliguri-west-bengal/",
+      "checks": [
+        "https://bioinus.com/dermatologist-in-siliguri-west-bengal/: HTTP 404"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "brand": "Genesis",
+      "alias": "https://genesisaesthetics.co.in/Best-skin-clinic-in-coimbatore/",
+      "preview": "clients/genesis/aesthetics-coimbatore/"
+    },
+    {
+      "brand": "Elite Fashion Bazaar",
+      "alias": "https://sales.elitefashionbazaar.com/elite-choose-deal-amritsar/",
+      "preview": "clients/elite-fashion-bazaar/elite-choose-deal-jammu/"
+    },
+    {
+      "brand": "Elite Fashion Bazaar",
+      "alias": "https://sales.elitefashionbazaar.com/elite-choose-deal-nagpur/",
+      "preview": "clients/elite-fashion-bazaar/elite-choose-deal-jammu/"
+    },
+    {
+      "brand": "Elite Fashion Bazaar",
+      "alias": "https://sales.elitefashionbazaar.com/elite-community/",
+      "preview": "clients/elite-fashion-bazaar/community/"
+    },
+    {
+      "brand": "Elite Fashion Bazaar",
+      "alias": "https://sales.elitefashionbazaar.com/elite-fashion-bazaar/",
+      "preview": "clients/elite-fashion-bazaar/fashion-sale/"
+    },
+    {
+      "brand": "PDM Homeopathy",
+      "alias": "https://pdmhomeopathy.co.in/",
+      "preview": "clients/pdm-homeopathy/breathe-program/"
+    },
+    {
+      "brand": "DermaRoots",
+      "alias": "https://dermaroots.com/lp/hifu-treatment-gzb/",
+      "preview": "clients/dermaroots/hifu-treatment-in-ghaziabad/"
+    },
+    {
+      "brand": "Apex Dentals",
+      "alias": "https://appointment.apexdentals.co.in/",
+      "preview": "clients/apex-dentals/apex-dentals/"
+    },
+    {
+      "brand": "White Coat Atelier",
+      "alias": "https://white-coat-atelier.vercel.app/iv-drip/",
+      "preview": "clients/white-coat-atelier/iv-therapy/"
+    },
+    {
+      "brand": "Genesis",
+      "alias": "https://appointments.genesis-hospital.in/circumcision-surgery/",
+      "preview": "clients/genesis/hospital-circumcision/"
+    }
+  ],
+  "coverage_audit": {
+    "date": "2026-12-01",
+    "hostinger_accounts": 8,
+    "hostinger_domains_with_index_or_html_files": 34,
+    "vercel_projects": 32,
+    "github_repositories": 22,
+    "added_by_source": {
+      "Vercel": 12,
+      "Client website": 1,
+      "Hostinger": 47,
+      "Client hosting": 8,
+      "GitHub and public website": 1,
+      "GitHub production source": 1
+    }
+  }
 }

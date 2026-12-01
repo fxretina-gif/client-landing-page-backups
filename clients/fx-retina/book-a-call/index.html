@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta content="default-src 'self'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; worker-src 'self' blob:" http-equiv="Content-Security-Policy"/><meta content="noindex, nofollow" name="robots"/><script src="../../../preview-form-test.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Book your strategy call · FX Retina</title>
+<meta content="Answer 5 quick questions about your clinic. If it's a fit, pick a time for a free 45-minute call with Aditya." name="description"/>
+<link href="../../../assets/fxretina.agency/e9a13b0acd70fa-favicon.png" rel="icon"/>
+
+
+<link href="../../../assets/fonts.googleapis.com/879c6e235cb078-css2.css" rel="stylesheet"/>
+<!-- Meta Pixel: FX Retina's own pixel only -->
+
+
+<!-- End Meta Pixel -->
+<style>
+/* FX Retina · original-2 booking step. Same tokens and form as the sales page; nothing here competes with the form. */
+:root{
+  --orange:#e94e1a; --orange-deep:#be1522; --orange-ink:#c23d0d; --orange-wash:#fff1eb; --orange-line:#fbd3c3;
+  --ink:#14171c; --text:#3a404a; --muted:#6a717d; --quiet:#8a909a; --line:#e5e7eb; --soft:#f6f7f9; --white:#ffffff;
+  --green:#15803d; --green-wash:#e9f7ef; --red:#b42318;
+  --display:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --body:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--soft) linear-gradient(180deg,var(--orange-wash) 0,var(--soft) 520px) no-repeat;color:var(--text);font:400 17px/1.6 var(--body);font-variant-numeric:tabular-nums;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);color:var(--ink);margin:0;letter-spacing:-.015em;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:20px}
+
+/* buttons (from the sales page) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;text-decoration:none;font:700 17px/1 var(--body);padding:18px 30px;border-radius:999px;box-shadow:0 6px 18px rgba(233,78,26,.30);transition:transform .15s,background .15s;border:0;cursor:pointer}
+.btn:hover{background:var(--orange-deep);transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn svg{flex:none}
+.btn-sm{font-size:14.5px;padding:11px 18px;box-shadow:none}
+
+/* nav: logo + a quiet way back, no button */
+.nav{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{height:38px;width:auto}
+.back{font:600 14.5px/1 var(--body);color:var(--muted);text-decoration:none;padding:12px 0;white-space:nowrap}
+.back:hover{color:var(--ink)}
+.back:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+
+/* page head */
+.book{flex:1;width:100%;max-width:760px;margin:0 auto;padding:44px 20px 64px}
+.book.wide{max-width:1100px}
+/* the head breaks out of the 760px form column so line 2 of the headline fits on one line */
+.book-head{text-align:center;width:min(1240px,calc(100vw - 40px));margin:0 0 30px;position:relative;left:50%;transform:translateX(-50%)}
+.eyebrow{display:inline-block;font:800 13.5px/1.3 var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--orange-deep)}
+.book-head h1{margin-top:12px;font-size:clamp(30px,3.7vw,50px);line-height:1.14;font-weight:800;letter-spacing:-.032em;text-wrap:initial}
+.book-head h1 .l1{display:block;font-size:clamp(28px,3.4vw,42px)} /* line 1 at its original size */
+.book-head h1 .l2{display:block;white-space:nowrap} /* line 2 a step bigger, one line from tablet up */
+.book-head .sub{margin-top:12px;font-size:17px;color:var(--muted)}
+.reassure{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px}
+.reassure li{display:inline-flex;align-items:center;gap:7px;font:600 14.5px/1.3 var(--body);color:var(--ink)}
+.reassure svg{color:var(--orange);flex:none}
+
+/* card + step form (engine and styles from the sales page's #apply form) */
+.form-card{background:#fff;border:1.5px solid #f2cdbd;border-top:5px solid var(--orange);border-radius:18px;box-shadow:0 26px 70px rgba(12,14,19,.14);padding:28px 40px 32px}
+.card-intro{text-align:center;color:var(--muted);font-size:15px;line-height:1.5;padding-bottom:18px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.fq-progress-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
+.fq-progress-label{font:800 13.5px/1 var(--body);color:var(--ink);white-space:nowrap}
+.fq-bar{flex:1;max-width:260px;height:10px;background:var(--soft);border:1px solid var(--line);border-radius:50px;overflow:hidden}
+.fq-bar-fill{height:100%;width:20%;background:linear-gradient(90deg,var(--orange-deep),var(--orange));transition:width .35s ease}
+.fq-step{display:none}
+.fq-step.active{display:block;animation:fqIn .3s ease}
+@keyframes fqIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fq-title{font:800 25px/1.25 var(--display);color:var(--ink);letter-spacing:-.02em;margin-bottom:20px}
+.fq-sub{font-size:15px;color:var(--muted);margin:-12px 0 20px}
+.fq-options{display:grid;grid-template-columns:1fr;gap:10px}
+.fq-option{font:600 17px/1.3 var(--body);color:var(--ink);text-align:left;background:#fff;border:1.5px solid #f2c4af;border-radius:12px;padding:15px 16px;cursor:pointer;width:100%;display:flex;align-items:center;gap:14px;transition:border-color .12s,background .12s,box-shadow .12s}
+.fq-option:hover{border-color:var(--orange);background:#fffaf7}
+.fq-option.selected{border-color:var(--orange);background:var(--orange-wash);box-shadow:0 0 0 3px rgba(233,78,26,.15)}
+.fq-option:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.fq-option .key{flex-shrink:0;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;background:#fff;border:1px solid #f0a888;border-radius:6px;font:800 12px/1 var(--body);color:var(--orange-deep)}
+.fq-option.selected .key{background:var(--orange);color:#fff;border-color:var(--orange)}
+.fq-textarea{font:500 19px/1.4 var(--body);color:var(--ink);width:100%;padding:15px 16px;background:#fff;border:2px solid #d5d9df;border-radius:12px;outline:none;-webkit-appearance:none;appearance:none}
+.fq-textarea:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(233,78,26,.15)}
+.fq-textarea::placeholder{color:#a3a9b2}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font:700 14px/1.2 var(--body);color:var(--ink)}
+.field input{font:500 17px/1.3 var(--body);color:var(--ink);padding:14px 15px;background:#fff;border:2px solid #d5d9df;border-radius:12px;outline:none;width:100%;-webkit-appearance:none;appearance:none}
+.field input:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(233,78,26,.15)}
+.field input::placeholder{color:#a3a9b2}
+.form-submit{grid-column:1/-1;width:100%;margin-top:4px}
+.form-submit[disabled]{opacity:.7;cursor:wait}
+.form-note{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;color:var(--muted)}
+.fq-nav{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.fq-back{font:700 15px/1 var(--body);color:var(--ink);background:#fff;border:2px solid #d5d9df;border-radius:999px;padding:12px 20px;cursor:pointer;white-space:nowrap}
+.fq-back:hover:not(:disabled){border-color:var(--ink)}
+.fq-back:disabled{opacity:.35;cursor:not-allowed}
+.fq-nav-right{display:flex;align-items:center;gap:14px}
+.fq-hint{font-size:13px;color:var(--muted);text-align:right}
+.fq-next{font:800 16px/1 var(--body);color:#fff;background:var(--orange);border:0;border-radius:999px;padding:14px 28px;cursor:pointer;white-space:nowrap;box-shadow:0 6px 18px rgba(233,78,26,.30)}
+.fq-next:hover:not(:disabled){background:var(--orange-deep)}
+.fq-next:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}
+.fq-error{display:none;font-size:14px;font-weight:700;color:var(--red);margin-top:14px}
+.fq-error.show{display:block}
+.fq-success{display:none;text-align:center;padding:12px 4px 6px}
+.fq-success.show{display:block;animation:fqIn .3s ease}
+.fq-success .tick{width:60px;height:60px;border-radius:50%;background:var(--green-wash);color:var(--green);display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.fq-success.unq .tick{background:var(--orange-wash);color:var(--orange-deep)}
+.fq-success h3{font-size:23px;margin-bottom:8px}
+.fq-success p{font-size:15.5px;max-width:440px;margin:0 auto}
+.fq-success .btn{margin-top:18px}
+/* booked: Aditya's videos while the lead is still warm (thumbnails only; a video loads when tapped) */
+.bk-videos{width:min(1100px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%);margin-top:56px;text-align:center}
+.bk-videos[hidden]{display:none}
+.bk-videos h2{font:800 clamp(24px,2.6vw,32px)/1.2 var(--display);letter-spacing:-.02em;color:var(--ink);margin:0 auto 26px;max-width:760px}
+.vid-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;text-align:left}
+.vid .thumb{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;cursor:pointer;box-shadow:0 1px 2px rgba(20,23,28,.06),0 8px 24px rgba(20,23,28,.08)}
+.vid .thumb img{width:100%;height:100%;object-fit:cover}
+.vid .thumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid .thumb:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.vid .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.vid .play span{width:50px;height:50px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:transform .15s}
+.vid .thumb:hover .play span{transform:scale(1.08)}
+.vid .cap{display:block;margin-top:10px;font:700 14.5px/1.35 var(--body);color:var(--ink)}
+@media (max-width:900px){.vid-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.vid-grid{grid-template-columns:1fr;gap:18px}.bk-videos{margin-top:40px}.bk-videos h2{font-size:23px;margin-bottom:20px}}
+
+/* booking state: card goes edge to edge so the Calendly calendar gets the full width */
+.form-card.is-booking{padding:0;overflow:hidden}
+.bk-state{display:none}
+.bk-state.show{display:block;animation:fqIn .3s ease}
+.bk-head{display:flex;align-items:center;gap:14px;padding:22px 28px;border-bottom:1px solid var(--line)}
+.bk-head img{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:50% 14%;background:var(--orange-wash);box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--orange-line);flex:none}
+.bk-head h2{font:800 22px/1.25 var(--display);color:var(--ink);letter-spacing:-.02em}
+.bk-head p{font-size:14.5px;line-height:1.45;color:var(--muted);margin-top:3px}
+/* Calendly inline widget: the wrap holds 700px while loading; resize:true then grows the iframe to fit each step */
+.bk-embed-wrap{position:relative;min-height:700px;border-radius:0 0 14px 14px;overflow:hidden;background:#fff}
+.bk-embed-wrap.ready{min-height:0}
+.bk-embed-wrap.ready .bk-loading{display:none}
+.bk-embed-wrap iframe{position:relative;z-index:1;display:block}
+.nw{white-space:nowrap}
+.bk-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:14.5px;color:var(--muted)}
+
+/* footer */
+.foot{background:#fff;border-top:1px solid var(--line);padding:22px 20px calc(22px + env(safe-area-inset-bottom,0px));text-align:center;font-size:13px;line-height:1.55;color:var(--quiet)}
+.foot p{max-width:860px;margin:0 auto}
+.foot p + p{margin-top:6px}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--ink)}
+
+@media (max-width:680px){
+  body{font-size:16px;background-image:linear-gradient(180deg,var(--orange-wash) 0,var(--soft) 360px)}
+  .wrap{padding-inline:16px}
+  .nav .wrap{height:58px}
+  .logo{height:32px}
+  .back{font-size:14px}
+  .book{padding:22px 16px 44px}
+  .book-head{margin-bottom:18px}
+  .eyebrow{font-size:12.5px}
+  .book-head h1{margin-top:8px;font-size:30px;line-height:1.15}
+  .book-head h1 .l1{font-size:26px}
+  .book-head h1 .l2{white-space:normal}
+  .book-head .sub{margin-top:8px;font-size:15.5px}
+  .reassure{margin-top:12px;gap:6px 14px}
+  .reassure li{font-size:13px;gap:5px}
+  .reassure svg{width:15px;height:15px}
+  .form-card{padding:20px 18px 22px}
+  .card-intro{font-size:14px;padding-bottom:14px;margin-bottom:18px}
+  .fq-progress-row{margin-bottom:18px}
+  .fq-title{font-size:21px;margin-bottom:16px}
+  .fq-option{font-size:16px;padding:13px 14px}
+  .form-grid{grid-template-columns:1fr}
+  .fq-nav{flex-wrap:wrap;row-gap:12px}
+  .fq-nav-right{width:100%;order:-1;flex-direction:column;align-items:stretch;gap:8px}
+  .fq-hint{text-align:left}
+  .fq-next{width:100%;padding:15px 20px}
+  .bk-head{padding:18px 18px;gap:12px}
+  .bk-head img{width:46px;height:46px}
+  .bk-head h2{font-size:19px}
+  .bk-head p{font-size:13.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" height="0" style="position:absolute" width="0">
+<symbol id="i-check" viewbox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"></path></symbol>
+<symbol id="i-play" viewbox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"></path></symbol>
+<symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"></path></symbol>
+</svg>
+<header class="nav">
+<div class="wrap">
+<a aria-label="FX Retina home" href="https://fxretina.agency/index.html"><img alt="FX Retina" class="logo" height="200" src="../../../assets/fxretina.agency/480abed71177ba-fx-retina-logo.png" width="727"/></a>
+<a class="back" href="https://fxretina.agency/index.html">← Back to the page</a>
+</div>
+</header>
+<main class="book" id="book">
+<div class="book-head">
+<span class="eyebrow">Book your strategy call</span>
+<h1><span class="l1">Tell us about your clinic,</span> <span class="l2">Book your free Clinics Growth Call below</span></h1>
+<ul class="reassure">
+<li><svg aria-hidden="true" height="17" width="17"><use href="#i-check"></use></svg>Free 45-minute call</li>
+<li><svg aria-hidden="true" height="17" width="17"><use href="#i-check"></use></svg>₹2 lakh+/month ad spend</li>
+</ul>
+</div>
+<div class="form-card" id="fcard">
+<p class="card-intro" id="cardIntro">If your clinic is a fit, you pick a time with Aditya right here.</p>
+<div class="fq-progress-row" id="fqProgress">
+<span class="fq-progress-label" id="fqLabel">Question 1 of 5</span>
+<div class="fq-bar"><div class="fq-bar-fill" id="fqFill"></div></div>
+</div>
+<form action="#" id="applyForm" novalidate="">
+<div class="fq-step active" data-hint="Pick one" data-q="specialty" data-type="single">
+<h3 class="fq-title">What kind of clinic do you run?</h3>
+<div class="fq-options">
+<button class="fq-option" type="button">Aesthetic / skin</button>
+<button class="fq-option" type="button">Hair / hair transplant</button>
+<button class="fq-option" type="button">Dental</button>
+<button class="fq-option" type="button">IVF / fertility</button>
+<button class="fq-option" type="button">Other healthcare</button>
+</div>
+</div>
+<div class="fq-step" data-hint="Pick one" data-q="branches" data-type="single">
+<h3 class="fq-title">How many branches do you have?</h3>
+<div class="fq-options">
+<button class="fq-option" type="button">1 branch</button>
+<button class="fq-option" type="button">2 branches</button>
+<button class="fq-option" type="button">3–4 branches</button>
+<button class="fq-option" type="button">5+ branches</button>
+</div>
+</div>
+<div class="fq-step" data-hint="Pick one" data-q="ad_spend" data-type="single">
+<h3 class="fq-title">How much do you spend on ads each month?</h3>
+<p class="fq-sub">Google + Meta together, across all branches.</p>
+<div class="fq-options">
+<button class="fq-option" type="button">Under ₹1 lakh</button>
+<button class="fq-option" type="button">₹1–2 lakh</button>
+<button class="fq-option" type="button">₹2–5 lakh</button>
+<button class="fq-option" type="button">₹5–10 lakh</button>
+<button class="fq-option" type="button">₹10 lakh+</button>
+</div>
+</div>
+<div class="fq-step" data-hint="One line is enough, then hit Next" data-q="city" data-type="text">
+<h3 class="fq-title">Which city are your branches in?</h3>
+<input aria-label="City or cities" autocomplete="address-level2" class="fq-textarea" id="f-city" placeholder="e.g. Bengaluru, Chennai" type="text"/>
+</div>
+<div class="fq-step" data-hint="Fill in your details to finish" data-q="contact" data-type="contact">
+<h3 class="fq-title">Where should we reach you?</h3>
+<div class="form-grid">
+<div class="field full"><label for="f-name">Full name</label><input autocomplete="name" id="f-name" name="name" placeholder="Dr. Priya Sharma" type="text"/></div>
+<div class="field"><label for="f-phone">WhatsApp number</label><input autocomplete="tel" id="f-phone" name="phone" placeholder="+91 98765 43210" type="tel"/></div>
+<div class="field"><label for="f-email">Email</label><input autocomplete="email" id="f-email" name="email" placeholder="you@yourclinic.com" type="email"/></div>
+<button class="btn form-submit" id="fqSubmit" type="submit"><span>Book my strategy call</span> <svg aria-hidden="true" height="18" width="18"><use href="#i-arrow"></use></svg></button>
+<p class="form-note"><svg aria-hidden="true" fill="none" height="13" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="13"><rect height="11" rx="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Your details stay private. No spam, no sales sequence.</p>
+</div>
+</div>
+<p class="fq-error" id="fqError" role="alert"></p>
+<div class="fq-nav">
+<button class="fq-back" disabled="" id="fqBack" type="button">← Back</button>
+<div class="fq-nav-right">
+<span class="fq-hint" id="fqHint"></span>
+<button class="fq-next" disabled="" id="fqNext" type="button">Next →</button>
+</div>
+</div>
+</form>
+<!-- qualified + CALENDLY_URL set: pick a slot right here (Calendly) -->
+<div class="bk-state" id="bkState">
+<div class="bk-head">
+<img alt="Aditya Singh" height="500" src="../../../assets/fxretina.agency/6952f7d004dcc4-aditya-singh.png" width="500"/>
+<div>
+<h2>You qualify. <span class="nw">Pick a time below.</span></h2>
+<p>45 minutes with Aditya. He looks at your account himself.</p>
+</div>
+</div>
+<div class="bk-embed-wrap" id="bkWrap"><div class="bk-loading">Loading available times…</div></div>
+</div>
+<!-- qualified, no CALENDLY_URL (or the booking calendar failed to load) -->
+<div class="fq-success" id="fqSuccess">
+<div class="tick"><svg fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="28"><path d="M20 6L9 17l-5-5"></path></svg></div>
+<h3>You're in. We'll call you shortly.</h3>
+<p>Our team will call you on WhatsApp within 2 working hours to fix a time for your strategy call with Aditya.</p>
+</div>
+<!-- not a fit yet -->
+<div class="fq-success unq" id="fqUnqualified">
+<div class="tick"><svg fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-width="2.6" viewbox="0 0 24 24" width="28"><path d="M12 8v5M12 16.5v.01"></path><circle cx="12" cy="12" r="9.5"></circle></svg></div>
+<h3>Thank you. We're not the right fit yet.</h3>
+<p>Right now we only take clinics with 2+ branches spending at least ₹1 lakh a month on ads, because that's where our system pays back. Aditya's YouTube channel covers what to fix first.</p>
+<a class="btn btn-sm" href="https://www.youtube.com/@adityasingh-irunads" id="ytLink" rel="noopener" target="_blank">Watch on YouTube</a>
+</div>
+<!-- booked in Calendly -->
+<div class="fq-success booked" id="fqBooked">
+<div class="tick"><svg fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="28"><path d="M20 6L9 17l-5-5"></path></svg></div>
+<h3>Booked</h3>
+<p>Check your email for the invite. Aditya's team will WhatsApp you before the call.</p>
+</div>
+</div>
+<!-- after booking: its own section under the card -->
+<section class="bk-videos" hidden="" id="bkVideos">
+<h2>More videos to understand about our work before the call</h2>
+<div class="vid-grid">
+<div class="vid"><div aria-label="Play: Clinic chain · ₹1.12 Cr Meta Ads" class="thumb" data-yt="w4StBYDKkgY" role="button" tabindex="0"><img alt="" height="720" loading="lazy" src="../../../assets/fxretina.agency/2a8b5fed950afd-yt-w4StBYDKkgY.jpg" width="1280"/><span class="play"><span><svg aria-hidden="true" height="18" width="18"><use href="#i-play"></use></svg></span></span></div><span class="cap">Clinic chain · ₹1.12 Cr Meta Ads</span></div>
+<div class="vid"><div aria-label="Play: Clinic patient leads · Google Ads step-by-step" class="thumb" data-yt="Z7C9AEbO5ak" role="button" tabindex="0"><img alt="" height="720" loading="lazy" src="../../../assets/fxretina.agency/cf605f0baf1dba-yt-Z7C9AEbO5ak.jpg" width="1280"/><span class="play"><span><svg aria-hidden="true" height="18" width="18"><use href="#i-play"></use></svg></span></span></div><span class="cap">Clinic patient leads · Google Ads step-by-step</span></div>
+<div class="vid"><div aria-label="Play: Healthcare business · ₹10L revenue in 21 days" class="thumb" data-yt="FbYM1Td6tN4" role="button" tabindex="0"><img alt="" height="720" loading="lazy" src="../../../assets/fxretina.agency/67c4086e7e79af-yt-FbYM1Td6tN4.jpg" width="1280"/><span class="play"><span><svg aria-hidden="true" height="18" width="18"><use href="#i-play"></use></svg></span></span></div><span class="cap">Healthcare business · ₹10L revenue in 21 days</span></div>
+<div class="vid"><div aria-label="Play: Dental clinic · 5,000+ Meta Ads leads" class="thumb" data-yt="yoJKrfUUHDs" role="button" tabindex="0"><img alt="" height="720" loading="lazy" src="../../../assets/fxretina.agency/200a4e74f36237-yt-yoJKrfUUHDs.jpg" width="1280"/><span class="play"><span><svg aria-hidden="true" height="18" width="18"><use href="#i-play"></use></svg></span></span></div><span class="cap">Dental clinic · 5,000+ Meta Ads leads</span></div>
+<div class="vid"><div aria-label="Play: Clinic chain · ₹47.4L spent in 30 days" class="thumb" data-yt="j0Ep8BMXvgY" role="button" tabindex="0"><img alt="" height="720" loading="lazy" src="../../../assets/fxretina.agency/c525e63e1441ab-yt-j0Ep8BMXvgY.jpg" width="1280"/><span class="play"><span><svg aria-hidden="true" height="18" width="18"><use href="#i-play"></use></svg></span></span></div><span class="cap">Clinic chain · ₹47.4L spent in 30 days</span></div>
+<div class="vid"><div aria-label="Play: IVF clinic · ₹14L spend, 1,863 leads" class="thumb" data-yt="3D_YwhbHWyo" role="button" tabindex="0"><img alt="" height="720" loading="lazy" src="../../../assets/fxretina.agency/d15febc2ac7ba3-yt-3D_YwhbHWyo.jpg" width="1280"/><span class="play"><span><svg aria-hidden="true" height="18" width="18"><use href="#i-play"></use></svg></span></span></div><span class="cap">IVF clinic · ₹14L spend, 1,863 leads</span></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<p>FX Retina, DLF MyPad, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010 · <a href="https://fxretina.agency/privacy-policy.html">Privacy policy</a> · <a href="https://fxretina.agency/terms-and-conditions.html">Terms</a></p>
+<p>This site is not a part of the Facebook website or Meta Platforms, Inc., and is not endorsed by Facebook in any way. FACEBOOK is a trademark of Meta Platforms, Inc.</p>
+<p>© 2026 FX Retina</p>
+</footer>
+<script>
+(function(){
+  // ===== Wiring: FX Retina's own endpoints only =====
+  var CONFIG = {
+    VARIANT: 'original-2',
+    SHEET_ENDPOINT: '',   // Apps Script /exec URL for FX Retina's lead sheet
+    CALENDLY_URL: 'https://calendly.com/fxretina/clinics-growth-call', // Aditya's Calendly event; '' = team calls instead
+    YOUTUBE_URL: 'https://www.youtube.com/@adityasingh-irunads',
+    // Answers that do NOT qualify for a call; must match the option text exactly.
+    DISQUALIFY: { branches: ['1 branch'], ad_spend: ['Under ₹1 lakh'] } // ₹1–2 lakh qualifies on purpose (Nik, 8 Oct): the call can move them up
+  };
+  var QUESTIONS = [{ key: 'specialty', type: 'single' }, { key: 'branches', type: 'single' }, { key: 'ad_spend', type: 'single' }, { key: 'city', type: 'text' }];
+
+  // PREVIEW ONLY: ?preview=booking jumps straight to the booking state (real Calendly calendar, dummy prefill).
+  // Viewing creates no booking; never click a slot. Preview visits send no custom pixel events.
+  var PREVIEW_BOOKING = /[?&]preview=booking(&|$)/.test(location.search);
+  var PREVIEW_BOOKED = /[?&]preview=booked(&|$)/.test(location.search);   // ?preview=booked shows the post-booking videos
+
+  // ===== Pixel helper: every custom/standard event carries the variant =====
+  function px(kind, name, params){
+    if (!window.fbq || PREVIEW_BOOKING || PREVIEW_BOOKED) return;
+    var p = { variant: CONFIG.VARIANT };
+    if (params) for (var k in params) p[k] = params[k];
+    fbq(kind, name, p);
+  }
+  px('trackCustom', 'ApplyIntent');   // reaching this page = clicked a CTA on the sales page
+
+  var book = document.getElementById('book'), card = document.getElementById('fcard');
+  var cardIntro = document.getElementById('cardIntro'), progress = document.getElementById('fqProgress');
+  cardIntro.textContent = CONFIG.CALENDLY_URL
+    ? 'If your clinic is a fit, you pick a time with Aditya right here.'
+    : 'If your clinic is a fit, our team calls you to fix a time with Aditya.';
+
+  // ===== Step questionnaire (same engine as the sales page) =====
+  var steps = [].slice.call(document.querySelectorAll('.fq-step'));
+  var fqLabel = document.getElementById('fqLabel'), fqFill = document.getElementById('fqFill');
+  var fqBack = document.getElementById('fqBack'), fqNext = document.getElementById('fqNext');
+  var fqHint = document.getElementById('fqHint'), fqError = document.getElementById('fqError');
+  var form = document.getElementById('applyForm');
+  var answers = {}, cur = 0, maxStep = 0, formStarted = false;
+  QUESTIONS.forEach(function(q){ answers[q.key] = ''; });
+  var ytLink = document.getElementById('ytLink');
+  if (CONFIG.YOUTUBE_URL) ytLink.href = CONFIG.YOUTUBE_URL; else ytLink.hidden = true;
+
+  function textValue(key){ var el = document.getElementById('f-' + key); return el ? el.value.trim() : ''; }
+  function stepValid(i){
+    var q = steps[i].dataset.q, type = steps[i].dataset.type;
+    if (type === 'contact') return true;
+    if (type === 'text') return textValue(q).length > 1;
+    return !!answers[q];
+  }
+  function goTo(i){
+    if (i > maxStep) {
+      px('trackCustom', 'StepCompleted', { step_number: maxStep + 1, step: steps[maxStep].dataset.q });
+      maxStep = i;
+    }
+    cur = i;
+    steps.forEach(function(s, k){ s.classList.toggle('active', k === i); });
+    fqLabel.textContent = 'Question ' + (i + 1) + ' of ' + steps.length;
+    fqFill.style.width = ((i + 1) / steps.length * 100) + '%';
+    fqBack.disabled = i === 0;
+    fqHint.textContent = steps[i].dataset.hint || '';
+    fqNext.style.display = i === steps.length - 1 ? 'none' : '';
+    fqNext.disabled = !stepValid(i);
+    fqError.classList.remove('show');
+    if (steps[i].dataset.type === 'text') { var t = document.getElementById('f-' + steps[i].dataset.q); if (t && maxStep > 0) t.focus({ preventScroll: true }); }
+  }
+  steps.forEach(function(step, idx){
+    step.querySelectorAll('.fq-option').forEach(function(btn, oi){
+      btn.dataset.val = btn.textContent.trim();
+      btn.insertAdjacentHTML('afterbegin', '<span class="key">' + String.fromCharCode(65 + oi) + '</span>');
+      btn.addEventListener('click', function(){
+        if (idx === 0 && !formStarted) { formStarted = true; px('trackCustom', 'FormStart'); }
+        answers[step.dataset.q] = btn.dataset.val;
+        step.querySelectorAll('.fq-option').forEach(function(b){ b.classList.toggle('selected', b === btn); });
+        setTimeout(function(){ goTo(Math.min(idx + 1, steps.length - 1)); }, 220);
+      });
+    });
+    if (step.dataset.type === 'text') {
+      document.getElementById('f-' + step.dataset.q).addEventListener('input', function(){ if (cur === idx) fqNext.disabled = !stepValid(cur); });
+    }
+  });
+  fqNext.addEventListener('click', function(){
+    if (!stepValid(cur)) return;
+    if (steps[cur].dataset.type === 'text') answers[steps[cur].dataset.q] = textValue(steps[cur].dataset.q);
+    goTo(Math.min(cur + 1, steps.length - 1));
+  });
+  fqBack.addEventListener('click', function(){ goTo(Math.max(0, cur - 1)); });
+  // Enter advances (Typeform behaviour); on the contact step it submits natively
+  form.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' || steps[cur].dataset.type === 'contact') return;
+    e.preventDefault();
+    if (stepValid(cur)) fqNext.click();
+  });
+  function fail(msg){ fqError.textContent = msg; fqError.classList.add('show'); }
+
+  // ===== Result states =====
+  function hideForm(){ form.style.display = 'none'; progress.style.display = 'none'; cardIntro.style.display = 'none'; }
+  function reveal(){   // keep the card's top on screen after it changes (mobile users are scrolled down at submit)
+    var top = card.getBoundingClientRect().top;
+    if (top < 0 || top > window.innerHeight * 0.6) window.scrollTo({ top: window.pageYOffset + top - 12, behavior: 'smooth' });
+  }
+  function show(id){ document.getElementById(id).classList.add('show'); reveal(); }
+
+  // ===== Booking (Calendly): widget.js loads only when a qualified lead reaches this point =====
+  // Calendly fills questions by position: a1 clinic type, a2 branches, a3 ad spend, a4 city, a7 WhatsApp.
+  // Questions 5 (website) and 6 (when to start) are answered by the clinic. Keep this order in Calendly.
+  var bkState = document.getElementById('bkState'), bkWrap = document.getElementById('bkWrap');
+  var bookingOn = false, scheduleFired = false;
+  function leaveBooking(){
+    bookingOn = false;
+    bkState.classList.remove('show'); card.classList.remove('is-booking'); book.classList.remove('wide');
+    bkWrap.innerHTML = '';
+  }
+  function calendlyUrl(name, email, phone){
+    // encodeURIComponent, not URLSearchParams: Calendly's widget.js keeps '+' literally, so spaces must be %20
+    var q = { name: name, email: email, a1: answers.specialty || '', a2: answers.branches || '', a3: answers.ad_spend || '', a4: answers.city || '', a7: phone || '', hide_gdpr_banner: '1' };
+    return CONFIG.CALENDLY_URL + '?' + Object.keys(q).map(function(k){ return k + '=' + encodeURIComponent(q[k] || ''); }).join('&');
+  }
+  function showBooking(name, email, phone){
+    hideForm();
+    book.classList.add('wide'); card.classList.add('is-booking'); bkState.classList.add('show');
+    bookingOn = true;
+    reveal();
+    var el = document.createElement('div');
+    bkWrap.appendChild(el);
+    var fallback = function(){ leaveBooking(); show('fqSuccess'); };   // calendar blocked/offline: lead still gets a next step
+    var init = function(){
+      if (!window.Calendly) return fallback();
+      window.Calendly.initInlineWidget({ url: calendlyUrl(name, email, phone), parentElement: el, resize: true });
+      var frame = bkWrap.querySelector('iframe');
+      if (!frame) return fallback();
+      frame.addEventListener('load', function(){ bkWrap.classList.add('ready'); });
+    };
+    if (window.Calendly) return init();
+    var s = document.createElement('script');
+    s.src = 'https://assets.calendly.com/assets/external/widget.js';
+    s.async = true; s.onload = init; s.onerror = fallback;
+    document.head.appendChild(s);
+  }
+  // Calendly's inline widget posts {event:'calendly.event_scheduled'} from https://calendly.com once the booking is saved
+  window.addEventListener('message', function(e){
+    if (e.origin !== 'https://calendly.com' || !e.data || e.data.event !== 'calendly.event_scheduled' || scheduleFired) return;
+    scheduleFired = true;
+    px('track', 'Schedule');
+    leaveBooking();
+    showBooked();
+  });
+  function showBooked(){ hideForm(); show('fqBooked'); document.getElementById('bkVideos').hidden = false; }
+
+  // Click-to-play: swap the thumbnail for the YouTube player; starting one puts any other back to its thumbnail
+  var playing = null;
+  function stopVideo(t){ t.innerHTML = t.dataset.thumb; }
+  function playVideo(t){
+    if (t.querySelector('iframe')) return;
+    if (playing && playing !== t) stopVideo(playing);
+    t.dataset.thumb = t.innerHTML;
+    t.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + t.dataset.yt + '?autoplay=1&rel=0&playsinline=1" title="' + t.getAttribute('aria-label').replace(/^Play: /, '') + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    playing = t;
+  }
+  document.querySelectorAll('.vid .thumb').forEach(function(t){
+    t.addEventListener('click', function(){ playVideo(t); });
+    t.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playVideo(t); } });
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = textValue('name'), phone = textValue('phone'), email = textValue('email');
+    if (!name || !phone || !email) return fail('Please fill in all three fields.');
+    // Any email shape (name@domain.tld), not only company emails
+    if (!/^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[a-z]{2,}$/i.test(email)) return fail('Please enter a valid email address, e.g. name@clinic.com.');
+    // Exactly 10 digits once spaces/dashes and a leading +91 or 0 are removed; stored as +91XXXXXXXXXX
+    var digits = phone.replace(/\D/g, '').replace(/^(91|0)(?=\d{10}$)/, '');
+    if (!/^\d{10}$/.test(digits)) return fail('Please enter a 10-digit mobile number.');
+    phone = '+91' + digits;
+    answers.city = textValue('city');
+    var qualified = Object.keys(CONFIG.DISQUALIFY).every(function(k){ return CONFIG.DISQUALIFY[k].indexOf(answers[k] || '') === -1; });
+    var payload = { name: name, email: email, phone: phone };
+    QUESTIONS.forEach(function(q){ payload[q.key] = answers[q.key] || ''; });
+    payload.qualified = qualified ? 'Yes' : 'No';
+    payload.page = location.href;
+    var btn = document.getElementById('fqSubmit');
+    btn.disabled = true; btn.firstChild.textContent = 'Sending…';
+    if (CONFIG.SHEET_ENDPOINT) {
+      fetch(CONFIG.SHEET_ENDPOINT, { method: 'POST', mode: 'no-cors', keepalive: true, body: new URLSearchParams(payload) }).catch(function(){});
+    }
+    px('track', 'Lead');
+    px('trackCustom', qualified ? 'QualifiedLead' : 'UnqualifiedLead');
+    hideForm();
+    if (!qualified) return show('fqUnqualified');
+    if (CONFIG.CALENDLY_URL) showBooking(name, email, phone);
+    else show('fqSuccess');
+  });
+
+  // Preview helper: open the page with #step-3 to land on that question
+  var m = location.hash.match(/^#step-(\d)$/);
+  goTo(m ? Math.min(steps.length, Math.max(1, +m[1])) - 1 : 0);
+  // Preview helper (PREVIEW ONLY): ?preview=booking jumps to the booking state
+  if (PREVIEW_BOOKING && CONFIG.CALENDLY_URL) showBooking('Preview', 'preview@example.com', '');
+  if (PREVIEW_BOOKED) showBooked();
+})();
+</script>
+</body>
+</html>

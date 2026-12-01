@@ -1,0 +1,194 @@
+@media(max-width:1200px) {
+    html {
+        font-size: 60%;
+    }
+
+    .popupvideo .instagram-media {
+        width: 40% !important;
+        max-width: 40% !important;
+        min-width: 40% !important;
+        aspect-ratio: 9/16 !important;
+        height: 500px !important;
+    }
+}
+
+@media(max-width:992px) {
+    html {
+        font-size: 58%;
+    }
+
+    .flex-box {
+        gap: 4rem;
+    }
+
+    .herosection {
+        padding: 5rem 0;
+    }
+
+    .inner-box,
+    .inner-flex {
+        flex-basis: 100%;
+    }
+
+    .heading,
+    .heronumberflex {
+        max-width: 100%;
+    }
+
+    .herotext,
+    .feature-list {
+        padding-right: 0;
+    }
+
+    .d-none {
+        display: none;
+    }
+
+    .card-text-content,
+    .service-img {
+        width: 100%;
+    }
+
+    .service-img,
+    .service-img img {
+        height: auto;
+    }
+
+
+    .about-doctor-flex img,
+    .dr-card-c {
+        width: 100%;
+    }
+
+
+}
+
+@media(max-width:768px) {
+    html {
+        font-size: 58%;
+    }
+
+
+    .reviewmaincontainer {
+        width: 90%;
+    }
+
+    .copy-right {
+        margin-bottom: 50px;
+    }
+
+    .footer-mobile {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        display: block;
+        right: 0;
+        background: #fff;
+        z-index: 998;
+        width: 100%;
+        height: 48px;
+        z-index: 99999999999999999;
+    }
+
+    .footer-mobile a {
+        display: inline-block;
+        padding: 12px 9px;
+        color: #000;
+        text-decoration: none;
+        width: 50%;
+        font-weight: 60;
+        border-radius: 4px;
+        font-size: 14px;
+        text-transform: uppercase;
+        margin: 1px 0 0 0;
+        text-align: center;
+        float: left;
+        font-weight: 500;
+    }
+
+    .footer-mobile a svg {
+        font-size: 18px;
+        padding-right: 4px;
+        position: relative;
+        top: 2px;
+        color: #383838;
+    }
+
+    .footer-mobile a:after {
+        position: absolute;
+        content: "";
+        right: 0;
+        left: 0;
+        margin: 0 auto;
+        height: 90%;
+        width: 1px;
+        bottom: 4%;
+        background: #d3d3d3;
+    }
+
+    .whatsapp-widget {
+        display: none;
+    }
+
+}
+
+@media(max-width:576px) {
+
+    html {
+        font-size: 56%;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .herotext .heading h5 {
+        font-size: 4.5rem;
+    }
+
+    .heading h5 {
+        font-size: 3rem;
+    }
+
+    .numberbox {
+        flex-basis: calc(50% - 2rem);
+    }
+
+    .numberbox svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .numberbox h5 {
+        font-size: 2rem;
+    }
+
+    .numberbox span {
+        font-size: 1.6rem;
+    }
+
+    .service-card {
+        flex-basis: 100%;
+    }
+
+    .popupvideo .instagram-media {
+        width: 90% !important;
+        min-width: 90% !important;
+        max-width: 90% !important;
+        height: 400px !important;
+    }
+
+    .popupvideo .close-button {
+        top: 20%;
+        right: 5%;
+    }
+
+    .contact-box {
+        flex-basis: 100%;
+    }
+
+    .cta-flex .cta-container {
+        margin-top: 0px;
+        flex-basis: 100%;
+    }
+}
