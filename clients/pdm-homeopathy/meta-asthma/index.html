@@ -1091,7 +1091,7 @@ window.addEventListener("message",function(e){
 /* ---------- featured-by logo strip ---------- */
 var LOGOS=[["times-of-india","Times of India"],["ndtv","NDTV"],["hindustan-times","Hindustan Times"],["zee-news","Zee News"],["abp","ABP"],["news18","News18"],["tv9-bharatvarsh","TV9 Bharatvarsh"],["the-daily-jagran","Dainik Jagran"],["business-standard","Business Standard","busniess-standard"],["healthsite","Healthsite"],["her-zindagi","Her Zindagi"],["only-my-health","Only My Health"],["ht-slurrp","HT Slurrp"]];
 var lg=d.getElementById("logos"), html="";
-for(var k=0;k<2;k++) LOGOS.forEach(function(l){ html+='<img src="/assets/img/news/'+(l[2]||l[0])+'.webp" height="46" loading="lazy" alt="'+(k?'':l[1])+'"'+(k?' aria-hidden="true"':'')+'>'; });
+for(var k=0;k<2;k++) LOGOS.forEach(function(l){ html+='<img src="assets/img/news/'+(l[2]||l[0])+'.webp" height="46" loading="lazy" alt="'+(k?'':l[1])+'"'+(k?' aria-hidden="true"':'')+'>'; });
 lg.innerHTML=html;
 
 /* ---------- stats count-up ---------- */
